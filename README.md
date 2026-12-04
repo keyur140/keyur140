@@ -1,12 +1,12 @@
 <!-- Profile README for keyur140. Every number below is copied from the linked repository's README or run files. -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072B2,50:6C5CE7,100:00B894&height=210&section=header&text=Keyur%20Patel%20%C2%B7%20KP26&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Open%2C%20preregistered%20AI%20research%20%C2%B7%20SHA-256%20locked%20%C2%B7%20null%20results%20reported&descSize=16&descAlignY=58&animation=fadeIn" alt="Keyur Patel · KP26 banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072B2,50:6C5CE7,100:00B894&height=210&section=header&text=KP26%20Research%20Lab&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Keyur%20Patel%20%C2%B7%20open%2C%20preregistered%20AI%20research%20%C2%B7%20SHA-256%20locked&descSize=16&descAlignY=58&animation=fadeIn" alt="KP26 Research Lab banner" width="100%"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/keyur140">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=MSc+Artificial+Intelligence+%40+Brunel+University+London;Independent+researcher+%C2%B7+KP26+Research+Lab;8+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;8+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
   </a>
 </p>
 
@@ -19,12 +19,22 @@
 
 ---
 
+## 🏛️ KP26 Research Lab
+
+**KP26 Research Lab** is the umbrella for all of my research. Every project on this page is a KP26 Research Lab project. The lab is an independent research name: it is not a registered company and not part of Brunel University London.
+
+**Verified, not just trusted.** Each study is preregistered on OSF, sealed with SHA-256 fingerprints, and reports its misses and null results in public.
+
+📫 [kp26.research.lab@gmail.com](mailto:kp26.research.lab@gmail.com) · 🆔 [ORCID 0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) · 𝕏 [@KP26_RESEARCH](https://x.com/KP26_RESEARCH)
+
+---
+
 ## 👋 About me
 
 ```yaml
 name:        Keyur Shaileshkumar Patel   # KP26
 role:        MSc Artificial Intelligence student, Brunel University London
-also:        Independent researcher · KP26 Research Lab, London
+lab:         KP26 Research Lab, London (independent)
 focus:
   - LLM values, reasoning and human-AI teamwork
   - AI and the diversity of scientific ideas
@@ -40,6 +50,8 @@ how_i_work:
 ```
 
 > All studies are conducted independently and are not official Brunel University London projects.
+
+> 🤖 **Use of AI assistance.** An AI assistant, Claude (by Anthropic), helped write and test the code, draft documents and check preregistrations against the code in every project, under my direction. The research ideas, study designs and every key decision are my own. I reviewed all outputs and take full responsibility for the work. Claude is a tool, not an author.
 
 ---
 
@@ -368,7 +380,8 @@ Every public repository and the licence it carries, refreshed automatically ever
 ---
 
 <p align="center">
-  <i>"Every run hashed. Every miss reported."</i>
+  <i>"Every run hashed. Every miss reported."</i><br/>
+  <sub>KP26 Research Lab · Keyur Patel · built with AI assistance from Claude (Anthropic)</sub>
 </p>
 
 <p align="center">
