@@ -100,9 +100,11 @@ flowchart LR
 | 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers) | 🔒 Preregistered |
 | 🌱 **[Assistant Idea-Diversity Benchmark](https://github.com/keyur140/monoculture-alarm)** | Do AI assistants offer narrow research ideas, and can a "diversity charter" widen them? | **300** questions × 3 models × 3 assistant styles × 5 proposals | No numbers until the confirmatory run | 🔒 Preregistered |
 | 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory |
-| 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Confirmatory run pending | 🔒 Preregistered |
+| 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Logic score validated against FOLIO and LogiQA, with GSM8K and an MMLU knowledge control. Confirmatory run pending | 🔒 Preregistered |
 | 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered |
 | 🌾 **[EARLY-ACT sealed forecasts](https://github.com/keyur140/early-act-kp26)** | Can sealed forecasts warn of food price spikes 1-12 months ahead? | **516,400** forecasts, 81 countries (Stage A) | **11.3%** less error than "no change" at 3 months; 80% ranges held **80.9%**. Red warnings came before only 1.7% of spikes | ✅ Registered result |
+| 🌾 **[EARLY-ACT model ladder](https://github.com/keyur140/early-act-kp26/blob/main/docs/STAGE_A_PAPER.md)** | Which of 9 forecasting models beats "no change"? | 9 models, from persistence to a conformal ensemble, on hidden years | Best skill: boosted trees **+11.9%**; conformal ensemble **+11.3%** with the best-calibrated 80% ranges (80.9%) | ✅ Registered result |
+| 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
 | 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4**. Parser **48/48** | ✅ Registered result |
 | 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **15/15** events and **4/4** inspections clean; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
 
@@ -153,6 +155,36 @@ flowchart LR
 | Most puzzle words | 0.239 |
 | Fewest puzzle words | 0.198 |
 
+**EARLY-ACT model ladder, Stage A** (3 months ahead; WIS lower is better; skill is the drop in WIS against persistence)
+
+| Model | WIS | Skill | 80% coverage | AUC |
+|---|---|---|---|---|
+| boosted trees (M4) | 0.06016 | **+11.9%** | 75.3% | **0.717** |
+| boosted trees, no rainfall | 0.06020 | +11.8% | 75.4% | 0.716 |
+| ensemble (M6) | 0.06047 | +11.4% | 77.3% | 0.708 |
+| conformal ensemble (M7, primary) | 0.06056 | +11.3% | **80.9%** | 0.706 |
+| neural network (M5) | 0.06099 | +10.7% | 76.3% | 0.699 |
+| pooled ridge regression (M3) | 0.06486 | +5.0% | 77.0% | 0.642 |
+| persistence, "no change" (M0) | 0.06828 | 0.0% | 81.1% | 0.566 |
+| drift climatology (M2) | 0.06929 | −1.5% | 81.1% | 0.536 |
+| seasonal naive (M1) | 0.08876 | −30.0% | 71.2% | 0.555 |
+
+**Wake-up Engine known-answer gate** (exploratory, real sleeping beauties vs decoys; chance AUC 0.50)
+
+| Model | Role | AUC | Passed |
+|---|---|---|---|
+| gpt-oss-20b | judge | **0.87** | ✅ |
+| Qwen 3.8 27B | engine | 0.80 | ✅ |
+| gpt-oss-120b | judge | 0.80 | ✅ |
+| ALLaM 2 7B | judge | 0.66 | ✅ |
+
+**Discovery Horizon pilot, closest to foresight** (practice items; no model met the combined foresight rule)
+
+| Model | Foresight accuracy | Items | Holm-adjusted p |
+|---|---|---|---|
+| talkie-1930 | 0.545 | 22 | 0.115 |
+| TypewriterLM-1913 base | 0.52 | 25 | 0.131 |
+
 **Orchestral benchmark, FAD** (lower is closer to real orchestral recordings)
 
 | Generator | Plain | Expert | Pipeline |
@@ -169,12 +201,12 @@ flowchart LR
 
 The benchmarks are the exams. Underneath them, the public projects share a few reusable engines:
 
-- 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public.
-- 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see.
-- ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words.
-- 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them.
-- 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints.
-- 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated.
+- 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap.
+- 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
+- ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
+- 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them. *Inside:* five ResNet teachers, rules kept only when 3 of 5 agree, and scrambled-rule placebos.
+- 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints. *Inside:* a CAN bridge, a VCU emulator, perception, SLAM, planning and an outside referee.
+- 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated. *Inside:* an intent parser, an orchestrator, a conductor layer, a prompt compiler and a MIDI route.
 
 They share one low-cost setup: free public data, open-weight models that can run on your own machine with Ollama, and often **USD 0** in API costs.
 
