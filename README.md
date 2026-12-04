@@ -65,7 +65,7 @@ The same values led me to write the **Universal Ethical Charter for AI**. I then
 
 The engineering comes from a **BSc in Computer Science (Software Engineering)** and a **one-year placement as a full-stack developer**. The MSc in Artificial Intelligence added the AI layer on top. So I write the ethics, design the statistical tests, and build the software that runs them, end to end.
 
-KP26 is a side path I walk by choice, not out of need. I can always go back to farming or a regular job. That is **Nishkama Karma**: doing the work well without clinging to the reward. It also means I won't trade away honesty or ethics for money.
+KP26 is a side path I walk by choice, not out of need. I can always go back to farming or a regular job. That is **Nishkama Karma**: doing the work well without clinging to the reward.
 
 > *"My work is driven by a deep foundation in ethics and Dharma, combined with a professional background in full-stack software engineering. I don't just study AI; I build it."*
 
