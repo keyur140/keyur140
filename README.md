@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/keyur140">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;8+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;9+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
   </a>
 </p>
 
@@ -61,6 +61,8 @@ how_i_work:
 
 My research starts from **Sanatan Dharma**. **Satya** (truth) and **Ahimsa** (non-harm) are how I work, not just ideas I agree with. An AI that makes things up or causes harm goes against both. That is why every KP26 project is built to be *checked*: plans fixed in advance on OSF, every file sealed with SHA-256, and every miss and null result published.
 
+The same values led me to write the **Universal Ethical Charter for AI**. I then preregistered a test of it on OSF ([osf.io/2thbc](https://osf.io/2thbc/), 22 Oct 2026). The test asks whether giving the Charter to a language model as its instructions changes how it behaves, compared with no framework, generic text of the same length, and length-matched versions of the UNESCO Recommendation, the OECD AI Principles and Floridi and Cowls's five principles. It does not ask whether the Charter is morally right. The first exploratory run found no detectable effect on one strong model, and that result is reported.
+
 The engineering comes from a **BSc in Computer Science (Software Engineering)** and a **one-year placement as a full-stack developer**. The MSc in Artificial Intelligence added the AI layer on top. So I write the ethics, design the statistical tests, and build the software that runs them, end to end.
 
 KP26 is a side path I walk by choice, not out of need. I can always go back to farming or a regular job. That is **Nishkama Karma**: doing the work well without clinging to the reward. It also means I won't trade away honesty or ethics for money.
@@ -72,7 +74,7 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
 ## 🔬 Research at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OSF%20preregistrations-8-0072B2?style=flat-square&logo=osf&logoColor=white" alt="8 OSF preregistrations"/>
+  <img src="https://img.shields.io/badge/OSF%20preregistrations-9-0072B2?style=flat-square&logo=osf&logoColor=white" alt="9 OSF preregistrations"/>
   <img src="https://img.shields.io/badge/public%20research%20repos-9-6C5CE7?style=flat-square&logo=github" alt="9 public research repos"/>
   <img src="https://img.shields.io/badge/registered%20results%20out-2-00B894?style=flat-square" alt="2 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
@@ -422,6 +424,7 @@ Every public repository and the licence it carries, refreshed automatically ever
 | AI-to-learner: ECG age | [10.17605/OSF.IO/S8RDX](https://doi.org/10.17605/OSF.IO/S8RDX) |
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
+| Universal Ethical Charter for AI: test campaign | [osf.io/2thbc](https://osf.io/2thbc/) |
 
 ---
 
