@@ -1,0 +1,25 @@
+# Keeps the "Repositories & licences" table in README.md in step with every public repository's licence files.
+name: licence-table
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild the table
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/licence_table.py README.md
+      - name: Commit if it changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet README.md; then echo "no licence change"; exit 0; fi
+          git config user.name "KEYUR SHAILESHKUMAR PATEL"
+          git config user.email "66317795+keyur140@users.noreply.github.com"
+          git commit -am "Profile: refresh repositories and licences table"
+          git push

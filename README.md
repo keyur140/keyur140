@@ -79,20 +79,20 @@ flowchart LR
 
 ## 🏛️ Benchmark & evaluation suite
 
-*Verified, not just trusted.* Each project ships its own exam: fixed items, known answers and baselines anyone can re-run. Every number below is copied from the linked repository.
+*Verified, not just trusted.* Each project ships its own exam: fixed items, known answers and baselines anyone can re-run. Every number below is copied from the linked repository. Licences are in the [table below](#-repositories--licences).
 
-| Benchmark | What it tests | Size | Key numbers so far | Status | Licence |
-|:---|:---|:---|:---|:---|:---|
-| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25 | 🔒 Preregistered | MIT · CC BY 4.0 |
-| 🗣️ **[Meaning Gate](https://github.com/keyur140/meaning-translator/tree/main/benchmark)** | Does a model actually use a person's word-to-number dictionary? | **40** known-answer games + 10 evidence games | **2 of 6** open models pass the 90% line (gpt-oss-120b and Qwen 3.8 27B, 40/40) | 🔒 Preregistered | AGPL-3.0 · CC BY 4.0 |
-| 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers) | 🔒 Preregistered | CC BY 4.0 |
-| 🌱 **[Assistant Idea-Diversity Benchmark](https://github.com/keyur140/monoculture-alarm)** | Do AI assistants offer narrow research ideas, and can a "diversity charter" widen them? | **300** questions × 3 models × 3 assistant styles × 5 proposals | No numbers until the confirmatory run | 🔒 Preregistered | AGPL-3.0 · CC BY 4.0 |
-| 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory | MIT · CC BY 4.0 |
-| 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Confirmatory run pending | 🔒 Preregistered | MIT · CC BY 4.0 |
-| 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered | AGPL-3.0 · CC BY 4.0 |
-| 🌾 **[EARLY-ACT sealed forecasts](https://github.com/keyur140/early-act-kp26)** | Can sealed forecasts warn of food price spikes 1-12 months ahead? | **516,400** forecasts, 81 countries (Stage A) | **11.3%** less error than "no change" at 3 months; 80% ranges held **80.9%**. Red warnings came before only 1.7% of spikes | ✅ Registered result | AGPL-3.0 · CC BY 4.0 |
-| 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4**. Parser **48/48** | ✅ Registered result | MIT · CC BY 4.0 |
-| 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **15/15** events and **4/4** inspections clean; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated | MIT |
+| Benchmark | What it tests | Size | Key numbers so far | Status |
+|:---|:---|:---|:---|:---|
+| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25 | 🔒 Preregistered |
+| 🗣️ **[Meaning Gate](https://github.com/keyur140/meaning-translator/tree/main/benchmark)** | Does a model actually use a person's word-to-number dictionary? | **40** known-answer games + 10 evidence games | **2 of 6** open models pass the 90% line (gpt-oss-120b and Qwen 3.8 27B, 40/40) | 🔒 Preregistered |
+| 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers) | 🔒 Preregistered |
+| 🌱 **[Assistant Idea-Diversity Benchmark](https://github.com/keyur140/monoculture-alarm)** | Do AI assistants offer narrow research ideas, and can a "diversity charter" widen them? | **300** questions × 3 models × 3 assistant styles × 5 proposals | No numbers until the confirmatory run | 🔒 Preregistered |
+| 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory |
+| 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Confirmatory run pending | 🔒 Preregistered |
+| 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered |
+| 🌾 **[EARLY-ACT sealed forecasts](https://github.com/keyur140/early-act-kp26)** | Can sealed forecasts warn of food price spikes 1-12 months ahead? | **516,400** forecasts, 81 countries (Stage A) | **11.3%** less error than "no change" at 3 months; 80% ranges held **80.9%**. Red warnings came before only 1.7% of spikes | ✅ Registered result |
+| 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4**. Parser **48/48** | ✅ Registered result |
+| 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **15/15** events and **4/4** inspections clean; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
 
 <details>
 <summary><b>📊 Leaderboards (click to open)</b></summary>
@@ -332,8 +332,9 @@ Open, tested driverless software for the IMechE FS-AI ADS-DV car: CAN safety bri
 
 ## 📜 Repositories & licences
 
-Every public repository and the licence it carries today. AGPL-3.0 is still open source: anyone may use, study, change and share the code for free, as long as changed versions run as an online service share their source code too.
+Every public repository and the licence it carries, refreshed automatically every day from each repository's own LICENSE, NOTICE and COMMERCIAL files. AGPL-3.0 is still open source: anyone may use, study, change and share the code for free, as long as changed versions run as an online service share their source code too.
 
+<!-- LICENCES:START -->
 | Repository | What it is | Code licence | Documents & data | Commercial option |
 |:---|:---|:---|:---|:---|
 | 🌾 [early-act-kp26](https://github.com/keyur140/early-act-kp26) | Sealed early warning of food price spikes | AGPL-3.0-only · registered core code and v0.1.0 stay MIT ([NOTICE](https://github.com/keyur140/early-act-kp26/blob/main/NOTICE.md)) | CC BY 4.0 | ✅ [COMMERCIAL.md](https://github.com/keyur140/early-act-kp26/blob/main/COMMERCIAL.md) |
@@ -345,6 +346,7 @@ Every public repository and the licence it carries today. AGPL-3.0 is still open
 | 🔭 [discovery-horizon](https://github.com/keyur140/discovery-horizon) | How far ahead a time-frozen model can see | MIT | CC BY 4.0 | |
 | 😴 [wakeup-engine](https://github.com/keyur140/wakeup-engine) | Waking "sleeping beauty" papers | MIT | CC BY 4.0 | |
 | 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | Driverless software for the FS-AI ADS-DV | MIT | | |
+<!-- LICENCES:END -->
 
 <sub>Third-party data and model weights keep their own licences; see each repository. Commercial licences come from KP26 Research Lab, the author's personal research name (independent; not a registered company).</sub>
 
