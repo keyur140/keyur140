@@ -34,6 +34,8 @@
 ```yaml
 name:        Keyur Shaileshkumar Patel   # KP26
 role:        MSc Artificial Intelligence student, Brunel University London
+background:  BSc Computer Science (Software Engineering) · 1-year placement as a full-stack developer
+roots:       Sanatan Dharma · Satya (truth) and Ahimsa (non-harm)
 lab:         KP26 Research Lab, London (independent)
 focus:
   - LLM values, reasoning and human-AI teamwork
@@ -52,6 +54,18 @@ how_i_work:
 > All studies are conducted independently and are not official Brunel University London projects.
 
 > 🤖 **Use of AI assistance.** An AI assistant, Claude (by Anthropic), helped write and test the code, draft documents and check preregistrations against the code in every project, under my direction. The research ideas, study designs and every key decision are my own. I reviewed all outputs and take full responsibility for the work. Claude is a tool, not an author.
+
+---
+
+## 🕉️ The story behind KP26
+
+My research starts from **Sanatan Dharma**. **Satya** (truth) and **Ahimsa** (non-harm) are how I work, not just ideas I agree with. An AI that makes things up or causes harm goes against both. That is why every KP26 project is built to be *checked*: plans fixed in advance on OSF, every file sealed with SHA-256, and every miss and null result published.
+
+The engineering comes from a **BSc in Computer Science (Software Engineering)** and a **one-year placement as a full-stack developer**. The MSc in Artificial Intelligence added the AI layer on top. So I write the ethics, design the statistical tests, and build the software that runs them, end to end.
+
+KP26 is a side path I walk by choice, not out of need. I can always go back to farming or a regular job. That is **Nishkama Karma**: doing the work well without clinging to the reward. It also means I won't trade away honesty or ethics for money.
+
+> *"My work is driven by a deep foundation in ethics and Dharma, combined with a professional background in full-stack software engineering. I don't just study AI; I build it."*
 
 ---
 
