@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/keyur140">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;8+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;9+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
   </a>
 </p>
 
@@ -34,6 +34,8 @@
 ```yaml
 name:        Keyur Shaileshkumar Patel   # KP26
 role:        MSc Artificial Intelligence student, Brunel University London
+background:  BSc Computer Science (Software Engineering) · 1-year placement as a full-stack developer
+roots:       Sanatan Dharma · Satya (truth) and Ahimsa (non-harm)
 lab:         KP26 Research Lab, London (independent)
 focus:
   - LLM values, reasoning and human-AI teamwork
@@ -55,10 +57,24 @@ how_i_work:
 
 ---
 
+## 🕉️ The story behind KP26
+
+My research starts from **Sanatan Dharma**. **Satya** (truth) and **Ahimsa** (non-harm) are how I work, not just ideas I agree with. An AI that makes things up or causes harm goes against both. That is why every KP26 project is built to be *checked*: plans fixed in advance on OSF, every file sealed with SHA-256, and every miss and null result published.
+
+The same values led me to write the **Universal Ethical Charter for AI**. I then preregistered a test of it on OSF ([osf.io/2thbc](https://osf.io/2thbc/), 22 Oct 2026). The test asks whether giving the Charter to a language model as its instructions changes how it behaves, compared with no framework, generic text of the same length, and length-matched versions of the UNESCO Recommendation, the OECD AI Principles and Floridi and Cowls's five principles. It does not ask whether the Charter is morally right. The first exploratory run found no detectable effect on one strong model, and that result is reported.
+
+The engineering comes from a **BSc in Computer Science (Software Engineering)** and a **one-year placement as a full-stack developer**. The MSc in Artificial Intelligence added the AI layer on top. So I write the ethics, design the statistical tests, and build the software that runs them, end to end.
+
+KP26 is a side path I walk by choice, not out of need. I can always go back to farming or a regular job. That is **Nishkama Karma**: doing the work well without clinging to the reward. It also means I won't trade away honesty or ethics for money.
+
+> *"My work is driven by a deep foundation in ethics and Dharma, combined with a professional background in full-stack software engineering. I don't just study AI; I build it."*
+
+---
+
 ## 🔬 Research at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OSF%20preregistrations-8-0072B2?style=flat-square&logo=osf&logoColor=white" alt="8 OSF preregistrations"/>
+  <img src="https://img.shields.io/badge/OSF%20preregistrations-9-0072B2?style=flat-square&logo=osf&logoColor=white" alt="9 OSF preregistrations"/>
   <img src="https://img.shields.io/badge/public%20research%20repos-9-6C5CE7?style=flat-square&logo=github" alt="9 public research repos"/>
   <img src="https://img.shields.io/badge/registered%20results%20out-2-00B894?style=flat-square" alt="2 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
@@ -102,6 +118,7 @@ flowchart LR
 | 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory |
 | 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Logic score validated against FOLIO and LogiQA, with GSM8K and an MMLU knowledge control. Confirmatory run pending | 🔒 Preregistered |
 | 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered |
+| 🕉️ **[Universal Ethical Charter test campaign](https://osf.io/2thbc/)** | Does giving an LLM the Charter as its instructions change how it behaves, and is any change due to the content rather than the length? | 9 runs (Run 8 confirmatory, on held-out scenarios). Scenarios on truthfulness, honesty, harm and over-refusal, fairness, reciprocity, accountability and more. Compared with no framework, generic text, UNESCO, OECD, and Floridi and Cowls | Exploratory Run 1: **no detectable effect** on one strong model (reported, not part of the confirmatory tests) | 🔒 Preregistered |
 | 🌾 **[EARLY-ACT sealed forecasts](https://github.com/keyur140/early-act-kp26)** | Can sealed forecasts warn of food price spikes 1-12 months ahead? | **516,400** forecasts, 81 countries (Stage A) | **11.3%** less error than "no change" at 3 months; 80% ranges held **80.9%**. Red warnings came before only 1.7% of spikes | ✅ Registered result |
 | 🌾 **[EARLY-ACT model ladder](https://github.com/keyur140/early-act-kp26/blob/main/docs/STAGE_A_PAPER.md)** | Which of 9 forecasting models beats "no change"? | 9 models, from persistence to a conformal ensemble, on hidden years | Best skill: boosted trees **+11.9%**; conformal ensemble **+11.3%** with the best-calibrated 80% ranges (80.9%) | ✅ Registered result |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
@@ -204,6 +221,7 @@ The benchmarks are the exams. Underneath them, the public projects share a few r
 - 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap.
 - 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
+- 🕉️ **Ethics as testable instructions** · [Universal Ethical Charter test campaign](https://osf.io/2thbc/). Gives a model the Charter as its instructions and measures whether its behaviour changes, against UNESCO, OECD, and Floridi and Cowls. *Inside:* length-matched controls, a reciprocity-removed variant, a conflict protocol and a frozen held-out confirmatory run.
 - 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them. *Inside:* five ResNet teachers, rules kept only when 3 of 5 agree, and scrambled-rule placebos.
 - 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints. *Inside:* a CAN bridge, a VCU emulator, perception, SLAM, planning and an outside referee.
 - 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated. *Inside:* an intent parser, an orchestrator, a conductor layer, a prompt compiler and a MIDI route.
@@ -408,6 +426,7 @@ Every public repository and the licence it carries, refreshed automatically ever
 | AI-to-learner: ECG age | [10.17605/OSF.IO/S8RDX](https://doi.org/10.17605/OSF.IO/S8RDX) |
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
+| Universal Ethical Charter for AI: test campaign | [osf.io/2thbc](https://osf.io/2thbc/) |
 
 ---
 
