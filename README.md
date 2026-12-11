@@ -105,9 +105,10 @@ flowchart LR
   <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.0.0-257de0?style=for-the-badge" alt="KP26 Method v1.0.0"/></a>
   <img src="https://img.shields.io/badge/used%20in-9%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 9 public repos"/>
   <img src="https://img.shields.io/badge/checklist-20%20items-f47230?style=for-the-badge" alt="20-item checklist"/>
+  <a href="https://osf.io/xte3m/"><img src="https://img.shields.io/badge/OSF-xte3m-00b894?style=for-the-badge" alt="OSF registration xte3m"/></a>
 </p>
 
-⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine. All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel and registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)). All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
 
 ```mermaid
 flowchart LR
@@ -471,6 +472,7 @@ All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://z
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
 | Universal Ethical Charter for AI: test campaign | [osf.io/2thbc](https://osf.io/2thbc/) |
+| 📐 The KP26 Method v1.0.0 (method registration) | [osf.io/xte3m](https://osf.io/xte3m/) (submitted 2026-12-11; public after OSF's approval period) |
 
 ---
 
