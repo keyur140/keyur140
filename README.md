@@ -124,6 +124,7 @@ flowchart LR
 | 🌾 **[EARLY-ACT live track](https://github.com/keyur140/early-act-kp26#live-stage-sealed-monthly-issues)** | Do forecasts sealed before the prices exist hold up month after month? | Practice issue 2026-12: **6,653** series, 1,487 markets, 51 countries, 1 to 12 months ahead ([report](https://github.com/keyur140/early-act-kp26/blob/main/live/reports/practice-2026-12.md)) | No scores yet: first 1-month scores March 2027. Red warnings sealed at 3 months: **8** of 6,653 | ⏳ Live, sealed monthly |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
 | 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4**. Parser **48/48** | ✅ Registered result |
+| 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.0.0 |
 | 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **15/15** events and **4/4** inspections clean; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
 
 <details>
@@ -226,12 +227,24 @@ The benchmarks are the exams. Underneath them, the public projects share a few r
 - 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them. *Inside:* five ResNet teachers, rules kept only when 3 of 5 agree, and scrambled-rule placebos.
 - 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints. *Inside:* a CAN bridge, a VCU emulator, perception, SLAM, planning and an outside referee.
 - 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated. *Inside:* an intent parser, an orchestrator, a conductor layer, a prompt compiler and a MIDI route.
+- 📐 **Method toolkit** · [kp26-method](https://github.com/keyur140/kp26-method). The KP26 Method as reusable code for new projects. *Inside:* `kp26kit` with seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, and fingerprinted precache manifests for offline web apps.
 
 They share one low-cost setup: free public data, open-weight models that can run on your own machine with Ollama, and often **USD 0** in API costs.
 
 ---
 
 ## 🛡️ The KP26 method
+
+📐 **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint, now in its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+
+```mermaid
+flowchart LR
+    F["🧊 Freeze the plan<br/>before the data"]:::a --> S["🎲 One master seed"]:::b --> H["🔏 Fingerprint<br/>every file"]:::c
+    H --> N["🧮 Code writes<br/>every number"]:::a --> P["✅ Prove it works<br/>on known answers"]:::b --> R["📢 Report everything"]:::c
+    classDef a fill:#257de0,color:#fff,stroke:#257de0
+    classDef b fill:#6c5ce7,color:#fff,stroke:#6c5ce7
+    classDef c fill:#f47230,color:#fff,stroke:#f47230
+```
 
 Every study repository follows the same protocol:
 
@@ -240,7 +253,8 @@ Every study repository follows the same protocol:
 - **Known-answer gates.** Where AI models are scored, a model must pass a test with known answers before its scores count.
 - **Validated on fake worlds.** Study pipelines must find a planted effect, and find nothing when there is none.
 - **Honest by design.** Null results, failures and deviations are logged in public (for example, EARLY-ACT's red warnings came before only 1.7% of spikes).
-- **Open licences.** Code under MIT or AGPL-3.0 (see the table below); data, documents and benchmarks under CC BY 4.0. Versions released under MIT stay MIT forever.
+- **One master seed.** All randomness comes from one seed, usually the freeze date, with a separate seed for development data ([seed standard](https://github.com/keyur140/kp26-method/blob/main/SEED_STANDARD.md)).
+- **Open licences.** Study code under MIT or AGPL-3.0 (see the table below); study data, documents and benchmarks under CC BY 4.0. Versions released under MIT stay MIT forever.
 
 ---
 
@@ -430,6 +444,7 @@ Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanen
 | 🌾 [early-act-kp26](https://github.com/keyur140/early-act-kp26) | [![DOI](https://zenodo.org/badge/1474823343.svg)](https://zenodo.org/badge/latestdoi/1474823343) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/early-act-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/early-act-kp26) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18015/badge)](https://www.bestpractices.dev/projects/18015) | see repo |
 | 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | [![DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra) | coming soon | [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml) |
 | 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | [![DOI](https://zenodo.org/badge/1466028595.svg)](https://zenodo.org/badge/latestdoi/1466028595) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/FS-AI-OPEN/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/FS-AI-OPEN) | coming soon | [![tests](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml) |
+| 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
 
 All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
 
