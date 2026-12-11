@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/keyur140">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;9+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported." alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;9+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported.;The+KP26+Method+%C2%B7+checkable+by+anyone" alt="Typing intro"/>
   </a>
 </p>
 
@@ -24,6 +24,8 @@
 **KP26 Research Lab** is the umbrella for all of my research. Every project on this page is a KP26 Research Lab project. The lab is an independent research name: it is not a registered company and not part of Brunel University London.
 
 **Verified, not just trusted.** Each study is preregistered on OSF, sealed with SHA-256 fingerprints, and reports its misses and null results in public.
+
+**How the lab works.** Every project is built on one blueprint, **[the KP26 Method](https://github.com/keyur140/kp26-method)**: freeze the plan first, one master seed, fingerprint every file, code writes every number, prove it works on known answers, report everything. It is the lab's main engine, and the [section below](#-the-kp26-method-the-labs-main-engine) shows how it works.
 
 📫 [kp26.research.lab@gmail.com](mailto:kp26.research.lab@gmail.com) · 🆔 [ORCID 0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) · 𝕏 [@KP26_RESEARCH](https://x.com/KP26_RESEARCH)
 
@@ -79,6 +81,7 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
   <img src="https://img.shields.io/badge/registered%20results%20out-2-00B894?style=flat-square" alt="2 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-555555?style=flat-square" alt="SHA-256 locked"/>
+  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/built%20on-the%20KP26%20Method-257de0?style=flat-square" alt="Built on the KP26 Method"/></a>
 </p>
 
 ```mermaid
@@ -93,6 +96,37 @@ flowchart LR
     style E fill:#fde8dd,stroke:#E69F00
     style F fill:#d9f2ec,stroke:#00B894
 ```
+
+---
+
+## 📐 The KP26 Method: the lab's main engine
+
+<p align="center">
+  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.0.0-257de0?style=for-the-badge" alt="KP26 Method v1.0.0"/></a>
+  <img src="https://img.shields.io/badge/used%20in-9%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 9 public repos"/>
+  <img src="https://img.shields.io/badge/checklist-20%20items-f47230?style=for-the-badge" alt="20-item checklist"/>
+</p>
+
+⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine. All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+
+```mermaid
+flowchart LR
+    F["🧊 Freeze the plan<br/>before the data"]:::a --> S["🎲 One master seed"]:::b --> H["🔏 Fingerprint<br/>every file"]:::c
+    H --> N["🧮 Code writes<br/>every number"]:::a --> P["✅ Prove it works<br/>on known answers"]:::b --> R["📢 Report everything"]:::c
+    classDef a fill:#257de0,color:#fff,stroke:#257de0
+    classDef b fill:#6c5ce7,color:#fff,stroke:#6c5ce7
+    classDef c fill:#f47230,color:#fff,stroke:#f47230
+```
+
+Every study repository follows the same protocol:
+
+- **Preregistered.** Hypotheses and analysis plans are registered on OSF *before* the confirmatory data are touched.
+- **Cryptographically sealed.** Plans, code, prompts and run outputs are fingerprinted with SHA-256; EARLY-ACT and fsai-open also publish Merkle roots.
+- **Known-answer gates.** Where AI models are scored, a model must pass a test with known answers before its scores count.
+- **Validated on fake worlds.** Study pipelines must find a planted effect, and find nothing when there is none.
+- **Honest by design.** Null results, failures and deviations are logged in public (for example, EARLY-ACT's red warnings came before only 1.7% of spikes).
+- **One master seed.** All randomness comes from one seed, usually the freeze date, with a separate seed for development data ([seed standard](https://github.com/keyur140/kp26-method/blob/main/SEED_STANDARD.md)).
+- **Open licences.** Study code under MIT or AGPL-3.0 (see the table below); study data, documents and benchmarks under CC BY 4.0. Versions released under MIT stay MIT forever.
 
 ---
 
@@ -220,6 +254,7 @@ flowchart LR
 
 The benchmarks are the exams. Underneath them, the public projects share a few reusable engines:
 
+- ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps.
 - 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap.
 - 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
@@ -227,34 +262,8 @@ The benchmarks are the exams. Underneath them, the public projects share a few r
 - 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them. *Inside:* five ResNet teachers, rules kept only when 3 of 5 agree, and scrambled-rule placebos.
 - 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints. *Inside:* a CAN bridge, a VCU emulator, perception, SLAM, planning and an outside referee.
 - 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated. *Inside:* an intent parser, an orchestrator, a conductor layer, a prompt compiler and a MIDI route.
-- 📐 **Method toolkit** · [kp26-method](https://github.com/keyur140/kp26-method). The KP26 Method as reusable code for new projects. *Inside:* `kp26kit` with seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, and fingerprinted precache manifests for offline web apps.
 
 They share one low-cost setup: free public data, open-weight models that can run on your own machine with Ollama, and often **USD 0** in API costs.
-
----
-
-## 🛡️ The KP26 method
-
-📐 **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint, now in its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
-
-```mermaid
-flowchart LR
-    F["🧊 Freeze the plan<br/>before the data"]:::a --> S["🎲 One master seed"]:::b --> H["🔏 Fingerprint<br/>every file"]:::c
-    H --> N["🧮 Code writes<br/>every number"]:::a --> P["✅ Prove it works<br/>on known answers"]:::b --> R["📢 Report everything"]:::c
-    classDef a fill:#257de0,color:#fff,stroke:#257de0
-    classDef b fill:#6c5ce7,color:#fff,stroke:#6c5ce7
-    classDef c fill:#f47230,color:#fff,stroke:#f47230
-```
-
-Every study repository follows the same protocol:
-
-- **Preregistered.** Hypotheses and analysis plans are registered on OSF *before* the confirmatory data are touched.
-- **Cryptographically sealed.** Plans, code, prompts and run outputs are fingerprinted with SHA-256; EARLY-ACT and fsai-open also publish Merkle roots.
-- **Known-answer gates.** Where AI models are scored, a model must pass a test with known answers before its scores count.
-- **Validated on fake worlds.** Study pipelines must find a planted effect, and find nothing when there is none.
-- **Honest by design.** Null results, failures and deviations are logged in public (for example, EARLY-ACT's red warnings came before only 1.7% of spikes).
-- **One master seed.** All randomness comes from one seed, usually the freeze date, with a separate seed for development data ([seed standard](https://github.com/keyur140/kp26-method/blob/main/SEED_STANDARD.md)).
-- **Open licences.** Study code under MIT or AGPL-3.0 (see the table below); study data, documents and benchmarks under CC BY 4.0. Versions released under MIT stay MIT forever.
 
 ---
 
