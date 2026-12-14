@@ -109,7 +109,7 @@ flowchart LR
   <a href="https://github.com/keyur140/kp26-method/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/kp26kit%20tests-272%20%28107%20adversarial%29-00b894?style=for-the-badge" alt="kp26kit: 272 tests, 107 adversarial"/></a>
 </p>
 
-⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo ([10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075)). All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); latest, v1.2.1: [10.5281/zenodo.25186407](https://doi.org/10.5281/zenodo.25186407)). All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
 
 **New in v1.2 (December 2026).** v1.2.0 added the 🧙 **[KP26 Wizard](https://github.com/keyur140/kp26-method/blob/main/docs/WIZARD.md)**, an optional guide that sets up, checks, drafts and helps publish a project, and the 🪑 **[Otla](https://github.com/keyur140/kp26-method/blob/main/docs/OTLA.md)** module for community problems. The AI is optional and is never allowed to write the freeze file or the hashes. v1.2.1 is a security and integrity hardening release that answers an adversarial code review: [SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md) lists the 17 rules the code must keep and the test for each, and [ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md) lists every known problem and limit. The method text itself is unchanged since v1.1.0.
 
@@ -388,6 +388,15 @@ Every study repository follows the same protocol:
 | Security rules, each with a test | 17 ([SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)) |
 | Runtime dependencies | none (Python standard library only) |
 | Still open | no outside review yet; no container sandbox for AI-written code |
+
+**KP26 Method, every release and its archive**
+
+| Version | What it added | Zenodo DOI |
+|---|---|---|
+| v1.2.1 | Security and integrity hardening | [10.5281/zenodo.25186407](https://doi.org/10.5281/zenodo.25186407) |
+| v1.2.0 | KP26 Wizard and the Otla module | [10.5281/zenodo.25177589](https://doi.org/10.5281/zenodo.25177589) |
+| v1.1.0 | Fixes from an outside technical review | [10.5281/zenodo.25102987](https://doi.org/10.5281/zenodo.25102987) |
+| v1.0.0 | First release, registered on OSF ([10.17605/OSF.IO/XTE3M](https://doi.org/10.17605/OSF.IO/XTE3M)) | [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075) |
 
 </details>
 
