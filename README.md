@@ -77,7 +77,7 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
 
 <p align="center">
   <img src="https://img.shields.io/badge/OSF%20preregistrations-9-0072B2?style=flat-square&logo=osf&logoColor=white" alt="9 OSF preregistrations"/>
-  <img src="https://img.shields.io/badge/public%20research%20repos-9-6C5CE7?style=flat-square&logo=github" alt="9 public research repos"/>
+  <img src="https://img.shields.io/badge/public%20research%20repos-10-6C5CE7?style=flat-square&logo=github" alt="10 public research repos"/>
   <img src="https://img.shields.io/badge/registered%20results%20out-2-00B894?style=flat-square" alt="2 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-555555?style=flat-square" alt="SHA-256 locked"/>
@@ -167,6 +167,7 @@ Every study repository follows the same protocol:
 | 🌾 **[EARLY-ACT practice runs](https://github.com/keyur140/early-act-kp26)** | Before the registered test: does the software work on the world, East Africa and India, and on fake worlds? | World: 75 countries, **6,587** series; East Africa: 10 countries, 323 markets; India: 57 city markets | Error vs "no change" at 3 months: **11.8%** lower (world), **8.9%** (East Africa), **12.0%** (India). Fake-world validation **11 of 11** | 🧪 Exploratory |
 | 🌾 **[EARLY-ACT model ladder](https://github.com/keyur140/early-act-kp26/blob/main/docs/STAGE_A_PAPER.md)** | Which of 9 forecasting models beats "no change"? | 9 models, from persistence to a conformal ensemble, on hidden years | Best skill: boosted trees **+11.9%**; conformal ensemble **+11.3%** with the best-calibrated 80% ranges (80.9%) | ✅ Registered result |
 | 🌾 **[EARLY-ACT live track](https://github.com/keyur140/early-act-kp26#live-stage-sealed-monthly-issues)** | Do forecasts sealed before the prices exist hold up month after month? | Practice issue 2026-12: **6,653** series, 1,487 markets, 51 countries, 1 to 12 months ahead ([report](https://github.com/keyur140/early-act-kp26/blob/main/live/reports/practice-2026-12.md)) | No scores yet: first 1-month scores March 2027. Red warnings sealed at 3 months: **8** of 6,653 | ⏳ Live, sealed monthly |
+| 🌊 **[MEWS practice runs](https://github.com/keyur140/MEWS)** | Can free public data forecast irregular border crossings and migrant deaths together, 1 to 24 months ahead? Monthly totals by route only, never anything about a person | 5 routes scored, **300** monthly forecasts, practice years 2014 to 2018; 2019 onward locked; **57** tests | 3 months ahead the main model beat "same month last year" on **5 of 5** routes; 8-in-10 ranges held **79%**. Of 5 registered questions, **2** supported (H2, H4) and **3** not (H1, H3, H5) | 🧪 Practice years only, not findings. OSF registration is the next step |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
 | 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4** (each with 1 test significant in the opposite direction). Parser **48/48** | ✅ Registered result |
 | 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.2.2 |
@@ -297,6 +298,26 @@ Every study repository follows the same protocol:
 | 6 | May 2027 | 49 | 16.7% |
 | 12 | Nov 2027 | 135 | 20.1% |
 
+**MEWS practice run** (release 0.2.5, run `20261214T144439Z_exploratory`, years 2014 to 2018 only; not findings. Error compared with "the same month one year earlier")
+
+| Route | 1 mo | 3 mo | 6 mo | 12 mo | 24 mo | Inside 8-in-10 range (3 mo) |
+|---|---|---|---|---|---|---|
+| EU: Central Mediterranean | 60% better | 42% better | 42% better | 35% better | 34% better | 93% |
+| EU: Eastern Mediterranean | 77% better | 51% better | 18% better | 7% better | 12% better | 62% |
+| US: southwest land border | 50% better | 29% better | 16% better | 16% better | 117% worse | 92% |
+| EU: Western Balkans | 75% better | 49% better | 37% better | 20% better | 30% better | 62% |
+| EU: Western Mediterranean | 34% better | 2% better | 3% better | 18% worse | 13% better | 85% |
+
+| | Registered question | Practice result |
+|---|---|---|
+| H1 | Beats the simple benchmark 3 months ahead on at least 4 of 6 routes | not supported (1 of 6 routes significant) |
+| H2 | One model trained on all routes predicts surge months better than one model per route | **supported** (smallest corrected p = 0.006) |
+| H3 | Sea-weather data improve 1-month forecasts on sea routes, not on land routes | not supported (smallest corrected p = 0.221) |
+| H4 | Months with more crossings have more recorded deaths | **supported** (smallest corrected p = 0.006) |
+| H5 | A local AI model with names hidden improves the early-warning ranking | not supported (smallest corrected p = 1.000) |
+
+The repository also reports that the Central Mediterranean result depends on its 3x safety cap (not significant with a 10x cap). The registered test on the locked years decides; these numbers do not.
+
 **Meaning Translator, exploratory results** (the confirmatory run is registered)
 
 | Study | Question | Result so far |
@@ -426,7 +447,7 @@ This is a self-test, not a measured detection rate: the attacks were chosen by t
 The benchmarks are the exams. Underneath them, the public projects share a few reusable engines:
 
 - ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps. Since v1.2: the optional KP26 Wizard and the Otla module for community problems, with the rule that the AI never writes the freeze file or the hashes. Since v1.2.2: a Hello World example with an offline app and a break-it evaluation.
-- 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap.
+- 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap. Also [MEWS](https://github.com/keyur140/MEWS): monthly forecasts of irregular border crossings and migrant deaths on six routes, 1 to 24 months ahead, from free public data. It works only with monthly totals by route and country, never anything about a person. Practice years only so far; the OSF registration is the next step.
 - 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
 - 🕉️ **Ethics as testable instructions** · [Universal Ethical Charter test campaign](https://osf.io/2thbc/). Gives a model the Charter as its instructions and measures whether its behaviour changes, against UNESCO, OECD, and Floridi and Cowls. *Inside:* length-matched controls, a reciprocity-removed variant, a conflict protocol and a frozen held-out confirmatory run.
@@ -628,6 +649,7 @@ Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanen
 | 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | [v0.1.0](https://github.com/keyur140/keyurtattva-orchestra/releases/tag/v0.1.0) | [![DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra) | coming soon | [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml) |
 | 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | [v0.2.0](https://github.com/keyur140/FS-AI-OPEN/releases/tag/v0.2.0) | [![DOI](https://zenodo.org/badge/1466028595.svg)](https://zenodo.org/badge/latestdoi/1466028595) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/FS-AI-OPEN/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/FS-AI-OPEN) | coming soon | [![tests](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml) |
 | 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [v1.2.2](https://github.com/keyur140/kp26-method/releases/tag/v1.2.2) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
+| 🌊 [MEWS](https://github.com/keyur140/MEWS) | no release yet (version 0.2.5 in the repository) | after the first release | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/MEWS/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/MEWS) | coming soon | [![tests](https://github.com/keyur140/MEWS/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/MEWS/actions/workflows/tests.yml) |
 
 All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
 
