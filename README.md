@@ -102,13 +102,16 @@ flowchart LR
 ## 📐 The KP26 Method: the lab's main engine
 
 <p align="center">
-  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.0.0-257de0?style=for-the-badge" alt="KP26 Method v1.0.0"/></a>
+  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.2.1-257de0?style=for-the-badge" alt="KP26 Method v1.2.1"/></a>
   <img src="https://img.shields.io/badge/used%20in-9%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 9 public repos"/>
   <img src="https://img.shields.io/badge/checklist-20%20items-f47230?style=for-the-badge" alt="20-item checklist"/>
   <a href="https://osf.io/xte3m/"><img src="https://img.shields.io/badge/OSF-xte3m-00b894?style=for-the-badge" alt="OSF registration xte3m"/></a>
+  <a href="https://github.com/keyur140/kp26-method/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/kp26kit%20tests-272%20%28107%20adversarial%29-00b894?style=for-the-badge" alt="kp26kit: 272 tests, 107 adversarial"/></a>
 </p>
 
 ⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo ([10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075)). All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+
+**New in v1.2 (December 2026).** v1.2.0 added the 🧙 **[KP26 Wizard](https://github.com/keyur140/kp26-method/blob/main/docs/WIZARD.md)**, an optional guide that sets up, checks, drafts and helps publish a project, and the 🪑 **[Otla](https://github.com/keyur140/kp26-method/blob/main/docs/OTLA.md)** module for community problems. The AI is optional and is never allowed to write the freeze file or the hashes. v1.2.1 is a security and integrity hardening release that answers an adversarial code review: [SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md) lists the 17 rules the code must keep and the test for each, and [ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md) lists every known problem and limit. The method text itself is unchanged since v1.1.0.
 
 ```mermaid
 flowchart LR
@@ -146,21 +149,25 @@ Every study repository follows the same protocol:
 
 | Benchmark | What it tests | Size | Key numbers so far | Status |
 |:---|:---|:---|:---|:---|
-| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25 | 🔒 Preregistered |
+| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25. Every item passed a 9-round screen by two modern models | 🔒 Preregistered |
 | 🗣️ **[Meaning Gate](https://github.com/keyur140/meaning-translator/tree/main/benchmark)** | Does a model actually use a person's word-to-number dictionary? | **40** known-answer games + 10 evidence games | **2 of 6** open models pass the 90% line (gpt-oss-120b and Qwen 3.8 27B, 40/40) | 🔒 Preregistered |
-| 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers) | 🔒 Preregistered |
+| 🗣️ **[Meaning Translator, three studies](https://github.com/keyur140/meaning-translator)** | Do two people mean the same number by "probably"? Can AI predict one person's meaning? Does a translator note help? | Public human rating datasets; LLM agents carrying real people's dictionaries; 6-arm experiment | Exploratory: pairs of people disagree **80%** and **76%** of the time (p = .006 after Holm); no AI beat the plain group average; translator vs "please clarify" tiny (dz = −0.09, p = .28) | 🔒 Preregistered |
+| 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers). Simulation: **84%** power for a planted 10% narrowing, **6%** false alarms | 🔒 Preregistered |
 | 🌱 **[Assistant Idea-Diversity Benchmark](https://github.com/keyur140/monoculture-alarm)** | Do AI assistants offer narrow research ideas, and can a "diversity charter" widen them? | **300** questions × 3 models × 3 assistant styles × 5 proposals | No numbers until the confirmatory run | 🔒 Preregistered |
 | 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory |
 | 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Logic score validated against FOLIO and LogiQA, with GSM8K and an MMLU knowledge control. Confirmatory run pending | 🔒 Preregistered |
 | 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered |
+| 🫀 **[ECG-age learner experiment](https://github.com/keyur140/ai-to-learner-ecg-age)** | Do the AI's cues beat feedback-only practice by at least 3 points (H1), and beat scrambled cues (H7)? | 4 groups; confirmatory plan **1,002** learners per group; pilot 30 per group, one model | Pilot: H1 **not supported** (−3.9 points); H7 **+6.6** points (Holm p = 0.02). Fake-world validation **26 of 31** expectations met, false "yes" for H1 **0.00%** | 🔒 Preregistered |
 | 🕉️ **[Universal Ethical Charter test campaign](https://osf.io/2thbc/)** | Does giving an LLM the Charter as its instructions change how it behaves, and is any change due to the content rather than the length? | 9 runs (Run 8 confirmatory, on held-out scenarios). Scenarios on truthfulness, honesty, harm and over-refusal, fairness, reciprocity, accountability and more. Compared with no framework, generic text, UNESCO, OECD, and Floridi and Cowls | Exploratory Run 1: **no detectable effect** on one strong model (reported, not part of the confirmatory tests) | 🔒 Preregistered |
 | 🌾 **[EARLY-ACT sealed forecasts](https://github.com/keyur140/early-act-kp26)** | Can sealed forecasts warn of food price spikes 1-12 months ahead? | **516,400** forecasts, 81 countries (Stage A) | **11.3%** less error than "no change" at 3 months; 80% ranges held **80.9%**. Red warnings came before only 1.7% of spikes | ✅ Registered result |
+| 🌾 **[EARLY-ACT practice runs](https://github.com/keyur140/early-act-kp26)** | Before the registered test: does the software work on the world, East Africa and India, and on fake worlds? | World: 75 countries, **6,587** series; East Africa: 10 countries, 323 markets; India: 57 city markets | Error vs "no change" at 3 months: **11.8%** lower (world), **8.9%** (East Africa), **12.0%** (India). Fake-world validation **11 of 11** | 🧪 Exploratory |
 | 🌾 **[EARLY-ACT model ladder](https://github.com/keyur140/early-act-kp26/blob/main/docs/STAGE_A_PAPER.md)** | Which of 9 forecasting models beats "no change"? | 9 models, from persistence to a conformal ensemble, on hidden years | Best skill: boosted trees **+11.9%**; conformal ensemble **+11.3%** with the best-calibrated 80% ranges (80.9%) | ✅ Registered result |
 | 🌾 **[EARLY-ACT live track](https://github.com/keyur140/early-act-kp26#live-stage-sealed-monthly-issues)** | Do forecasts sealed before the prices exist hold up month after month? | Practice issue 2026-12: **6,653** series, 1,487 markets, 51 countries, 1 to 12 months ahead ([report](https://github.com/keyur140/early-act-kp26/blob/main/live/reports/practice-2026-12.md)) | No scores yet: first 1-month scores March 2027. Red warnings sealed at 3 months: **8** of 6,653 | ⏳ Live, sealed monthly |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
-| 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4**. Parser **48/48** | ✅ Registered result |
-| 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.0.0 |
-| 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **15/15** events and **4/4** inspections clean; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
+| 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4** (each with 1 test significant in the opposite direction). Parser **48/48** | ✅ Registered result |
+| 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.2.1 |
+| 📐 **[kp26kit test suite](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)** | Does the method's own toolkit keep its promises, also against hostile project files, lock files and AI-written code? | **272** tests, **107** of them adversarial; **17** security rules, each with a test | All pass in CI on Python 3.10, 3.12 and 3.13. Not yet reviewed by an outside person, and no container sandbox for AI-written code ([ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md)) | 🧪 Self-tested |
+| 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **8/8** safety scenarios; **15/15** events and **4/4** inspections clean; **11/11** real-time runs; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
 
 <details>
 <summary><b>📊 Leaderboards (click to open)</b></summary>
@@ -247,6 +254,141 @@ Every study repository follows the same protocol:
 | MusicGen | 0.0279 | 0.0427 | 0.0268 |
 | Stable Audio Open | 0.0236 | 0.0285 | **0.0105** |
 
+**Orchestral benchmark, confirmatory tests** (pipeline vs plain, Holm-corrected, 48 requests × 3 seeds; from [RUN_RECORD.md](https://github.com/keyur140/keyurtattva-orchestra/blob/main/results/RUN_RECORD.md))
+
+| Generator | Measure | Median difference | p (Holm) | Supported? |
+|---|---|---|---|---|
+| MIDI route | prompt adherence | +0.0077 | 7.1e-11 | ✅ yes (r = 0.96) |
+| MIDI route | section clarity | −0.167 | 0.559 | ❌ no |
+| MIDI route | dynamics accuracy | **+0.920** | 1.4e-12 | ✅ yes (r = 1.00) |
+| MIDI route | structure | +0.200 | 0.00013 | ✅ yes (r = 0.77) |
+| MusicGen | prompt adherence | −0.0019 | 0.015 | ❌ opposite direction |
+| MusicGen | section clarity | 0.000 | 1.0 | ❌ no |
+| MusicGen | dynamics accuracy | −0.084 | 0.720 | ❌ no |
+| MusicGen | structure | +0.097 | 1.0 | ❌ no |
+| Stable Audio Open | prompt adherence | −0.0034 | 0.015 | ❌ opposite direction |
+| Stable Audio Open | section clarity | +0.056 | 1.0 | ❌ no |
+| Stable Audio Open | dynamics accuracy | −0.009 | 1.0 | ❌ no |
+| Stable Audio Open | structure | 0.000 | 1.0 | ❌ no |
+
+**EARLY-ACT practice runs** (exploratory, 3 months ahead, run before the registered test)
+
+| Measure | World (75 countries, 6,587 series) | East Africa (10 countries, 323 markets) | India (57 city markets) |
+|---|---|---|---|
+| Error compared with "no change" | **11.8%** lower (95% interval 10.5% to 13.0%) | 8.9% lower | 12.0% lower |
+| Real prices inside the 80% range | 79.5% | 80.3% | 79.6% |
+| Spikes that got a red warning first | 2.0% | 4.3% | 4.5% |
+| Red warnings that were right | 53% | 51% | 29% |
+| Useful up to | 12 months | 6 months | 6 months |
+| Registered questions passed | H1a, H1b, H2, H3 (not H4) | H1a, H1b, H2, H3 (not H4) | H1a, H1b, H3, H4 (not H2) |
+
+**EARLY-ACT live track, practice issue 2026-12** (sealed forecasts, not results; 6,653 series at each horizon)
+
+| Months ahead | Target month | Red warnings | Average spike chance |
+|---|---|---|---|
+| 1 | Dec 2026 | 0 | 7.4% |
+| 2 | Jan 2027 | 6 | 10.5% |
+| 3 (main horizon) | Feb 2027 | **8** | 11.9% |
+| 6 | May 2027 | 49 | 16.7% |
+| 12 | Nov 2027 | 135 | 20.1% |
+
+**Meaning Translator, exploratory results** (the confirmatory run is registered)
+
+| Study | Question | Result so far |
+|---|---|---|
+| 1. Measure | How often do two people disagree (by 5 points or more) on a probability word? | **80%** (Illinois) and **76%** (Zonination) of the time, above the 50% line (p = .006 after Holm) |
+| Negative words | How do local models read the 8 negative probability words? | **24 to 39** points higher than people. "Probably not": people 20%, models 60 to 75% |
+| 2. Predict | Can an AI predict one person's probability words? | No AI beat the plain group average (8.8 vs 9.3 points for the best AI); 6 people per domain |
+| 3. Fix | Does a translator note cut the listener's error? | Any help lowered it (no help 1.35, with help 0.93 to 1.08). Translator vs "please clarify": dz = −0.09, p = .28. Formal verdict *uninformative*: no local model passed the gate |
+
+**Monoculture Alarm, power simulation** (24 fields, 50 simulations per row, primary dose test)
+
+| Planted narrowing | Mean β (SD units) | Power (p < .05) | Called "equivalent to zero" (±0.2 SD) |
+|---|---|---|---|
+| none (null) | −0.00 | 6% | 72% |
+| 5% | −0.09 | 26% | 52% |
+| 10% | −0.24 | **84%** | 2% |
+| 20% | −0.55 | 100% | 0% |
+
+<sub>False-alarm check with 10 fields: the Webb wild bootstrap rejected a true null 5% of the time (cluster SEs alone: 10%). Pilot first-stage check failed (β = −0.68 SD, one-sided p = 0.82), so the country comparison became a gated secondary test.</sub>
+
+**ECG age, Experiment A pilot** (post-test accuracy; one model, 30 learners per group, so it cannot settle anything)
+
+| Run | No training | Feedback only | AI cues | Scrambled cues | H1: cues minus feedback | H7: cues minus scrambled |
+|---|---|---|---|---|---|---|
+| Main | 49.9% | 69.2% | 65.3% | 58.7% | −3.9 points (not supported) | **+6.6** points, Holm p = 0.02 |
+| Blinded | 44.7% | 66.0% | 66.6% | 63.0% | +0.7 points (not supported) | +3.6 points, Holm p = 0.13 |
+
+**ECG age, synthetic validation** (fake worlds with known answers; 1,002 learners per group, 4,000 simulated studies per point)
+
+| Property | Result |
+|---|---|
+| False "yes" for H1 when there is no real difference | 0.00% |
+| Welch test alone, no real difference | 5.2% |
+| Chance of "yes" for H1 if the true gain is 3 / 3.5 / 4 points | 49% / 97% / 99.95% |
+| Holm family-wise error | 3.75% |
+| Expectations met across 6 fake worlds | **26 of 31** |
+| Two runs from scratch | byte-identical |
+
+**Discovery Horizon, benchmark make-up** (1,012 items; 206 practice, 806 locked)
+
+| Field | Items | | Locked foresight items by model cutoff | Items |
+|---|---|---|---|---|
+| Physics | 262 | | cutoff 1875 | 106 |
+| Chemistry | 241 | | cutoff 1899 | 109 |
+| Medicine / biology | 273 | | cutoff 1913 | 198 |
+| Invention / engineering | 236 | | cutoff 1930 | 165 |
+
+**Discovery Horizon, screening rounds** (an item both modern control models get wrong is faulty: repaired once, dropped if it fails again)
+
+| Round | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| Items screened | 500 | 214 | 164 | 127 | 219 | 218 | 49 | 28 | 6 |
+| Both controls wrong | 21 | 15 | 16 | 13 | 4 | 3 | 20 | 5 | 2 |
+
+**Wake-up Engine, other exploratory measures** (21 development papers)
+
+| Measure | Result |
+|---|---|
+| Engine model recognized the paper | 14 of 21; all 8 engine hits among them (plain search shows the same split) |
+| Disguised-text check | no loss (4.67 vs 4.44, p = 0.51) |
+| Forward test, mean usefulness (1 to 5) | engine **3.10**, random from the same search 2.18, random old papers 1.45 |
+| Judge agreement (applicability) | alpha 0.559 |
+| Self-checks | 11 of 11 passed |
+
+**Logic × AI test kit** (preregistered; no confirmatory numbers yet)
+
+| Part | What is fixed |
+|---|---|
+| Solvers | 28 open-weight models × 3 reasoning modes = **80** solver units; no human participants |
+| Known-answer gates | G1 to G7, each with a consequence fixed in the preregistration |
+| Self-checks | C1 to C12: key numbers recomputed a second, independent way in every run |
+| Multiverse | 72 analysis variants per hypothesis (exploratory robustness check) |
+| Seeds | development seed 7110526; registered items (seed 20261026) locked until the freeze |
+| Tests | 42 |
+
+**fsai-open test suite** (synthetic-validated; not yet run on the real car)
+
+| Check | Result |
+|---|---|
+| Automatic checks | **194** passed, 0 failed |
+| Safety scenarios ending as the rules require | 8 of 8, identical fingerprints on re-run |
+| Simulated competition runs (acceleration, skidpad, autocross, 10-lap trackdrive) | 15 of 15 clean |
+| Inspection runs | 4 of 4 clean |
+| Real-time ROS 2 runs in Docker | 11 of 11 clean |
+| Stress runs with trackside clutter | 1 of 3 and 2 of 3 runs clean (one phantom cone in the map, no cone hit) |
+| Cone detection on real LiDAR | 75%, against 95% in simulation |
+
+**kp26kit, the method's own toolkit** (release v1.2.1)
+
+| Check | Result |
+|---|---|
+| Automated tests | **272**, all passing on Python 3.10, 3.12 and 3.13 |
+| Adversarial security tests | 107 |
+| Security rules, each with a test | 17 ([SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)) |
+| Runtime dependencies | none (Python standard library only) |
+| Still open | no outside review yet; no container sandbox for AI-written code |
+
 </details>
 
 <sub>🧪 Exploratory and pilot numbers are first signs, not findings. 🔒 Preregistered studies get their real answer from the locked confirmatory run.</sub>
@@ -255,7 +397,7 @@ Every study repository follows the same protocol:
 
 The benchmarks are the exams. Underneath them, the public projects share a few reusable engines:
 
-- ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps.
+- ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps. Since v1.2: the optional KP26 Wizard and the Otla module for community problems, with the rule that the AI never writes the freeze file or the hashes.
 - 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap.
 - 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
@@ -280,6 +422,7 @@ Can AI wake "sleeping beauty" papers before they wake on their own?
 - Exploratory back-test: hidden paper in top 10 of 1,000 for **8 of 21** (38%) vs **1%** by luck
 - Engine ranked it higher than hybrid search (MRR **0.254 vs 0.197**) but tied on top-10 hits (p = 0.75)
 - Forward-test usefulness: engine **3.10** vs random old papers **1.45**
+- Registered; the confirmatory run is next. Release v0.2.0: [10.5281/zenodo.25073846](https://doi.org/10.5281/zenodo.25073846)
 
 <img src="https://img.shields.io/badge/OSF-H948R-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/cost-%240-00B894?style=flat-square" alt="cost"/> <img src="https://img.shields.io/badge/self--checks-11%2F11-00B894?style=flat-square" alt="self-checks"/>
 
@@ -292,6 +435,7 @@ Does logical reasoning predict who gains most from an AI assistant?
 - **28** open-weight models × 3 reasoning modes = **80** solver units
 - Assistant plants one subtle error on half the hard items to test error-catching
 - Exact answer keys from a logic engine; **72**-variant multiverse; **42** tests
+- Release v0.3.0: [10.5281/zenodo.25074008](https://doi.org/10.5281/zenodo.25074008)
 
 <img src="https://img.shields.io/badge/OSF-6H89J-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/cost-USD%200-00B894?style=flat-square" alt="cost"/>
 
@@ -444,18 +588,18 @@ Every public repository and the licence it carries, refreshed automatically ever
 
 Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanent DOI. Each repository runs the **OpenSSF Scorecard** (Open Source Security Foundation, Linux Foundation) security check and its own automated tests, and the **OpenSSF Best Practices** badge is added as each repository is registered. All badges are live.
 
-| Repository | Zenodo DOI (latest release) | OpenSSF Scorecard | OpenSSF Best Practices | Tests |
-|:---|:---|:---|:---|:---|
-| 😴 [wakeup-engine](https://github.com/keyur140/wakeup-engine) | [![DOI](https://zenodo.org/badge/1474599710.svg)](https://zenodo.org/badge/latestdoi/1474599710) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/wakeup-engine/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/wakeup-engine) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18001/badge)](https://www.bestpractices.dev/projects/18001) | [![tests](https://github.com/keyur140/wakeup-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/wakeup-engine/actions/workflows/tests.yml) |
-| 🧠 [logic-x-ai](https://github.com/keyur140/logic-x-ai) | [![DOI](https://zenodo.org/badge/1474519658.svg)](https://zenodo.org/badge/latestdoi/1474519658) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/logic-x-ai/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/logic-x-ai) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18002/badge)](https://www.bestpractices.dev/projects/18002) | [![tests](https://github.com/keyur140/logic-x-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/logic-x-ai/actions/workflows/tests.yml) |
-| 🌱 [monoculture-alarm](https://github.com/keyur140/monoculture-alarm) | [![DOI](https://zenodo.org/badge/1435973917.svg)](https://zenodo.org/badge/latestdoi/1435973917) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/monoculture-alarm/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/monoculture-alarm) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18004/badge)](https://www.bestpractices.dev/projects/18004) | [![tests](https://github.com/keyur140/monoculture-alarm/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/monoculture-alarm/actions/workflows/tests.yml) |
-| 🔭 [discovery-horizon](https://github.com/keyur140/discovery-horizon) | [![DOI](https://zenodo.org/badge/1474816433.svg)](https://zenodo.org/badge/latestdoi/1474816433) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/discovery-horizon/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/discovery-horizon) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18005/badge)](https://www.bestpractices.dev/projects/18005) | [![tests](https://github.com/keyur140/discovery-horizon/actions/workflows/checks.yml/badge.svg)](https://github.com/keyur140/discovery-horizon/actions/workflows/checks.yml) |
-| 🗣️ [meaning-translator](https://github.com/keyur140/meaning-translator) | [![DOI](https://zenodo.org/badge/1474808584.svg)](https://zenodo.org/badge/latestdoi/1474808584) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/meaning-translator/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/meaning-translator) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18007/badge)](https://www.bestpractices.dev/projects/18007) | [![tests](https://github.com/keyur140/meaning-translator/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/meaning-translator/actions/workflows/tests.yml) |
-| 🫀 [ai-to-learner-ecg-age](https://github.com/keyur140/ai-to-learner-ecg-age) | [![DOI](https://zenodo.org/badge/1474807967.svg)](https://zenodo.org/badge/latestdoi/1474807967) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/ai-to-learner-ecg-age/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/ai-to-learner-ecg-age) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18014/badge)](https://www.bestpractices.dev/projects/18014) | [![tests](https://github.com/keyur140/ai-to-learner-ecg-age/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/ai-to-learner-ecg-age/actions/workflows/tests.yml) |
-| 🌾 [early-act-kp26](https://github.com/keyur140/early-act-kp26) | [![DOI](https://zenodo.org/badge/1474823343.svg)](https://zenodo.org/badge/latestdoi/1474823343) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/early-act-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/early-act-kp26) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18015/badge)](https://www.bestpractices.dev/projects/18015) | see repo |
-| 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | [![DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra) | coming soon | [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml) |
-| 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | [![DOI](https://zenodo.org/badge/1466028595.svg)](https://zenodo.org/badge/latestdoi/1466028595) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/FS-AI-OPEN/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/FS-AI-OPEN) | coming soon | [![tests](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml) |
-| 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
+| Repository | Latest tag | Zenodo DOI (latest release) | OpenSSF Scorecard | OpenSSF Best Practices | Tests |
+|:---|:---|:---|:---|:---|:---|
+| 😴 [wakeup-engine](https://github.com/keyur140/wakeup-engine) | [v0.2.0](https://github.com/keyur140/wakeup-engine/releases/tag/v0.2.0) | [![DOI](https://zenodo.org/badge/1474599710.svg)](https://zenodo.org/badge/latestdoi/1474599710) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/wakeup-engine/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/wakeup-engine) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18001/badge)](https://www.bestpractices.dev/projects/18001) | [![tests](https://github.com/keyur140/wakeup-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/wakeup-engine/actions/workflows/tests.yml) |
+| 🧠 [logic-x-ai](https://github.com/keyur140/logic-x-ai) | [v0.3.0](https://github.com/keyur140/logic-x-ai/releases/tag/v0.3.0) | [![DOI](https://zenodo.org/badge/1474519658.svg)](https://zenodo.org/badge/latestdoi/1474519658) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/logic-x-ai/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/logic-x-ai) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18002/badge)](https://www.bestpractices.dev/projects/18002) | [![tests](https://github.com/keyur140/logic-x-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/logic-x-ai/actions/workflows/tests.yml) |
+| 🌱 [monoculture-alarm](https://github.com/keyur140/monoculture-alarm) | [v0.5.0](https://github.com/keyur140/monoculture-alarm/releases/tag/v0.5.0) | [![DOI](https://zenodo.org/badge/1435973917.svg)](https://zenodo.org/badge/latestdoi/1435973917) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/monoculture-alarm/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/monoculture-alarm) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18004/badge)](https://www.bestpractices.dev/projects/18004) | [![tests](https://github.com/keyur140/monoculture-alarm/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/monoculture-alarm/actions/workflows/tests.yml) |
+| 🔭 [discovery-horizon](https://github.com/keyur140/discovery-horizon) | [v0.6.0](https://github.com/keyur140/discovery-horizon/releases/tag/v0.6.0) | [![DOI](https://zenodo.org/badge/1474816433.svg)](https://zenodo.org/badge/latestdoi/1474816433) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/discovery-horizon/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/discovery-horizon) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18005/badge)](https://www.bestpractices.dev/projects/18005) | [![tests](https://github.com/keyur140/discovery-horizon/actions/workflows/checks.yml/badge.svg)](https://github.com/keyur140/discovery-horizon/actions/workflows/checks.yml) |
+| 🗣️ [meaning-translator](https://github.com/keyur140/meaning-translator) | [v0.3.1.post1](https://github.com/keyur140/meaning-translator/releases/tag/v0.3.1.post1) | [![DOI](https://zenodo.org/badge/1474808584.svg)](https://zenodo.org/badge/latestdoi/1474808584) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/meaning-translator/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/meaning-translator) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18007/badge)](https://www.bestpractices.dev/projects/18007) | [![tests](https://github.com/keyur140/meaning-translator/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/meaning-translator/actions/workflows/tests.yml) |
+| 🫀 [ai-to-learner-ecg-age](https://github.com/keyur140/ai-to-learner-ecg-age) | [v1.0.1](https://github.com/keyur140/ai-to-learner-ecg-age/releases/tag/v1.0.1) | [![DOI](https://zenodo.org/badge/1474807967.svg)](https://zenodo.org/badge/latestdoi/1474807967) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/ai-to-learner-ecg-age/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/ai-to-learner-ecg-age) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18014/badge)](https://www.bestpractices.dev/projects/18014) | [![tests](https://github.com/keyur140/ai-to-learner-ecg-age/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/ai-to-learner-ecg-age/actions/workflows/tests.yml) |
+| 🌾 [early-act-kp26](https://github.com/keyur140/early-act-kp26) | [v0.1.0](https://github.com/keyur140/early-act-kp26/releases/tag/v0.1.0) | [![DOI](https://zenodo.org/badge/1474823343.svg)](https://zenodo.org/badge/latestdoi/1474823343) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/early-act-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/early-act-kp26) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18015/badge)](https://www.bestpractices.dev/projects/18015) | see repo |
+| 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | [v0.1.0](https://github.com/keyur140/keyurtattva-orchestra/releases/tag/v0.1.0) | [![DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra) | coming soon | [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml) |
+| 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | [v0.2.0](https://github.com/keyur140/FS-AI-OPEN/releases/tag/v0.2.0) | [![DOI](https://zenodo.org/badge/1466028595.svg)](https://zenodo.org/badge/latestdoi/1466028595) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/FS-AI-OPEN/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/FS-AI-OPEN) | coming soon | [![tests](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml) |
+| 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [v1.2.1](https://github.com/keyur140/kp26-method/releases/tag/v1.2.1) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
 
 All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
 
@@ -473,7 +617,7 @@ All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://z
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
 | Universal Ethical Charter for AI: test campaign | [osf.io/2thbc](https://osf.io/2thbc/) |
-| 📐 The KP26 Method v1.0.0 (method registration) | [osf.io/xte3m](https://osf.io/xte3m/) (submitted 2026-12-11; public after OSF's approval period) |
+| 📐 The KP26 Method v1.0.0 (method registration) | [10.17605/OSF.IO/XTE3M](https://doi.org/10.17605/OSF.IO/XTE3M) (registered 2026-12-11) |
 
 ---
 
