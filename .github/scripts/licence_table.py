@@ -16,9 +16,15 @@ OWNER = os.environ.get("OWNER", "keyur140")
 API = "https://api.github.com"
 TOKEN = os.environ.get("GH_TOKEN", "")
 START, END = "<!-- LICENCES:START -->", "<!-- LICENCES:END -->"
+# Used only while a repository has no description on GitHub. The repository's own description wins.
+FALLBACK = {
+    "MEWS": "Open Migration Early-Warning and Scenario System: forecasts irregular border crossings and migrant "
+            "deaths 1 to 24 months ahead from free public data. Monthly totals only, never individuals.",
+}
+
 ICON = {"early-act-kp26": "🌾", "ai-to-learner-ecg-age": "🫀", "meaning-translator": "🗣️", "monoculture-alarm": "🌱",
         "keyurtattva-orchestra": "🎻", "logic-x-ai": "🧠", "discovery-horizon": "🔭", "wakeup-engine": "😴",
-        "FS-AI-OPEN": "🏎️", "kp26-method": "📐"}
+        "FS-AI-OPEN": "🏎️", "kp26-method": "📐", "MEWS": "🌊"}
 CC = re.compile(r"CC BY 4\.0|Creative Commons Attribution 4\.0", re.I)
 CC_NCND = re.compile(r"CC BY-NC-ND 4\.0|Attribution-NonCommercial-NoDerivatives 4\.0", re.I)
 
@@ -65,7 +71,7 @@ def row(r):
         docs_src += text(name, branch, "README.md")
     docs = "CC BY-NC-ND 4.0" if CC_NCND.search(docs_src) else "CC BY 4.0" if CC.search(docs_src) else ""
     com = f"✅ [COMMERCIAL.md]({base}COMMERCIAL.md)" if "COMMERCIAL.md" in files else ""
-    what = (r.get("description") or "").replace("|", "/").strip()
+    what = (r.get("description") or FALLBACK.get(name, "")).replace("|", "/").strip()
     return f"| {ICON.get(name, '📦')} [{name}]({r['html_url']}) | {what} | {code} | {docs} | {com} |"
 
 
