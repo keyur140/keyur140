@@ -76,7 +76,7 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
 ## 🔬 Research at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OSF%20preregistrations-12-0072B2?style=flat-square&logo=osf&logoColor=white" alt="12 OSF preregistrations"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-13-0072B2?style=flat-square&logo=osf&logoColor=white" alt="13 OSF registrations"/>
   <img src="https://img.shields.io/badge/public%20research%20repos-11-6C5CE7?style=flat-square&logo=github" alt="11 public research repos"/>
   <img src="https://img.shields.io/badge/registered%20results%20out-3-00B894?style=flat-square" alt="3 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
@@ -103,13 +103,13 @@ flowchart LR
 
 <p align="center">
   <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.2.2-257de0?style=for-the-badge" alt="KP26 Method v1.2.2"/></a>
-  <img src="https://img.shields.io/badge/used%20in-9%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 9 public repos"/>
+  <img src="https://img.shields.io/badge/used%20in-11%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 11 public repos"/>
   <img src="https://img.shields.io/badge/checklist-20%20items-f47230?style=for-the-badge" alt="20-item checklist"/>
   <a href="https://osf.io/xte3m/"><img src="https://img.shields.io/badge/OSF-xte3m-00b894?style=for-the-badge" alt="OSF registration xte3m"/></a>
   <a href="https://github.com/keyur140/kp26-method/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/kp26kit%20tests-319%20%28107%20adversarial%29-00b894?style=for-the-badge" alt="kp26kit: 319 tests, 107 adversarial"/></a>
 </p>
 
-⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); latest, v1.2.2: [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054)). All nine public KP26 repositories on this page are built on it. It has its own repository: the full method written from the code of the nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); latest, v1.2.2: [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054)). All eleven public KP26 research repositories on this page are built on it. It has its own repository: the full method written from the code of the first nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
 
 **New in v1.2 (December 2026).** v1.2.0 added the 🧙 **[KP26 Wizard](https://github.com/keyur140/kp26-method/blob/main/docs/WIZARD.md)**, an optional guide that sets up, checks, drafts and helps publish a project, and the 🪑 **[Otla](https://github.com/keyur140/kp26-method/blob/main/docs/OTLA.md)** module for community problems. The AI is optional and is never allowed to write the freeze file or the hashes. v1.2.1 is a security and integrity hardening release that answers an adversarial code review: [SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md) lists the rules the code must keep (20 as of v1.2.2) and the test for each, and [ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md) lists every known problem and limit. The method text itself is unchanged since v1.1.0.
 
@@ -677,6 +677,8 @@ All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://z
 **🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS](https://keyur140.github.io/MEWS/) · [MEWS worldwide](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/)
 
 ## 📚 Preregistrations
+
+Thirteen OSF registrations: eleven study plans, the Charter test campaign and the method itself. MEWS also has a separate OSF registration of its results.
 
 | Study | OSF |
 |---|---|
