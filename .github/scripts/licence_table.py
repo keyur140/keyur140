@@ -24,7 +24,8 @@ FALLBACK = {
 
 ICON = {"early-act-kp26": "🌾", "ai-to-learner-ecg-age": "🫀", "meaning-translator": "🗣️", "monoculture-alarm": "🌱",
         "keyurtattva-orchestra": "🎻", "logic-x-ai": "🧠", "discovery-horizon": "🔭", "wakeup-engine": "😴",
-        "FS-AI-OPEN": "🏎️", "kp26-method": "📐", "MEWS": "🌊"}
+        "FS-AI-OPEN": "🏎️", "kp26-method": "📐", "MEWS": "🌊",
+        "regional-opportunity-finder-kp26": "🧭"}
 CC = re.compile(r"CC BY 4\.0|Creative Commons Attribution 4\.0", re.I)
 CC_NCND = re.compile(r"CC BY-NC-ND 4\.0|Attribution-NonCommercial-NoDerivatives 4\.0", re.I)
 

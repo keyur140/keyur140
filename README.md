@@ -76,9 +76,9 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
 ## 🔬 Research at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OSF%20preregistrations-9-0072B2?style=flat-square&logo=osf&logoColor=white" alt="9 OSF preregistrations"/>
-  <img src="https://img.shields.io/badge/public%20research%20repos-10-6C5CE7?style=flat-square&logo=github" alt="10 public research repos"/>
-  <img src="https://img.shields.io/badge/registered%20results%20out-2-00B894?style=flat-square" alt="2 registered results"/>
+  <img src="https://img.shields.io/badge/OSF%20preregistrations-12-0072B2?style=flat-square&logo=osf&logoColor=white" alt="12 OSF preregistrations"/>
+  <img src="https://img.shields.io/badge/public%20research%20repos-11-6C5CE7?style=flat-square&logo=github" alt="11 public research repos"/>
+  <img src="https://img.shields.io/badge/registered%20results%20out-3-00B894?style=flat-square" alt="3 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-555555?style=flat-square" alt="SHA-256 locked"/>
   <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/built%20on-the%20KP26%20Method-257de0?style=flat-square" alt="Built on the KP26 Method"/></a>
@@ -143,6 +143,7 @@ Every study repository follows the same protocol:
 | Project | Registered result |
 |---|---|
 | 🌾 **[EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26)**<br/><sub>Early warning of food price spikes worldwide</sub> | Stage A on hidden years (2020-01 to 2026-11): **11.3% less error than "no change"** three months ahead over **516,400 forecasts in 81 countries**; 80% ranges held the real price **80.9%** of the time. H1a, H1b, H2, H3 supported; H4 (rainfall) not. Red warnings are weak: they came before 1.7% of spikes. [OSF](https://doi.org/10.17605/OSF.IO/8EYXK) · [Stage A files](https://doi.org/10.17605/OSF.IO/Q3MY5) |
+| 🌊 **[MEWS](https://github.com/keyur140/MEWS)**<br/><sub>Early warning for irregular migration routes, monthly totals only</sub> | Registered test on the locked years (2019 onward, run 15 Dec 2026): three months ahead the main model had less error than "same month last year" on **6 of 6 routes**, by 29% to 66%, significant on **5 of 6**; its 8-in-10 ranges held the real number **90%** of the time. **H1 and H4 supported; H2, H3 and H5 not** (neither local AI model improved the early-warning list). [OSF plan](https://doi.org/10.17605/OSF.IO/24W5N) · [OSF results](https://doi.org/10.17605/OSF.IO/QRDEG) |
 | 🎻 **[KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra)**<br/><sub>Structured prompt conditioning for AI music</sub> | Full run, **1,152 pieces**: when the pipeline writes the score (MIDI route) **3 of 4** hypotheses supported, dynamics accuracy **+0.92**, dynamic range **+22.2 dB**. Prompt-only text-to-audio (MusicGen, Stable Audio) **0 of 4**. *Structure helps when you control the score; prompts alone do not carry it.* [OSF](https://doi.org/10.17605/OSF.IO/AMBGF) |
 
 ---
@@ -167,7 +168,9 @@ Every study repository follows the same protocol:
 | 🌾 **[EARLY-ACT practice runs](https://github.com/keyur140/early-act-kp26)** | Before the registered test: does the software work on the world, East Africa and India, and on fake worlds? | World: 75 countries, **6,587** series; East Africa: 10 countries, 323 markets; India: 57 city markets | Error vs "no change" at 3 months: **11.8%** lower (world), **8.9%** (East Africa), **12.0%** (India). Fake-world validation **11 of 11** | 🧪 Exploratory |
 | 🌾 **[EARLY-ACT model ladder](https://github.com/keyur140/early-act-kp26/blob/main/docs/STAGE_A_PAPER.md)** | Which of 9 forecasting models beats "no change"? | 9 models, from persistence to a conformal ensemble, on hidden years | Best skill: boosted trees **+11.9%**; conformal ensemble **+11.3%** with the best-calibrated 80% ranges (80.9%) | ✅ Registered result |
 | 🌾 **[EARLY-ACT live track](https://github.com/keyur140/early-act-kp26#live-stage-sealed-monthly-issues)** | Do forecasts sealed before the prices exist hold up month after month? | Practice issue 2026-12: **6,653** series, 1,487 markets, 51 countries, 1 to 12 months ahead ([report](https://github.com/keyur140/early-act-kp26/blob/main/live/reports/practice-2026-12.md)) | No scores yet: first 1-month scores March 2027. Red warnings sealed at 3 months: **8** of 6,653 | ⏳ Live, sealed monthly |
-| 🌊 **[MEWS practice runs](https://github.com/keyur140/MEWS)** | Can free public data forecast irregular border crossings and migrant deaths together, 1 to 24 months ahead? Monthly totals by route only, never anything about a person | 5 routes scored, **300** monthly forecasts, practice years 2014 to 2018; 2019 onward locked; **57** tests | 3 months ahead the main model beat "same month last year" on **5 of 5** routes; 8-in-10 ranges held **79%**. Of 5 registered questions, **2** supported (H2, H4) and **3** not (H1, H3, H5) | 🧪 Practice years only, not findings. OSF registration is the next step |
+| 🌊 **[MEWS registered test](https://github.com/keyur140/MEWS#registered-results-confirmatory-test-2019-onward)** | Can free public data forecast irregular border crossings and migrant deaths together, 1 to 24 months ahead? Monthly totals by route only, never anything about a person | 6 routes, target months from 2019-01, 12 registered tests (Holm-corrected), **76** tests | 3 months ahead: **29% to 66%** less error than "same month last year" on 6 of 6 routes (5 significant); 8-in-10 ranges held **90%**. **2 of 5** questions supported (H1, H4); H2, H3, H5 not | ✅ Registered result |
+| 🌊 **[MEWS study 2, worldwide](https://github.com/keyur140/MEWS#study-2-one-worldwide-model-tested-on-the-future)** | Does one worldwide model beat "same month last year" on forecasts sealed before the real numbers exist? | 10 routes on three continents; the test is the 12 sealed monthly issues 2027-01 to 2027-12 | No result yet. On practice data the author has seen: 36% closer than the simple guess at 3 months; 79.5% inside the 80% ranges | 🔒 Registered ([osf.io/4th9d](https://osf.io/4th9d)); test runs on or after 1 June 2028 |
+| 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26)** | Which new products and industries is a place most likely to grow next? Classic formula (A) against machine learning (B) against checked AI (C) | 226 countries, Indian states, districts and talukas; **43** known-answer checks, **38** tests | Exploratory, early years only (countries, 2007 to 2009): mean AUC **0.729** (B) against **0.671** (A) over 222 countries; known-answer checks **43 of 43** | 🔒 Registered ([OSF](https://doi.org/10.17605/OSF.IO/CSDQ5)); test years sealed, AI method still running |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
 | 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4** (each with 1 test significant in the opposite direction). Parser **48/48** | ✅ Registered result |
 | 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.2.2 |
@@ -298,25 +301,38 @@ Every study repository follows the same protocol:
 | 6 | May 2027 | 49 | 16.7% |
 | 12 | Nov 2027 | 135 | 20.1% |
 
-**MEWS practice run** (release 0.2.5, run `20261214T144439Z_exploratory`, years 2014 to 2018 only; not findings. Error compared with "the same month one year earlier")
+**MEWS registered test** (release 0.2.5, run `20261215T004757Z_confirmatory`, target months from 2019-01 onward, preregistered at [osf.io/24w5n](https://osf.io/24w5n); error compared with "the same month one year earlier")
 
 | Route | 1 mo | 3 mo | 6 mo | 12 mo | 24 mo | Inside 8-in-10 range (3 mo) |
 |---|---|---|---|---|---|---|
-| EU: Central Mediterranean | 60% better | 42% better | 42% better | 35% better | 34% better | 93% |
-| EU: Eastern Mediterranean | 77% better | 51% better | 18% better | 7% better | 12% better | 62% |
-| US: southwest land border | 50% better | 29% better | 16% better | 16% better | 117% worse | 92% |
-| EU: Western Balkans | 75% better | 49% better | 37% better | 20% better | 30% better | 62% |
-| EU: Western Mediterranean | 34% better | 2% better | 3% better | 18% worse | 13% better | 85% |
+| EU: Central Mediterranean | 62% better | 46% better | 30% better | 4% better | 32% better | 96% |
+| EU: Eastern Mediterranean | 73% better | 56% better | 33% better | 9% better | 16% better | 95% |
+| UK: English Channel | 75% better | 66% better | 56% better | 32% better | 65% better | 85% |
+| US: southwest land border | 72% better | 57% better | 47% better | 27% better | 40% better | 79% |
+| EU: Western Balkans | 74% better | 58% better | 47% better | 17% better | 40% better | 90% |
+| EU: Western Mediterranean | 48% better | 29% better | 11% better | 30% worse | 18% worse | 92% |
 
-| | Registered question | Practice result |
+| | Registered question | Registered result |
 |---|---|---|
-| H1 | Beats the simple benchmark 3 months ahead on at least 4 of 6 routes | not supported (1 of 6 routes significant) |
-| H2 | One model trained on all routes predicts surge months better than one model per route | **supported** (smallest corrected p = 0.006) |
-| H3 | Sea-weather data improve 1-month forecasts on sea routes, not on land routes | not supported (smallest corrected p = 0.221) |
-| H4 | Months with more crossings have more recorded deaths | **supported** (smallest corrected p = 0.006) |
-| H5 | A local AI model with names hidden improves the early-warning ranking | not supported (smallest corrected p = 1.000) |
+| H1 | Beats the simple benchmark 3 months ahead on at least 4 of 6 routes | **supported** (5 of 6 routes significant; not significant: Western Med) |
+| H2 | One model trained on all routes predicts surge months better than one model per route | not supported (shared model 6% worse on surge months; corrected p 1.000) |
+| H3 | Sea-weather data improve 1-month forecasts on sea routes, not on land routes | not supported (sea routes: no gain, corrected p 1.000) |
+| H4 | Months with more crossings have more recorded deaths | **supported** (elasticity 0.34, 95% CI 0.20 to 0.47; corrected p 0.004) |
+| H5 | A local AI model with names hidden improves the early-warning ranking | not supported (Qwen: NDCG@25 gain -0.006; Llama: -0.003; corrected p 1.000) |
 
-The repository also reports that the Central Mediterranean result depends on its 3x safety cap (not significant with a 10x cap). The registered test on the locked years decides; these numbers do not.
+H4 is a link in recorded data, not proof of cause. On the practice years (2014 to 2018) the answers were different: H2 and H4 were supported and H1 was not. The registered test decides. The repository also records a check made after the run (its issue 29): one UK month in the frozen data was a day short, and re-scoring with the full month changed none of the 12 test decisions.
+
+**Regional Opportunity Finder, first signs** (version 0.5.0; exploratory, early years only; the registered test years are sealed)
+
+| Fact | Value |
+|---|---|
+| Machine learning (B) against the classic relatedness formula (A), countries, 'today' years 2007 to 2009 | mean AUC 0.729 against 0.671; difference +0.057 (95% range 0.046 to 0.068); 222 countries |
+| Top-10 suggestions that came true within 5 years | about 14 in 100 (B), 10 in 100 (A), 3 in 100 (random) |
+| Known-answer checks on real data | 43 of 43 passed |
+| Automatic tests | 38 pass |
+| AI method (C) on real data | running: the sealed run started on 15 December 2026 |
+| Speed of the AI step without a GPU (4 CPUs) | 72.5 s per answer (Qwen2.5 7B), 87.2 s (Llama 3.1 8B) |
+| Registered test years (2012, 2015; India 2005 to 2013) | sealed; no result exists yet |
 
 **Meaning Translator, exploratory results** (the confirmatory run is registered)
 
@@ -447,7 +463,8 @@ This is a self-test, not a measured detection rate: the attacks were chosen by t
 The benchmarks are the exams. Underneath them, the public projects share a few reusable engines:
 
 - ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps. Since v1.2: the optional KP26 Wizard and the Otla module for community problems, with the rule that the AI never writes the freeze file or the hashes. Since v1.2.2: a Hello World example with an offline app and a break-it evaluation.
-- 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap. Also [MEWS](https://github.com/keyur140/MEWS): monthly forecasts of irregular border crossings and migrant deaths on six routes, 1 to 24 months ahead, from free public data. It works only with monthly totals by route and country, never anything about a person. Practice years only so far; the OSF registration is the next step.
+- 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap. Also [MEWS](https://github.com/keyur140/MEWS): monthly forecasts of irregular border crossings and migrant deaths on six routes, 1 to 24 months ahead, from free public data. It works only with monthly totals by route and country, never anything about a person. Its registered test on the locked years (2019 onward) supported 2 of 5 questions; a second, worldwide study is registered and will be scored on sealed 2027 forecasts.
+- 🧭 **Economic opportunity ranking** · [Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26). Ranks the new products and industries that countries and Indian states, districts and talukas are most likely to grow next, from free public trade, jobs and census data. *Inside:* an exact relatedness and complexity engine, 6 methods from the classic formula to machine learning and checked AI that may only re-order candidates using numbers code computed, a rolling history test, 43 known-answer checks, and a safety policy that never recommends weapons or explosives.
 - 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
 - 🕉️ **Ethics as testable instructions** · [Universal Ethical Charter test campaign](https://osf.io/2thbc/). Gives a model the Charter as its instructions and measures whether its behaviour changes, against UNESCO, OECD, and Floridi and Cowls. *Inside:* length-matched controls, a reciprocity-removed variant, a conflict protocol and a frozen held-out confirmatory run.
@@ -651,11 +668,14 @@ Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanen
 | 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | [v0.1.0](https://github.com/keyur140/keyurtattva-orchestra/releases/tag/v0.1.0) | [![DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra) | coming soon | [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml) |
 | 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | [v0.2.0](https://github.com/keyur140/FS-AI-OPEN/releases/tag/v0.2.0) | [![DOI](https://zenodo.org/badge/1466028595.svg)](https://zenodo.org/badge/latestdoi/1466028595) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/FS-AI-OPEN/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/FS-AI-OPEN) | coming soon | [![tests](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml) |
 | 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [v1.2.2](https://github.com/keyur140/kp26-method/releases/tag/v1.2.2) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
-| 🌊 [MEWS](https://github.com/keyur140/MEWS) | no release yet (version 0.2.5 in the repository) | after the first release | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/MEWS/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/MEWS) | coming soon | [![tests](https://github.com/keyur140/MEWS/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/MEWS/actions/workflows/tests.yml) |
+| 🌊 [MEWS](https://github.com/keyur140/MEWS) | [v0.2.5](https://github.com/keyur140/MEWS/tree/v0.2.5) | after the first archived release | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/MEWS/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/MEWS) | coming soon | [![tests](https://github.com/keyur140/MEWS/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/MEWS/actions/workflows/tests.yml) |
+| 🧭 [regional-opportunity-finder-kp26](https://github.com/keyur140/regional-opportunity-finder-kp26) | [v0.5.0](https://github.com/keyur140/regional-opportunity-finder-kp26/tree/v0.5.0) | after the first archived release | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/regional-opportunity-finder-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/regional-opportunity-finder-kp26) | coming soon | [![tests](https://github.com/keyur140/regional-opportunity-finder-kp26/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/regional-opportunity-finder-kp26/actions/workflows/tests.yml) |
 
 All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
 
 ---
+**🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS](https://keyur140.github.io/MEWS/) · [MEWS worldwide](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/)
+
 ## 📚 Preregistrations
 
 | Study | OSF |
@@ -668,6 +688,9 @@ All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://z
 | AI-to-learner: ECG age | [10.17605/OSF.IO/S8RDX](https://doi.org/10.17605/OSF.IO/S8RDX) |
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
+| MEWS, study 1 (six routes) | [10.17605/OSF.IO/24W5N](https://doi.org/10.17605/OSF.IO/24W5N) · results: [10.17605/OSF.IO/QRDEG](https://doi.org/10.17605/OSF.IO/QRDEG) |
+| MEWS, study 2 (worldwide, sealed 2027 forecasts) | [10.17605/OSF.IO/4TH9D](https://doi.org/10.17605/OSF.IO/4TH9D) |
+| Regional Opportunity Finder | [10.17605/OSF.IO/CSDQ5](https://doi.org/10.17605/OSF.IO/CSDQ5) |
 | Universal Ethical Charter for AI: test campaign | [osf.io/2thbc](https://osf.io/2thbc/) |
 | 📐 The KP26 Method v1.0.0 (method registration) | [10.17605/OSF.IO/XTE3M](https://doi.org/10.17605/OSF.IO/XTE3M) (registered 2026-12-11) |
 
