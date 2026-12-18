@@ -758,7 +758,7 @@ Fourteen OSF registrations: twelve study plans, the Charter test campaign and th
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
 | MEWS, study 1 (six routes) | [10.17605/OSF.IO/24W5N](https://doi.org/10.17605/OSF.IO/24W5N) · results: [10.17605/OSF.IO/QRDEG](https://doi.org/10.17605/OSF.IO/QRDEG) |
-| MEWS, study 2 (worldwide, sealed 2027 forecasts) | [10.17605/OSF.IO/4TH9D](https://doi.org/10.17605/OSF.IO/4TH9D) · practice issue 2026-12 (never scored): [10.17605/OSF.IO/HZKAD](https://doi.org/10.17605/OSF.IO/HZKAD) |
+| MEWS, study 2 (worldwide, sealed 2027 forecasts) | [10.17605/OSF.IO/4TH9D](https://doi.org/10.17605/OSF.IO/4TH9D) · practice issue 2026-12 (never counted): [10.17605/OSF.IO/HZKAD](https://doi.org/10.17605/OSF.IO/HZKAD) |
 | Regional Opportunity Finder | [10.17605/OSF.IO/CSDQ5](https://doi.org/10.17605/OSF.IO/CSDQ5) |
 | Vidya Open (registered 17 Dec 2026) | [10.17605/OSF.IO/2GE6C](https://doi.org/10.17605/OSF.IO/2GE6C) |
 | Universal Ethical Charter for AI: test campaign ([charter-eval](https://github.com/keyur140/charter-eval)) | [osf.io/2thbc](https://osf.io/2thbc/) |
