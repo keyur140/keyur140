@@ -174,7 +174,7 @@ Every study repository follows the same protocol:
 | 🌊 **[MEWS registered test](https://github.com/keyur140/MEWS#registered-results-confirmatory-test-2019-onward)** | Can free public data forecast irregular border crossings and migrant deaths together, 1 to 24 months ahead? Monthly totals by route only, never anything about a person | 6 routes, target months from 2019-01, 12 registered tests (Holm-corrected), **76** tests | 3 months ahead: **29% to 66%** less error than "same month last year" on 6 of 6 routes (5 significant); 8-in-10 ranges held **90%**. **2 of 5** questions supported (H1, H4); H2, H3, H5 not | ✅ Registered result |
 | 🌊 **[MEWS study 2, worldwide](https://github.com/keyur140/MEWS#study-2-one-worldwide-model-tested-on-the-future)** | Does one worldwide model beat "same month last year" on forecasts sealed before the real numbers exist? | 10 routes on three continents; the test is the 12 sealed monthly issues 2027-01 to 2027-12 | No result yet. On practice data the author has seen: 36% closer than the simple guess at 3 months; 79.5% inside the 80% ranges | 🔒 Registered ([osf.io/4th9d](https://osf.io/4th9d)); test runs on or after 1 June 2028 |
 | 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26)** | Which new products and industries is a place most likely to grow next? Classic formula (A) against machine learning (B) against checked AI (C) | 226 countries, Indian states, districts and talukas; **43** known-answer checks, **38** tests | Exploratory, early years only (countries, 2007 to 2009): mean AUC **0.729** (B) against **0.671** (A) over 222 countries; known-answer checks **43 of 43** | 🔒 Registered ([OSF](https://doi.org/10.17605/OSF.IO/CSDQ5)); test years sealed, AI method still running |
-| 📚 **[Vidya Open translation audits](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)** | Is every lesson sentence and button correct in 16 languages before learners see it? | 161 lessons, 6,379 sentences and 1,580 interface texts per language; blind AI audits on fresh samples | **136** blind audits, **60** failed, all fixed and re-audited, all on record. All 161 lessons shown in **16 of 16** languages. All graders are AI; **no native-speaker review yet** | 🧪 Exploratory |
+| 📚 **[Vidya Open translation audits](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)** | Is every lesson sentence and button correct in 16 languages before learners see it? | 161 lessons, 6,379 sentences and 1,580 interface texts per language; blind AI audits on fresh samples | **136** blind audits (**81,372** items graded), **60** failed, all fixed and re-audited, all on record. All 161 lessons shown in **16 of 16** languages, in 8 writing systems, 4 of them right to left. All graders are AI; **no native-speaker review yet** | 🧪 Exploratory |
 | 📚 **[Vidya Open 3-source fact check](https://github.com/keyur140/Vidya-Open)** | Is a fact shown only when 3 independent publisher families agree, and do planted false facts get through? | **1,397** planted false facts (negation, swaps, wrong units); 378 true facts; outside exam claims | **1** of 484 never-seen traps got through, so the checker **fails its own zero rule by one** (guard added). Only **24 of 378** true facts confirmed; outside science claims: **0/95** false and **1/91** true let through | 🧪 Exploratory; registered ([OSF](https://doi.org/10.17605/OSF.IO/2GE6C)) |
 | 📚 **[Vidya Open verified tutor](https://github.com/keyur140/Vidya-Open)** | May the optional AI teacher say only what is in the lesson? Are maths answers right? | **7,436** planted mistakes, **1,852** correct sentences; **2,486** maths exercises | Blocked **7,378** of 7,436 (99.2%); wrongly blocked **0** of 1,852. Maths answers worked out twice by separate methods: **2,486 of 2,486** agree | 🧪 Exploratory |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
@@ -478,6 +478,40 @@ Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not test
 | Accessibility | 0 problems found on 44 screens, including dark mode, battery saver and right-to-left |
 | Rebuild | **5,072 of 5,086** files byte-identical in an empty folder; the other 14 differ only in times, durations and folder paths |
 | People tested | none: computer-only research with simulated learners |
+
+**Vidya Open, the language engine** (from [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md), which code writes from the result files)
+
+| Measure | Result |
+|---|---|
+| Teaching languages | English plus **16**, in **8** writing systems; **4** right to left (Arabic, Dari, Pashto, Urdu), where the whole page mirrors |
+| How a translation is made | open machine translation (NLLB-200) → automatic checks (numbers, signs, meaning, word list, alphabet) → AI review of every sentence and button → blind AI audit on a fresh sample; a language counts only after an audit with **0** serious errors |
+| Blind audits | **136** run, **76** passed, **60** failed and fixed; **81,372** items graded |
+| Numbers in each language's own digits (e.g. Gujarati ૧૨૩, Hindi १२३, Arabic ١٢٣), from Unicode CLDR 48.2.0 | **644,283** number checks, **0** failures; 23 of 23 browser checks |
+| Counted words | follow each language's plural rules (e.g. Russian, Arabic) |
+| Screen sizes, 3 languages incl. right to left | **100** screens, no sideways scrolling on any |
+| Learn a language | a module for each of **7,923** ISO 639-3 languages; **63** Noto fonts for **77** writing systems, downloaded only when needed |
+| Native-speaker review | **none yet**: every language carries the 🟡 AI-graded label |
+
+| Language | Writing system | Direction | Lessons shown | Lesson sentences passing | Interface texts translated | Blind audits (failed) |
+|---|---|---|---|---|---|---|
+| Gujarati | Gujarati | left to right | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 | 21 (8) |
+| Amharic | Ethiopic (Ge'ez) | left to right | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 | 15 (11) |
+| Arabic | Arabic | right to left | 161 of 161 | 6,379 of 6,379 | 1,578 of 1,580 | 6 (3) |
+| Bengali | Bengali | left to right | 161 of 161 | 6,379 of 6,379 | 1,579 of 1,580 | 17 (10) |
+| Chinese (Mandarin) | Chinese, simplified | left to right | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 | 10 (6) |
+| French | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 7 (3) |
+| Hausa | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,576 of 1,580 | 5 (2) |
+| Hindi | Devanagari | left to right | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 | 7 (3) |
+| Indonesian | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 4 (0) |
+| Pashto | Arabic | right to left | 161 of 161 | 6,379 of 6,379 | 1,576 of 1,580 | 8 (4) |
+| Portuguese (Brazil) | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 6 (3) |
+| Dari | Arabic | right to left | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 | 6 (1) |
+| Russian | Cyrillic | left to right | 161 of 161 | 6,379 of 6,379 | 1,575 of 1,580 | 10 (4) |
+| Spanish | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 4 (0) |
+| Swahili | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 5 (1) |
+| Urdu | Arabic | right to left | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 | 5 (1) |
+
+Interface texts not counted as translated are the same in every language (such as "{0} MB"). All graders are AI; no native speaker has checked any language yet.
 
 **KP26 Method, every release and its archive**
 
