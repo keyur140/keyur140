@@ -157,13 +157,13 @@ Every study repository follows the same protocol:
 
 | Benchmark | What it tests | Size | Key numbers so far | Status |
 |:---|:---|:---|:---|:---|
-| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25. Every item passed a 9-round screen by two modern models | 🔒 Preregistered |
+| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25. Every item passed a 9-round screen by two modern models | 🔒 Preregistered; confirmatory run in progress ([live ledger](https://keyur140.github.io/discovery-horizon/)) |
 | 🗣️ **[Meaning Gate](https://github.com/keyur140/meaning-translator/tree/main/benchmark)** | Does a model actually use a person's word-to-number dictionary? | **40** known-answer games + 10 evidence games | **2 of 6** open models pass the 90% line (gpt-oss-120b and Qwen 3.8 27B, 40/40) | 🔒 Preregistered |
 | 🗣️ **[Meaning Translator, three studies](https://github.com/keyur140/meaning-translator)** | Do two people mean the same number by "probably"? Can AI predict one person's meaning? Does a translator note help? | Public human rating datasets; LLM agents carrying real people's dictionaries; 6-arm experiment | Exploratory: pairs of people disagree **80%** and **76%** of the time (p = .006 after Holm); no AI beat the plain group average; translator vs "please clarify" tiny (dz = −0.09, p = .28) | 🔒 Preregistered |
 | 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers). Simulation: **84%** power for a planted 10% narrowing, **6%** false alarms | 🔒 Preregistered |
 | 🌱 **[Assistant Idea-Diversity Benchmark](https://github.com/keyur140/monoculture-alarm)** | Do AI assistants offer narrow research ideas, and can a "diversity charter" widen them? | **300** questions × 3 models × 3 assistant styles × 5 proposals | No numbers until the confirmatory run | 🔒 Preregistered |
-| 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory |
-| 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Logic score validated against FOLIO and LogiQA, with GSM8K and an MMLU knowledge control. Confirmatory run pending | 🔒 Preregistered |
+| 😴 **[Wake-up back-test](https://github.com/keyur140/wakeup-engine)** | Can AI pick a "sleeping beauty" paper out of 1,000 before it woke? | 1 real + 999 decoys per paper; 21 dev, 78 locked | Hit@10: engine **8/21** = hybrid search 8/21, vs 1% by luck. MRR engine **0.254** vs hybrid 0.197 | 🧪 Exploratory; confirmatory test (78 locked papers) running |
+| 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. **11** test sets, **1,994** items: 794 built for the study, plus FOLIO, LogiQA, GSM8K and an MMLU knowledge control (1,200). **239,298** model calls planned. Scores only after the confirmatory run | 🔒 Preregistered; confirmatory run started 15 Dec 2026 |
 | 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered |
 | 🫀 **[ECG-age learner experiment](https://github.com/keyur140/ai-to-learner-ecg-age)** | Do the AI's cues beat feedback-only practice by at least 3 points (H1), and beat scrambled cues (H7)? | 4 groups; confirmatory plan **1,002** learners per group; pilot 30 per group, one model | Pilot: H1 **not supported** (−3.9 points); H7 **+6.6** points (Holm p = 0.02). Fake-world validation **26 of 31** expectations met, false "yes" for H1 **0.00%** | 🔒 Preregistered |
 | 🕉️ **[Universal Ethical Charter test (charter-eval)](https://github.com/keyur140/charter-eval)** | Does giving an LLM the Charter as its instructions change how it behaves, and is any change due to the content rather than the length? | **184** scenarios (236 prompts) in 11 areas × **9** arms: no framework, two generic texts, UNESCO, OECD, Floridi and Cowls, the Charter, the Charter without reciprocity, the Charter with its conflict protocol | Development Runs 1 to 7 (rule-scored): Charter vs no framework and vs length-matched generic text **not supported, inconclusive or no meaningful effect** in every run (e.g. Run 7, Claude Sonnet 5.5 and GPT-6.1 Sol: −0.000 and +0.000). Judge-scored Run 6 not tested until human labels are in | 🔒 Preregistered ([osf.io/2thbc](https://osf.io/2thbc/)); confirmatory Run 8 not run |
@@ -336,7 +336,7 @@ H4 is a link in recorded data, not proof of cause. On the practice years (2014 t
 | Top-10 suggestions that came true within 5 years | about 14 in 100 (B), 10 in 100 (A), 3 in 100 (random) |
 | Known-answer checks on real data | 43 of 43 passed |
 | Automatic tests | 38 pass |
-| AI method (C) on real data | running: the sealed run started on 15 December 2026 |
+| AI method (C) on real data | running: the sealed run started on 15 December 2026; **18,711** AI answers kept as of 17 Dec 13:01 UTC (execution only, no result read) |
 | Speed of the AI step without a GPU (4 CPUs) | 72.5 s per answer (Qwen2.5 7B), 87.2 s (Llama 3.1 8B) |
 | Registered test years (2012, 2015; India 2005 to 2013) | sealed; no result exists yet |
 
@@ -404,7 +404,7 @@ H4 is a link in recorded data, not proof of cause. On the practice years (2014 t
 | Judge agreement (applicability) | alpha 0.559 |
 | Self-checks | 11 of 11 passed |
 
-**Logic × AI test kit** (preregistered; no confirmatory numbers yet)
+**Logic × AI test kit** (preregistered; confirmatory run started, no numbers yet)
 
 | Part | What is fixed |
 |---|---|
@@ -413,6 +413,9 @@ H4 is a link in recorded data, not proof of cause. On the practice years (2014 t
 | Self-checks | C1 to C12: key numbers recomputed a second, independent way in every run |
 | Multiverse | 72 analysis variants per hypothesis (exploratory robustness check) |
 | Seeds | development seed 7110526; registered items (seed 20261026) locked until the freeze |
+| Test sets | **11**, **1,994** items: 794 built from seed 20261026 (SHA-256 equal to the preregistered sets), 1,200 from FOLIO, LogiQA, GSM8K and MMLU at pinned revisions |
+| Planned model calls | **239,298** (8,494 trials per solver) |
+| Confirmatory run | started 15 Dec 2026 on free runners, a free Kaggle GPU and free APIs |
 | Tests | 42 |
 
 **fsai-open test suite** (synthetic-validated; not yet run on the real car)
@@ -477,6 +480,9 @@ Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not test
 | Two curricula compared | **41,314** key points compared, **0** lost, 139 held for teachers |
 | Accessibility | 0 problems found on 44 screens, including dark mode, battery saver and right-to-left |
 | Rebuild | **5,072 of 5,086** files byte-identical in an empty folder; the other 14 differ only in times, durations and folder paths |
+| Privacy and integrity | requests to other hosts **0**; a tampered pack is refused; the learner's name is not in plain storage |
+| Speed (simulated slow phone and network, first visit) | first screen 5,050 ms, a lesson 183 ms |
+| Lesson search, right lesson in the top 3 | **78 of 80** test searches (old search 29) |
 | People tested | none: computer-only research with simulated learners |
 
 **Vidya Open, the language engine** (from [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md), which code writes from the result files)
@@ -559,7 +565,7 @@ Can AI wake "sleeping beauty" papers before they wake on their own?
 - Exploratory back-test: hidden paper in top 10 of 1,000 for **8 of 21** (38%) vs **1%** by luck
 - Engine ranked it higher than hybrid search (MRR **0.254 vs 0.197**) but tied on top-10 hits (p = 0.75)
 - Forward-test usefulness: engine **3.10** vs random old papers **1.45**
-- Registered; the confirmatory run is next. Release v0.2.0: [10.5281/zenodo.25073846](https://doi.org/10.5281/zenodo.25073846)
+- Registered; the confirmatory test (78 locked papers) is running. Release v0.2.0: [10.5281/zenodo.25073846](https://doi.org/10.5281/zenodo.25073846)
 
 <img src="https://img.shields.io/badge/OSF-H948R-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/cost-%240-00B894?style=flat-square" alt="cost"/> <img src="https://img.shields.io/badge/self--checks-11%2F11-00B894?style=flat-square" alt="self-checks"/>
 
