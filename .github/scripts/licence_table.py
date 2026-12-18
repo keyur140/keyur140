@@ -25,9 +25,12 @@ FALLBACK = {
 ICON = {"early-act-kp26": "🌾", "ai-to-learner-ecg-age": "🫀", "meaning-translator": "🗣️", "monoculture-alarm": "🌱",
         "keyurtattva-orchestra": "🎻", "logic-x-ai": "🧠", "discovery-horizon": "🔭", "wakeup-engine": "😴",
         "FS-AI-OPEN": "🏎️", "kp26-method": "📐", "MEWS": "🌊",
-        "regional-opportunity-finder-kp26": "🧭"}
+        "regional-opportunity-finder-kp26": "🧭",
+        "Vidya-Open": "📚", "Charter-Eval": "🕉️", "charter-eval": "🕉️"}
 CC = re.compile(r"CC BY 4\.0|Creative Commons Attribution 4\.0", re.I)
 CC_NCND = re.compile(r"CC BY-NC-ND 4\.0|Attribution-NonCommercial-NoDerivatives 4\.0", re.I)
+# CC BY-SA counts only when a LICENSE-CONTENT or LICENSE-DOCS file grants it (a passing mention elsewhere does not).
+CC_BYSA = re.compile(r"CC BY-SA 4\.0|Attribution-ShareAlike 4\.0", re.I)
 
 
 def get(path):
@@ -67,10 +70,12 @@ def row(r):
     notice = next((f for f in ("NOTICE.md", "LICENSING.md") if f in files), None)
     if code.startswith("AGPL") and notice and "MIT" in text(name, branch, notice):
         code += f" · earlier MIT releases stay MIT ([{notice[:-3]}]({base}{notice}))"
-    docs_src = lic_text + "".join(text(name, branch, f) for f in sorted(files) if f.startswith("LICENSE-DOCS") or f == notice)
-    if not (CC.search(docs_src) or CC_NCND.search(docs_src)) and "README.md" in files:
+    docs_src = lic_text + "".join(text(name, branch, f) for f in sorted(files) if f.startswith(("LICENSE-DOCS", "LICENSE-CONTENT")) or f == notice)
+    content_src = "".join(text(name, branch, f) for f in sorted(files) if f.startswith(("LICENSE-DOCS", "LICENSE-CONTENT")))
+    if not (CC.search(docs_src) or CC_NCND.search(docs_src) or CC_BYSA.search(content_src)) and "README.md" in files:
         docs_src += text(name, branch, "README.md")
-    docs = "CC BY-NC-ND 4.0" if CC_NCND.search(docs_src) else "CC BY 4.0" if CC.search(docs_src) else ""
+    docs = ("CC BY-NC-ND 4.0" if CC_NCND.search(docs_src) else "CC BY 4.0" if CC.search(docs_src)
+            else "CC BY-SA 4.0" if CC_BYSA.search(content_src) else "")
     com = f"✅ [COMMERCIAL.md]({base}COMMERCIAL.md)" if "COMMERCIAL.md" in files else ""
     what = (r.get("description") or FALLBACK.get(name, "")).replace("|", "/").strip()
     return f"| {ICON.get(name, '📦')} [{name}]({r['html_url']}) | {what} | {code} | {docs} | {com} |"
