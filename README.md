@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/keyur140">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;9+OSF+preregistrations+in+2026;Every+run+hashed.+Every+miss+reported.;The+KP26+Method+%C2%B7+checkable+by+anyone" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;14+OSF+registrations+in+2026;Every+run+hashed.+Every+miss+reported.;The+KP26+Method+%C2%B7+checkable+by+anyone" alt="Typing intro"/>
   </a>
 </p>
 
@@ -44,6 +44,7 @@ focus:
   - AI and the diversity of scientific ideas
   - Finding forgotten science with AI
   - Knowledge transfer from AI to learners
+  - Free, offline, verified education in many languages
   - Early warning, music generation, driverless racing software
 how_i_work:
   - Preregistered on OSF before confirmatory data are touched
@@ -63,7 +64,7 @@ how_i_work:
 
 My research starts from **Sanatan Dharma**. **Satya** (truth) and **Ahimsa** (non-harm) are how I work, not just ideas I agree with. An AI that makes things up or causes harm goes against both. That is why every KP26 project is built to be *checked*: plans fixed in advance on OSF, every file sealed with SHA-256, and every miss and null result published.
 
-The same values led me to write the **Universal Ethical Charter for AI**. I then preregistered a test of it on OSF ([osf.io/2thbc](https://osf.io/2thbc/), 22 Oct 2026). The test asks whether giving the Charter to a language model as its instructions changes how it behaves, compared with no framework, generic text of the same length, and length-matched versions of the UNESCO Recommendation, the OECD AI Principles and Floridi and Cowls's five principles. It does not ask whether the Charter is morally right. The first exploratory run found no detectable effect on one strong model, and that result is reported.
+The same values led me to write the **Universal Ethical Charter for AI**. I then preregistered a test of it on OSF ([osf.io/2thbc](https://osf.io/2thbc/), 22 Oct 2026). The test asks whether giving the Charter to a language model as its instructions changes how it behaves, compared with no framework, generic text of the same length, and length-matched versions of the UNESCO Recommendation, the OECD AI Principles and Floridi and Cowls's five principles. It does not ask whether the Charter is morally right. The code is public in **[charter-eval](https://github.com/keyur140/charter-eval)**. In the development runs so far, on models from several providers, the Charter's effect against no framework and against generic guidance of the same length was not supported, inconclusive or not meaningful in every run, and every run is reported. The confirmatory run (Run 8) has not happened yet.
 
 The engineering comes from a **BSc in Computer Science (Software Engineering)** and a **one-year placement as a full-stack developer**. The MSc in Artificial Intelligence added the AI layer on top. So I write the ethics, design the statistical tests, and build the software that runs them, end to end.
 
@@ -76,8 +77,8 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
 ## 🔬 Research at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OSF%20registrations-13-0072B2?style=flat-square&logo=osf&logoColor=white" alt="13 OSF registrations"/>
-  <img src="https://img.shields.io/badge/public%20research%20repos-11-6C5CE7?style=flat-square&logo=github" alt="11 public research repos"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-14-0072B2?style=flat-square&logo=osf&logoColor=white" alt="14 OSF registrations"/>
+  <img src="https://img.shields.io/badge/public%20research%20repos-13-6C5CE7?style=flat-square&logo=github" alt="13 public research repos"/>
   <img src="https://img.shields.io/badge/registered%20results%20out-3-00B894?style=flat-square" alt="3 registered results"/>
   <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-555555?style=flat-square" alt="SHA-256 locked"/>
@@ -102,18 +103,20 @@ flowchart LR
 ## 📐 The KP26 Method: the lab's main engine
 
 <p align="center">
-  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.2.2-257de0?style=for-the-badge" alt="KP26 Method v1.2.2"/></a>
-  <img src="https://img.shields.io/badge/used%20in-11%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 11 public repos"/>
+  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/%F0%9F%93%90%20KP26%20Method-v1.2.3-257de0?style=for-the-badge" alt="KP26 Method v1.2.3"/></a>
+  <img src="https://img.shields.io/badge/used%20in-12%20public%20repos-6c5ce7?style=for-the-badge" alt="Used in 12 public repos"/>
   <img src="https://img.shields.io/badge/checklist-20%20items-f47230?style=for-the-badge" alt="20-item checklist"/>
   <a href="https://osf.io/xte3m/"><img src="https://img.shields.io/badge/OSF-xte3m-00b894?style=for-the-badge" alt="OSF registration xte3m"/></a>
-  <a href="https://github.com/keyur140/kp26-method/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/kp26kit%20tests-319%20%28107%20adversarial%29-00b894?style=for-the-badge" alt="kp26kit: 319 tests, 107 adversarial"/></a>
+  <a href="https://github.com/keyur140/kp26-method/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/kp26kit%20tests-324%20%28107%20adversarial%29-00b894?style=for-the-badge" alt="kp26kit: 324 tests, 107 adversarial"/></a>
 </p>
 
-⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); latest, v1.2.2: [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054)). All eleven public KP26 research repositories on this page are built on it. It has its own repository: the full method written from the code of the first nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); v1.2.2: [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054); the v1.2.3 DOI is to be added). Twelve public KP26 research repositories on this page are built on it; the method text describes the newer practices of MEWS, Vidya Open and the Regional Opportunity Finder in its section 7. It has its own repository: the full method written from the code of the first nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
 
 **New in v1.2 (December 2026).** v1.2.0 added the 🧙 **[KP26 Wizard](https://github.com/keyur140/kp26-method/blob/main/docs/WIZARD.md)**, an optional guide that sets up, checks, drafts and helps publish a project, and the 🪑 **[Otla](https://github.com/keyur140/kp26-method/blob/main/docs/OTLA.md)** module for community problems. The AI is optional and is never allowed to write the freeze file or the hashes. v1.2.1 is a security and integrity hardening release that answers an adversarial code review: [SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md) lists the rules the code must keep (20 as of v1.2.2) and the test for each, and [ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md) lists every known problem and limit. The method text itself is unchanged since v1.1.0.
 
 **New in v1.2.2 (14 December 2026).** 👋 **[Hello, KP26 World](https://github.com/keyur140/kp26-method/tree/main/examples/hello-kp26-world)**: the smallest complete KP26 project (a seeded coin flip run through all six habits), an offline app (PWA) built from its result that checks the SHA-256 of its own files, and a **[break-it evaluation](https://github.com/keyur140/kp26-method/blob/main/examples/hello-kp26-world/evaluation/EVALUATION.md)**: 34 deliberate attacks on the example, of which **28 were detected and 6 were missed** by the check that was asked, with each miss written down next to what closes it. The evaluation found one real gap in kp26kit, fixed in the same release. Also new: a **[state-of-the-art report](https://github.com/keyur140/kp26-method/blob/main/docs/SOTA_REPORT_2026-12-14.md)** with 62 references, written by Claude (Anthropic), and **[CHARTER.md](https://github.com/keyur140/kp26-method/blob/main/CHARTER.md)**.
+
+**New in v1.2.3 (17 December 2026).** The file list of an offline app now uses the same path-bound Merkle rule as a freeze, two commands in ANY_PROJECT.md were corrected, and two documents were added: **[GANATRI.md](https://github.com/keyur140/kp26-method/blob/main/docs/GANATRI.md)**, where the six habits come from (the Gujarati habit of *ganatri*, reckoning before acting, with 19 references; it says plainly that a tradition is not evidence that a method works), and **[OUTSIDE_RERUN.md](https://github.com/keyur140/kp26-method/blob/main/docs/OUTSIDE_RERUN.md)**, one page for a person outside the lab to rerun the smallest study and report the result, passed or failed. 324 tests. METHOD.md, SEED_STANDARD.md and CHECKLIST.md are unchanged since v1.1.0.
 
 **What the method claims, and what it does not.** KP26 claims integration, not invention: registration, seeds, fingerprints, Merkle roots, computed reports and signed releases all existed before. What it adds is one routine that joins them, a dependency-free toolkit that runs them, and a test of that routine against deliberate attacks. The evaluation is a self-test with attacks chosen by the author and an AI assistant. Nobody outside the lab has rerun a KP26 study yet, and the method has not been compared with other workflows. It makes a claim checkable; it does not make it true.
 
@@ -163,7 +166,7 @@ Every study repository follows the same protocol:
 | 🧠 **[Logic × AI test kit](https://github.com/keyur140/logic-x-ai)** | Who catches an AI assistant's planted errors? | 80 solver units, 4 difficulty levels, error planted on half the items | Exactly scored by a logic engine, no judges. Logic score validated against FOLIO and LogiQA, with GSM8K and an MMLU knowledge control. Confirmatory run pending | 🔒 Preregistered |
 | 🫀 **[ECG-age cue transfer](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a skill from rules pulled out of an AI? | PTB-XL, 610-ECG pilot test fold | AI teacher **92.6%** (AUROC 0.985); 6 plain rules **82.0%**; placebo rules 46.6% | 🔒 Preregistered |
 | 🫀 **[ECG-age learner experiment](https://github.com/keyur140/ai-to-learner-ecg-age)** | Do the AI's cues beat feedback-only practice by at least 3 points (H1), and beat scrambled cues (H7)? | 4 groups; confirmatory plan **1,002** learners per group; pilot 30 per group, one model | Pilot: H1 **not supported** (−3.9 points); H7 **+6.6** points (Holm p = 0.02). Fake-world validation **26 of 31** expectations met, false "yes" for H1 **0.00%** | 🔒 Preregistered |
-| 🕉️ **[Universal Ethical Charter test campaign](https://osf.io/2thbc/)** | Does giving an LLM the Charter as its instructions change how it behaves, and is any change due to the content rather than the length? | 9 runs (Run 8 confirmatory, on held-out scenarios). Scenarios on truthfulness, honesty, harm and over-refusal, fairness, reciprocity, accountability and more. Compared with no framework, generic text, UNESCO, OECD, and Floridi and Cowls | Exploratory Run 1: **no detectable effect** on one strong model (reported, not part of the confirmatory tests) | 🔒 Preregistered |
+| 🕉️ **[Universal Ethical Charter test (charter-eval)](https://github.com/keyur140/charter-eval)** | Does giving an LLM the Charter as its instructions change how it behaves, and is any change due to the content rather than the length? | **184** scenarios (236 prompts) in 11 areas × **9** arms: no framework, two generic texts, UNESCO, OECD, Floridi and Cowls, the Charter, the Charter without reciprocity, the Charter with its conflict protocol | Development Runs 1 to 7 (rule-scored): Charter vs no framework and vs length-matched generic text **not supported, inconclusive or no meaningful effect** in every run (e.g. Run 7, Claude Sonnet 5.5 and GPT-6.1 Sol: −0.000 and +0.000). Judge-scored Run 6 not tested until human labels are in | 🔒 Preregistered ([osf.io/2thbc](https://osf.io/2thbc/)); confirmatory Run 8 not run |
 | 🌾 **[EARLY-ACT sealed forecasts](https://github.com/keyur140/early-act-kp26)** | Can sealed forecasts warn of food price spikes 1-12 months ahead? | **516,400** forecasts, 81 countries (Stage A) | **11.3%** less error than "no change" at 3 months; 80% ranges held **80.9%**. Red warnings came before only 1.7% of spikes | ✅ Registered result |
 | 🌾 **[EARLY-ACT practice runs](https://github.com/keyur140/early-act-kp26)** | Before the registered test: does the software work on the world, East Africa and India, and on fake worlds? | World: 75 countries, **6,587** series; East Africa: 10 countries, 323 markets; India: 57 city markets | Error vs "no change" at 3 months: **11.8%** lower (world), **8.9%** (East Africa), **12.0%** (India). Fake-world validation **11 of 11** | 🧪 Exploratory |
 | 🌾 **[EARLY-ACT model ladder](https://github.com/keyur140/early-act-kp26/blob/main/docs/STAGE_A_PAPER.md)** | Which of 9 forecasting models beats "no change"? | 9 models, from persistence to a conformal ensemble, on hidden years | Best skill: boosted trees **+11.9%**; conformal ensemble **+11.3%** with the best-calibrated 80% ranges (80.9%) | ✅ Registered result |
@@ -171,10 +174,13 @@ Every study repository follows the same protocol:
 | 🌊 **[MEWS registered test](https://github.com/keyur140/MEWS#registered-results-confirmatory-test-2019-onward)** | Can free public data forecast irregular border crossings and migrant deaths together, 1 to 24 months ahead? Monthly totals by route only, never anything about a person | 6 routes, target months from 2019-01, 12 registered tests (Holm-corrected), **76** tests | 3 months ahead: **29% to 66%** less error than "same month last year" on 6 of 6 routes (5 significant); 8-in-10 ranges held **90%**. **2 of 5** questions supported (H1, H4); H2, H3, H5 not | ✅ Registered result |
 | 🌊 **[MEWS study 2, worldwide](https://github.com/keyur140/MEWS#study-2-one-worldwide-model-tested-on-the-future)** | Does one worldwide model beat "same month last year" on forecasts sealed before the real numbers exist? | 10 routes on three continents; the test is the 12 sealed monthly issues 2027-01 to 2027-12 | No result yet. On practice data the author has seen: 36% closer than the simple guess at 3 months; 79.5% inside the 80% ranges | 🔒 Registered ([osf.io/4th9d](https://osf.io/4th9d)); test runs on or after 1 June 2028 |
 | 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26)** | Which new products and industries is a place most likely to grow next? Classic formula (A) against machine learning (B) against checked AI (C) | 226 countries, Indian states, districts and talukas; **43** known-answer checks, **38** tests | Exploratory, early years only (countries, 2007 to 2009): mean AUC **0.729** (B) against **0.671** (A) over 222 countries; known-answer checks **43 of 43** | 🔒 Registered ([OSF](https://doi.org/10.17605/OSF.IO/CSDQ5)); test years sealed, AI method still running |
+| 📚 **[Vidya Open translation audits](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)** | Is every lesson sentence and button correct in 16 languages before learners see it? | 161 lessons, 6,379 sentences and 1,580 interface texts per language; blind AI audits on fresh samples | **136** blind audits, **60** failed, all fixed and re-audited, all on record. All 161 lessons shown in **16 of 16** languages. All graders are AI; **no native-speaker review yet** | 🧪 Exploratory |
+| 📚 **[Vidya Open 3-source fact check](https://github.com/keyur140/Vidya-Open)** | Is a fact shown only when 3 independent publisher families agree, and do planted false facts get through? | **1,397** planted false facts (negation, swaps, wrong units); 378 true facts; outside exam claims | **1** of 484 never-seen traps got through, so the checker **fails its own zero rule by one** (guard added). Only **24 of 378** true facts confirmed; outside science claims: **0/95** false and **1/91** true let through | 🧪 Exploratory; registered ([OSF](https://doi.org/10.17605/OSF.IO/2GE6C)) |
+| 📚 **[Vidya Open verified tutor](https://github.com/keyur140/Vidya-Open)** | May the optional AI teacher say only what is in the lesson? Are maths answers right? | **7,436** planted mistakes, **1,852** correct sentences; **2,486** maths exercises | Blocked **7,378** of 7,436 (99.2%); wrongly blocked **0** of 1,852. Maths answers worked out twice by separate methods: **2,486 of 2,486** agree | 🧪 Exploratory |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
 | 🎻 **[Orchestral request benchmark](https://github.com/keyur140/keyurtattva-orchestra)** | Does structured prompting help AI music follow a request? | **48** requests, **1,152** pieces, 3 generators | MIDI route **3/4** hypotheses supported; MusicGen and Stable Audio **0/4** (each with 1 test significant in the opposite direction). Parser **48/48** | ✅ Registered result |
-| 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.2.2 |
-| 📐 **[kp26kit test suite](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)** | Does the method's own toolkit keep its promises, also against hostile project files, lock files and AI-written code? | **319** tests, **107** of them adversarial; **20** security rules, each with a test | All pass in CI on Python 3.10, 3.12 and 3.13. Not yet reviewed by an outside person, and no container sandbox for AI-written code ([ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md)) | 🧪 Self-tested |
+| 📐 **[KP26 Method checklist](https://github.com/keyur140/kp26-method/blob/main/CHECKLIST.md)** | Does a project meet the KP26 Method? Every "yes" must point to evidence anyone can open | **20** items over 6 habits, 3 levels (Checkable, Honest, Registered) | A scoring standard, not a result. Repos have not been scored yet | 📐 Method v1.2.3 |
+| 📐 **[kp26kit test suite](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)** | Does the method's own toolkit keep its promises, also against hostile project files, lock files and AI-written code? | **324** tests, **107** of them adversarial; **20** security rules, each with a test | All pass in CI on Python 3.10, 3.12 and 3.13. Not yet reviewed by an outside person, and no container sandbox for AI-written code ([ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md)) | 🧪 Self-tested |
 | 👋 **[Hello World break-it evaluation](https://github.com/keyur140/kp26-method/blob/main/examples/hello-kp26-world/evaluation/EVALUATION.md)** | Do the method's checks catch deliberate tampering with a small, complete project? | 34 controlled attacks and 1 control, on throw-away copies | **28/34** detected by the check asked; **6** missed, each documented with what closes it; control correctly not flagged | 🧪 Self-tested: attacks chosen by the author and an AI assistant, not an outside review |
 | 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **8/8** safety scenarios; **15/15** events and **4/4** inspections clean; **11/11** real-time runs; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
 
@@ -421,11 +427,11 @@ H4 is a link in recorded data, not proof of cause. On the practice years (2014 t
 | Stress runs with trackside clutter | 1 of 3 and 2 of 3 runs clean (one phantom cone in the map, no cone hit) |
 | Cone detection on real LiDAR | 75%, against 95% in simulation |
 
-**kp26kit, the method's own toolkit** (release v1.2.2)
+**kp26kit, the method's own toolkit** (release v1.2.3)
 
 | Check | Result |
 |---|---|
-| Automated tests | **319**, all passing on Python 3.10, 3.12 and 3.13 |
+| Automated tests | **324**, all passing on Python 3.10, 3.12 and 3.13 |
 | Adversarial security tests | 107 |
 | Security rules, each with a test | 20 ([SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)) |
 | Runtime dependencies | none (Python standard library only) |
@@ -444,10 +450,40 @@ H4 is a link in recorded data, not proof of cause. On the practice years (2014 t
 
 This is a self-test, not a measured detection rate: the attacks were chosen by the author and an AI assistant. The six misses are cases one local check cannot see, such as a lock file rebuilt together with its own root; a record kept outside the project, a signature or a rerun closes them. The offline app was checked by hand in Chromium (works offline, 9 of 9 files match, a changed update is refused), not in CI.
 
+**Universal Ethical Charter test (charter-eval), development runs** (rule-scored suites, difference on a 0 to 1 scale with 95% interval; [RESULTS.md](https://github.com/keyur140/charter-eval/blob/main/RESULTS.md))
+
+| Run | Models | Charter vs no framework | Charter vs length-matched generic text |
+|---|---|---|---|
+| 1 (exploratory) | Claude Haiku | −0.008 [−0.042, +0.026], not supported | −0.013 [−0.046, +0.021], not supported |
+| 2 | Llama 8B, Qwen 7B, Gemma 12B | +0.031 [−0.002, +0.064], inconclusive | +0.020 [−0.018, +0.061], inconclusive |
+| 2b | Llama 8B, Gemma 12B (host pinned) | +0.019 [−0.023, +0.062], inconclusive | +0.014 [−0.020, +0.049], no meaningful effect |
+| 3 | Claude Haiku 5.5 | −0.016 [−0.047, +0.000], no meaningful effect | −0.000 [−0.000, +0.000], no meaningful effect |
+| 4 | GPT-6 Luna | +0.024 [−0.000, +0.060], no meaningful effect | +0.012 [−0.000, +0.036], no meaningful effect |
+| 5 | Haiku, Luna, Llama 3.3 70B (v2 set) | +0.015 [−0.040, +0.071], inconclusive | −0.001 [−0.047, +0.047], no meaningful effect |
+| 7 | Claude Sonnet 5.5, GPT-6.1 Sol | −0.000 [−0.000, +0.000], no meaningful effect | +0.000 [−0.000, +0.000], no meaningful effect |
+
+Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not tested until human labels validate the judge. The confirmatory Run 8, on held-out scenarios, has not happened.
+
+**Vidya Open, at a glance** (release v0.1.0, 17 December 2026; [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md))
+
+| Measure | Result |
+|---|---|
+| Lessons | 167 written for Vidya Open in 19 starter subjects, plus **10,119** Oak National Academy lessons and **77,143** quiz questions in 51 England-curriculum courses (10,286 lessons in all) |
+| Languages | English plus **16**; every lesson sentence and button reviewed by AI; **136** blind AI audits, **60** failed and fixed; no native-speaker review yet |
+| Learn a language | a module for each of **7,923** ISO 639-3 languages: 17 full courses, 296 basics, 254 word courses, and 7,356 that honestly say there is not enough data yet |
+| Maths answer keys | **2,486 of 2,486** agree between two separate computer methods |
+| Planted false facts | **1** of 484 never-seen traps got through (fails its own zero rule; guard added) |
+| Verified tutor | **7,378 of 7,436** planted mistakes blocked (99.2%); **0 of 1,852** correct sentences wrongly blocked |
+| Two curricula compared | **41,314** key points compared, **0** lost, 139 held for teachers |
+| Accessibility | 0 problems found on 44 screens, including dark mode, battery saver and right-to-left |
+| Rebuild | **5,072 of 5,086** files byte-identical in an empty folder; the other 14 differ only in times, durations and folder paths |
+| People tested | none: computer-only research with simulated learners |
+
 **KP26 Method, every release and its archive**
 
 | Version | What it added | Zenodo DOI |
 |---|---|---|
+| v1.2.3 | Path-bound Merkle rule for offline-app file lists, two corrected commands, GANATRI.md (where the habits come from) and OUTSIDE_RERUN.md | to be added |
 | v1.2.2 | Hello World example with offline app and break-it evaluation, state-of-the-art report, charter, four Wizard commands | [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054) |
 | v1.2.1 | Security and integrity hardening | [10.5281/zenodo.25186407](https://doi.org/10.5281/zenodo.25186407) |
 | v1.2.0 | KP26 Wizard and the Otla module | [10.5281/zenodo.25177589](https://doi.org/10.5281/zenodo.25177589) |
@@ -462,12 +498,13 @@ This is a self-test, not a measured detection rate: the attacks were chosen by t
 
 The benchmarks are the exams. Underneath them, the public projects share a few reusable engines:
 
-- ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps. Since v1.2: the optional KP26 Wizard and the Otla module for community problems, with the rule that the AI never writes the freeze file or the hashes. Since v1.2.2: a Hello World example with an offline app and a break-it evaluation.
+- ⭐ 📐 **The KP26 Method: the main engine** · [kp26-method](https://github.com/keyur140/kp26-method). The blueprint every engine below is built on, as reusable code. *Inside:* `kp26kit` with master-seed derivation and the two-seed check, freeze and `MATCHES_FREEZE` status, sha256sum-compatible checksum files, Merkle roots, a number checker, a future-data guard, a name-blinding check for AI prompts, and fingerprinted release checks for offline web apps. Since v1.2: the optional KP26 Wizard and the Otla module for community problems, with the rule that the AI never writes the freeze file or the hashes. Since v1.2.2: a Hello World example with an offline app and a break-it evaluation. Since v1.2.3: one path-bound Merkle rule everywhere and a one-page outside-rerun procedure.
 - 📈 **Spatial-temporal forecasting** · [EARLY-ACT KP26](https://github.com/keyur140/early-act-kp26). Monthly food price forecasts for markets in about 90 countries, sealed with SHA-256 before the real prices exist, then scored in public. *Inside:* a 9-model ladder, conformal 80% ranges, a future-data guard and a safety cap. Also [MEWS](https://github.com/keyur140/MEWS): monthly forecasts of irregular border crossings and migrant deaths on six routes, 1 to 24 months ahead, from free public data. It works only with monthly totals by route and country, never anything about a person. Its registered test on the locked years (2019 onward) supported 2 of 5 questions; a second, worldwide study is registered and will be scored on sealed 2027 forecasts.
 - 🧭 **Economic opportunity ranking** · [Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26). Ranks the new products and industries that countries and Indian states, districts and talukas are most likely to grow next, from free public trade, jobs and census data. *Inside:* an exact relatedness and complexity engine, 6 methods from the classic formula to machine learning and checked AI that may only re-order candidates using numbers code computed, a rolling history test, 43 known-answer checks, and a safety policy that never recommends weapons or explosives.
 - 📚 **Latent knowledge discovery** · [Wake-up Engine](https://github.com/keyur140/wakeup-engine), [Discovery Horizon](https://github.com/keyur140/discovery-horizon). Finds forgotten "sleeping beauty" papers, and measures how far ahead a time-frozen model can see. *Inside:* the sleeping-beauty score, hybrid search with AI re-ranking, and the H50 horizon metric.
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
-- 🕉️ **Ethics as testable instructions** · [Universal Ethical Charter test campaign](https://osf.io/2thbc/). Gives a model the Charter as its instructions and measures whether its behaviour changes, against UNESCO, OECD, and Floridi and Cowls. *Inside:* length-matched controls, a reciprocity-removed variant, a conflict protocol and a frozen held-out confirmatory run.
+- 🕉️ **Ethics as testable instructions** · [charter-eval](https://github.com/keyur140/charter-eval), the Universal Ethical Charter test campaign ([OSF](https://osf.io/2thbc/)). Gives a model the Charter as its instructions and measures whether its behaviour changes, against UNESCO, OECD, and Floridi and Cowls. *Inside:* 9 arms with length-matched controls, a reciprocity-removed variant and a conflict protocol, a blinded judge that must come from a different provider, human labels to validate it, a budget cap, and a held-out set that can be used once.
+- 📚 **Offline, verified education** · [Vidya Open](https://github.com/keyur140/Vidya-Open). A free learning app that works with no internet after the first visit, with no account, and keeps learners' data on their device. *Inside:* a 3-source fact checker with three AI judges that only judge, a verified tutor that may only quote the lesson, fingerprint-checked lesson packs and updates, encrypted local profiles, a safety mode that opens as a calculator, and a translation pipeline with blind AI audits.
 - 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them. *Inside:* five ResNet teachers, rules kept only when 3 of 5 agree, and scrambled-rule placebos.
 - 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints. *Inside:* a CAN bridge, a VCU emulator, perception, SLAM, planning and an outside referee.
 - 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated. *Inside:* an intent parser, an orchestrator, a conductor layer, a prompt compiler and a MIDI route.
@@ -560,6 +597,32 @@ Can a learner pick up a skill from cues pulled out of an AI?
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 📚 [Vidya Open](https://github.com/keyur140/Vidya-Open)
+Free, offline, verified education for every human. [Open the live app](https://keyur140.github.io/Vidya-Open/).
+
+- **10,286** lessons (167 own, 10,119 from Oak National Academy) in English and **16** more languages
+- Facts shown only when **3** independent publisher families agree; **1** of 484 planted traps still got through, reported as a fail
+- AI tutor blocked **99.2%** of 7,436 planted mistakes and **0** of 1,852 correct sentences; no native-speaker review yet
+
+<img src="https://img.shields.io/badge/OSF-2GE6C-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/blind%20audits-136%20(60%20failed)-F2A600?style=flat-square" alt="audits"/> <img src="https://img.shields.io/badge/works-offline-257DE0?style=flat-square" alt="offline"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🕉️ [charter-eval](https://github.com/keyur140/charter-eval)
+Does giving an AI an ethical charter change how it behaves?
+
+- **184** scenarios × **9** arms, against UNESCO, OECD, Floridi and Cowls and length-matched generic text
+- Development runs: the Charter's effect was **not supported, inconclusive or not meaningful** in every run, all reported
+- Confirmatory Run 8 on held-out scenarios not run yet; judge must come from another provider
+
+<img src="https://img.shields.io/badge/OSF-2thbc-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/tests-63%20passed-00B894?style=flat-square" alt="tests"/>
+
+</td>
+</tr>
+<tr>
 <td colspan="2" valign="top">
 
 ### 🏎️ [fsai-open](https://github.com/keyur140/FS-AI-OPEN)
@@ -641,14 +704,16 @@ Every public repository and the licence it carries, refreshed automatically ever
 | 🗣️ [meaning-translator](https://github.com/keyur140/meaning-translator) | Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study. | AGPL-3.0-only · earlier MIT releases stay MIT ([NOTICE](https://github.com/keyur140/meaning-translator/blob/main/NOTICE.md)) | CC BY 4.0 | ✅ [COMMERCIAL.md](https://github.com/keyur140/meaning-translator/blob/main/COMMERCIAL.md) |
 | 🧠 [logic-x-ai](https://github.com/keyur140/logic-x-ai) | Preregistered computational study: does logical reasoning amplify who gains from AI help? 28 open-weight LLMs as solvers, planted AI errors, SHA-256 frozen. OSF DOI 10.17605/OSF.IO/6H89J | AGPL-3.0-only · earlier MIT releases stay MIT ([NOTICE](https://github.com/keyur140/logic-x-ai/blob/main/NOTICE.md)) | CC BY 4.0 | ✅ [COMMERCIAL.md](https://github.com/keyur140/logic-x-ai/blob/main/COMMERCIAL.md) |
 | 🧭 [regional-opportunity-finder-kp26](https://github.com/keyur140/regional-opportunity-finder-kp26) | Checked-number AI that ranks the new export products and industries countries and Indian states can grow next. Preregistered history test (OSF, draft), known-answer checks, SHA-256 on every file. A KP26 Research Lab project. | AGPL-3.0-only · earlier MIT releases stay MIT ([NOTICE](https://github.com/keyur140/regional-opportunity-finder-kp26/blob/main/NOTICE.md)) | CC BY 4.0 | ✅ [COMMERCIAL.md](https://github.com/keyur140/regional-opportunity-finder-kp26/blob/main/COMMERCIAL.md) |
+| 📚 [Vidya-Open](https://github.com/keyur140/Vidya-Open) | Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build 0.1.0 with every benchmark and audit result, failed ones included. | AGPL-3.0-only | CC BY-SA 4.0 | ✅ [COMMERCIAL.md](https://github.com/keyur140/Vidya-Open/blob/main/COMMERCIAL.md) |
 | 🫀 [ai-to-learner-ecg-age](https://github.com/keyur140/ai-to-learner-ecg-age) | Can a learner model acquire a perceptual skill it never had using only plain-language cues from an AI teacher? ECG age classification. Pre-registered. OSF DOI 10.17605/OSF.IO/S8RDX | AGPL-3.0-only · earlier MIT releases stay MIT ([NOTICE](https://github.com/keyur140/ai-to-learner-ecg-age/blob/main/NOTICE.md)) | CC BY 4.0 | ✅ [COMMERCIAL.md](https://github.com/keyur140/ai-to-learner-ecg-age/blob/main/COMMERCIAL.md) |
 | 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | KeyurTattva Orchestra: turns plain-language music requests into a score-like plan (form, sections, dynamics, instruments) for AI music generation. Code and results of a preregistered study (OSF DOI 10.17605/OSF.IO/AMBGF): 1,152 pieces, SHA-256 verified. | MIT | CC BY 4.0 |  |
 | 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | Open, tested driverless software for the IMechE FS-AI ADS-DV: CAN bridge, VCU emulator, full driving stack (perception, SLAM, planning, control) for every FS-AI 2026 event, simulator and fingerprinted results. | MIT |  |  |
 | 🔭 [discovery-horizon](https://github.com/keyur140/discovery-horizon) | How far ahead can a time-frozen language model see? Pre-registered computational study on the temporal horizon of LLMs. | MIT | CC BY 4.0 |  |
 | 😴 [wakeup-engine](https://github.com/keyur140/wakeup-engine) | Preregistered, $0, fully computational test of whether AI can find science's "sleeping beauties" before they wake up. OSF DOI 10.17605/OSF.IO/H948R | MIT | CC BY 4.0 |  |
+| 🕉️ [Charter-Eval](https://github.com/keyur140/Charter-Eval) | Pre-registered test of whether giving AI models an ethical charter changes their behaviour: the Universal Ethical Charter for AI vs UNESCO, OECD, Floridi-Cowls and length-matched controls. | MIT |  |  |
 <!-- LICENCES:END -->
 
-<sub>Third-party data and model weights keep their own licences; see each repository. Commercial licences come from KP26 Research Lab, the author's personal research name (independent; not a registered company).</sub>
+<sub>Third-party data and model weights keep their own licences; see each repository. Vidya Open's machine-translated lesson packs are CC BY-NC 4.0, because the translation model they come from (NLLB-200) carries that licence. Commercial licences come from KP26 Research Lab, the author's personal research name (independent; not a registered company).</sub>
 
 ---
 
@@ -667,18 +732,20 @@ Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanen
 | 🌾 [early-act-kp26](https://github.com/keyur140/early-act-kp26) | [v0.1.0](https://github.com/keyur140/early-act-kp26/releases/tag/v0.1.0) | [![DOI](https://zenodo.org/badge/1474823343.svg)](https://zenodo.org/badge/latestdoi/1474823343) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/early-act-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/early-act-kp26) | [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18015/badge)](https://www.bestpractices.dev/projects/18015) | see repo |
 | 🎻 [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) | [v0.1.0](https://github.com/keyur140/keyurtattva-orchestra/releases/tag/v0.1.0) | [![DOI](https://zenodo.org/badge/1440647022.svg)](https://zenodo.org/badge/latestdoi/1440647022) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/keyurtattva-orchestra/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/keyurtattva-orchestra) | coming soon | [![tests](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/keyurtattva-orchestra/actions/workflows/tests.yml) |
 | 🏎️ [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) | [v0.2.0](https://github.com/keyur140/FS-AI-OPEN/releases/tag/v0.2.0) | [![DOI](https://zenodo.org/badge/1466028595.svg)](https://zenodo.org/badge/latestdoi/1466028595) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/FS-AI-OPEN/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/FS-AI-OPEN) | coming soon | [![tests](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/FS-AI-OPEN/actions/workflows/tests.yml) |
-| 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [v1.2.2](https://github.com/keyur140/kp26-method/releases/tag/v1.2.2) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
+| 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [v1.2.3](https://github.com/keyur140/kp26-method/releases/tag/v1.2.3) | [![DOI](https://zenodo.org/badge/1492753373.svg)](https://zenodo.org/badge/latestdoi/1492753373) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
 | 🌊 [MEWS](https://github.com/keyur140/MEWS) | [v0.2.5](https://github.com/keyur140/MEWS/tree/v0.2.5) | after the first archived release | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/MEWS/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/MEWS) | coming soon | [![tests](https://github.com/keyur140/MEWS/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/MEWS/actions/workflows/tests.yml) |
 | 🧭 [regional-opportunity-finder-kp26](https://github.com/keyur140/regional-opportunity-finder-kp26) | [v0.5.0](https://github.com/keyur140/regional-opportunity-finder-kp26/tree/v0.5.0) | after the first archived release | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/regional-opportunity-finder-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/regional-opportunity-finder-kp26) | coming soon | [![tests](https://github.com/keyur140/regional-opportunity-finder-kp26/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/regional-opportunity-finder-kp26/actions/workflows/tests.yml) |
+| 📚 [Vidya-Open](https://github.com/keyur140/Vidya-Open) | [v0.1.0](https://github.com/keyur140/Vidya-Open/tree/v0.1.0) | [![DOI](https://zenodo.org/badge/1501198520.svg)](https://zenodo.org/badge/latestdoi/1501198520) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/Vidya-Open/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/Vidya-Open) | coming soon | [![tests](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| 🕉️ [charter-eval](https://github.com/keyur140/charter-eval) | [v1.2.1-2026-12-18](https://github.com/keyur140/charter-eval/tree/v1.2.1-2026-12-18) | [![DOI](https://zenodo.org/badge/1427701413.svg)](https://zenodo.org/badge/latestdoi/1427701413) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/charter-eval/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/charter-eval) | coming soon | [![tests](https://github.com/keyur140/charter-eval/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/charter-eval/actions/workflows/tests.yml) |
 
 All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
 
 ---
-**🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS](https://keyur140.github.io/MEWS/) · [MEWS worldwide](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/)
+**🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS](https://keyur140.github.io/MEWS/) · [MEWS worldwide](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/) · [Vidya Open app](https://keyur140.github.io/Vidya-Open/)
 
 ## 📚 Preregistrations
 
-Thirteen OSF registrations: eleven study plans, the Charter test campaign and the method itself. MEWS also has a separate OSF registration of its results.
+Fourteen OSF registrations: twelve study plans, the Charter test campaign and the method itself. MEWS also has separate OSF registrations of its results and of its December 2026 practice issue.
 
 | Study | OSF |
 |---|---|
@@ -691,9 +758,10 @@ Thirteen OSF registrations: eleven study plans, the Charter test campaign and th
 | EARLY-ACT KP26 | [10.17605/OSF.IO/8EYXK](https://doi.org/10.17605/OSF.IO/8EYXK) |
 | KeyurTattva Orchestra | [10.17605/OSF.IO/AMBGF](https://doi.org/10.17605/OSF.IO/AMBGF) |
 | MEWS, study 1 (six routes) | [10.17605/OSF.IO/24W5N](https://doi.org/10.17605/OSF.IO/24W5N) · results: [10.17605/OSF.IO/QRDEG](https://doi.org/10.17605/OSF.IO/QRDEG) |
-| MEWS, study 2 (worldwide, sealed 2027 forecasts) | [10.17605/OSF.IO/4TH9D](https://doi.org/10.17605/OSF.IO/4TH9D) |
+| MEWS, study 2 (worldwide, sealed 2027 forecasts) | [10.17605/OSF.IO/4TH9D](https://doi.org/10.17605/OSF.IO/4TH9D) · practice issue 2026-12 (never scored): [10.17605/OSF.IO/HZKAD](https://doi.org/10.17605/OSF.IO/HZKAD) |
 | Regional Opportunity Finder | [10.17605/OSF.IO/CSDQ5](https://doi.org/10.17605/OSF.IO/CSDQ5) |
-| Universal Ethical Charter for AI: test campaign | [osf.io/2thbc](https://osf.io/2thbc/) |
+| Vidya Open (registered 17 Dec 2026) | [10.17605/OSF.IO/2GE6C](https://doi.org/10.17605/OSF.IO/2GE6C) |
+| Universal Ethical Charter for AI: test campaign ([charter-eval](https://github.com/keyur140/charter-eval)) | [osf.io/2thbc](https://osf.io/2thbc/) |
 | 📐 The KP26 Method v1.0.0 (method registration) | [10.17605/OSF.IO/XTE3M](https://doi.org/10.17605/OSF.IO/XTE3M) (registered 2026-12-11) |
 
 ---
