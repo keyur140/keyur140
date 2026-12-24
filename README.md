@@ -1,7 +1,7 @@
 <!-- KP26 Research Lab profile README. Every number is copied from the linked repository, registration or record. Pilot/exploratory results are labelled as such; papers under review are not accepted papers. -->
 
 <p align="center">
-  <img src="assets/kp26-logo.png" alt="KP26 Research Lab logo" width="340"/>
+  <img src="assets/kp26-logo.png" alt="KP26 Research Lab logo" width="260"/>
 </p>
 
 <p align="center">
