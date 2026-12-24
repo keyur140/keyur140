@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://keyur140.github.io/keyur140/sitemap.xml
