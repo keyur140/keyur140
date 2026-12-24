@@ -204,5 +204,5 @@ function palToggle(o){pal.classList.toggle('open',o);if(o)palQ.focus()}
 document.getElementById('palBtn').onclick=()=>palToggle(true);
 pal.onclick=e=>{if(e.target===pal)palToggle(false)};
 addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();palToggle(true)}if(e.key==='Escape')palToggle(false)});
-fetch('https://api.github.com/users/keyur140').then(r=>r.json()).then(u=>{document.getElementById('liveStats').textContent=`Live GitHub: ${u.public_repos} public repositories · ${u.followers} followers · @${u.login}`}).catch(()=>{document.getElementById('liveStats').textContent='Live GitHub: github.com/keyur140'});
+fetch('https://api.github.com/users/keyur140').then(r=>r.json()).then(u=>{document.getElementById('liveStats').textContent=`Live GitHub: ${u.public_repos} public repositories · ${u.followers} follower${u.followers===1?'':'s'} · @${u.login}`}).catch(()=>{document.getElementById('liveStats').textContent='Live GitHub: github.com/keyur140'});
 </script></body></html>
