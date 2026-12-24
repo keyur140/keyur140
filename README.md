@@ -1,62 +1,75 @@
-<!-- Profile README for keyur140. Every number below is copied from the linked repository's README or run files. -->
+<!-- KP26 Research Lab profile README. Every number is copied from the linked repository, registration or record. Pilot/exploratory results are labelled as such; papers under review are not accepted papers. -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072B2,50:6C5CE7,100:00B894&height=210&section=header&text=KP26%20Research%20Lab&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Keyur%20Patel%20%C2%B7%20open%2C%20preregistered%20AI%20research%20%C2%B7%20SHA-256%20locked&descSize=16&descAlignY=58&animation=fadeIn" alt="KP26 Research Lab banner" width="100%"/>
+  <img src="assets/kp26-hero.svg" alt="KP26 Research Lab — open, preregistered AI research, SHA-256 locked" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/keyur140">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=6C5CE7&center=true&vCenter=true&width=720&lines=KP26+Research+Lab+%C2%B7+directed+by+Keyur+Patel;MSc+Artificial+Intelligence+%40+Brunel+University+London;15+OSF+registrations+in+2026;Every+run+hashed.+Every+miss+reported.;The+KP26+Method+%C2%B7+checkable+by+anyone" alt="Typing intro"/>
-  </a>
+  <a href="https://orcid.org/0009-0008-5261-043X"><img src="https://img.shields.io/badge/ORCID-0009--0008--5261--043X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0008-5261-043X"/></a>
+  <a href="https://www.linkedin.com/in/keyur-patel-b883a51a2/"><img src="https://img.shields.io/badge/LinkedIn-Keyur%20Shaileshkumar%20Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/KP26_RESEARCH"><img src="https://img.shields.io/badge/X-%40KP26__RESEARCH-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @KP26_RESEARCH"/></a>
+  <a href="mailto:kp26.research.lab@gmail.com"><img src="https://img.shields.io/badge/Email-kp26.research.lab%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="KP26 Research Lab email"/></a>
 </p>
 
 <p align="center">
-  <a href="https://orcid.org/0009-0008-5261-043X"><img src="https://img.shields.io/badge/ORCID-0009--0008--5261--043X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
-  <a href="https://x.com/KP26_RESEARCH"><img src="https://img.shields.io/badge/X-@KP26__RESEARCH-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="mailto:kp26.research.lab@gmail.com"><img src="https://img.shields.io/badge/Email-KP26%20Research%20Lab-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=keyur140&style=for-the-badge&color=6C5CE7&label=PROFILE+VIEWS" alt="Profile views"/>
+  <b><a href="#-lab-at-a-glance">Lab at a glance</a></b> ·
+  <b><a href="#-the-kp26-method-the-labs-main-engine">KP26 Method</a></b> ·
+  <b><a href="#-registered-results">Registered results</a></b> ·
+  <b><a href="#-project-atlas">Project atlas</a></b> ·
+  <b><a href="#-papers-under-review">Papers</a></b> ·
+  <b><a href="#-public-record">Public record</a></b> ·
+  <b><a href="#-contact-and-collaboration">Contact</a></b>
 </p>
 
 ---
 
 ## 🏛️ KP26 Research Lab
 
-**KP26 Research Lab** is the umbrella for all of my research. Every project on this page is a KP26 Research Lab project. The lab is an independent research name: it is not a registered company and not part of Brunel University London.
+**KP26 Research Lab** is the independent research lab of **Keyur Shaileshkumar Patel** — MSc Artificial Intelligence student at Brunel University London, BSc Computer Science (Software Engineering) with a one-year full-stack developer placement. The lab is an independent research name: not a registered company and not part of Brunel University London.
 
-**Verified, not just trusted.** Each study is preregistered on OSF, sealed with SHA-256 fingerprints, and reports its misses and null results in public.
+> **Verified, not just trusted.** Plans are preregistered on OSF before confirmatory data are touched, files and runs are sealed with SHA-256 fingerprints, known-answer gates decide whether a model's scores count, and misses and null results are reported in public.
 
-**How the lab works.** Every project is built on one blueprint, **[the KP26 Method](https://github.com/keyur140/kp26-method)**: freeze the plan first, one master seed, fingerprint every file, code writes every number, prove it works on known answers, report everything. It is the lab's main engine, and the [section below](#-the-kp26-method-the-labs-main-engine) shows how it works.
+Every project is built on one blueprint, **[the KP26 Method](https://github.com/keyur140/kp26-method)**: freeze the plan first, one master seed, fingerprint every file, code writes every number, prove it works on known answers, report everything.
 
-📫 [kp26.research.lab@gmail.com](mailto:kp26.research.lab@gmail.com) · 🆔 [ORCID 0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) · 𝕏 [@KP26_RESEARCH](https://x.com/KP26_RESEARCH)
+<p align="center">
+  <img src="assets/kp26-lab-map.svg" alt="KP26 research programmes: method, forecasting, LLM evaluation, education, music and driverless software" width="100%"/>
+</p>
 
----
+## 🔬 Lab at a glance
 
-## 👋 About me
+<p align="center">
+  <img src="https://img.shields.io/badge/public%20projects-15-0072B2?style=for-the-badge&logo=github" alt="15 public projects"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-15-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="15 OSF registrations"/>
+  <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
+  <img src="https://img.shields.io/badge/papers%20under%20review-5-F47230?style=for-the-badge" alt="5 papers under review"/>
+  <img src="https://img.shields.io/badge/ORCID%20public%20works-37-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="37 ORCID public works"/>
+  <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-111827?style=for-the-badge" alt="SHA-256 locked"/>
+</p>
 
-```yaml
-name:        Keyur Shaileshkumar Patel   # KP26
-role:        MSc Artificial Intelligence student, Brunel University London
-background:  BSc Computer Science (Software Engineering) · 1-year placement as a full-stack developer
-roots:       Sanatan Dharma · Satya (truth) and Ahimsa (non-harm)
-lab:         KP26 Research Lab, London (independent)
-focus:
-  - LLM values, reasoning and human-AI teamwork
-  - AI and the diversity of scientific ideas
-  - Finding forgotten science with AI
-  - Knowledge transfer from AI to learners
-  - Free, offline, verified education in many languages
-  - Early warning, music generation, driverless racing software
-how_i_work:
-  - Preregistered on OSF before confirmatory data are touched
-  - Every file, prompt and run fingerprinted with SHA-256
-  - Free data and open-weight models, often at USD 0
-  - Known-answer gates, self-checks and synthetic validation built in
-  - Null and negative results reported, never hidden
+| Research programme | Question it asks | Flagship projects |
+|---|---|---|
+| 📐 **Checkable research** | Can anyone verify the claim, not just trust it? | [KP26 Method](https://github.com/keyur140/kp26-method) |
+| 🌍 **Early warning & opportunity** | Can sealed forecasts warn before the event, and rank what a place grows next? | [EARLY-ACT](https://github.com/keyur140/early-act-kp26) · [MEWS](https://github.com/keyur140/MEWS) · [Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26) |
+| 🧠 **LLM evaluation & metascience** | What do language models really do to reasoning, meaning, ethics and idea diversity? | [Logic × AI](https://github.com/keyur140/logic-x-ai) · [Meaning Translator](https://github.com/keyur140/meaning-translator) · [Charter-Eval](https://github.com/keyur140/Charter-Eval) · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm) · [Discovery Horizon](https://github.com/keyur140/discovery-horizon) · [Wake-up Engine](https://github.com/keyur140/wakeup-engine) · [Replication Oracle](https://github.com/keyur140/Replication-Oracle) |
+| 📚 **Verified education & health transfer** | Can AI teach safely, in many languages, and transfer a skill to a learner? | [Vidya Open](https://github.com/keyur140/Vidya-Open) · [AI-to-learner ECG age](https://github.com/keyur140/ai-to-learner-ecg-age) |
+| 🎻 **Creative & embodied systems** | Does structure help AI create and drive? | [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra) · [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) |
+
+**How to read this page:** ✅ registered result · 🔒 preregistered, confirmatory run pending/running · 🧪 pilot or exploratory (first signs, not findings) · ⏳ live sealed track. Every number below links to its repository, registration or record.
+
+```mermaid
+flowchart LR
+    A["💡 Idea"] --> B["🧪 Synthetic validation<br/>known-answer worlds"]
+    B --> C["🔍 Exploratory pilot<br/>disclosed, held out"]
+    C --> D["🔒 SHA-256 freeze"]
+    D --> E["📝 OSF preregistration"]
+    E --> F["✅ Confirmatory run"]
+    F --> G["📊 Report, hits AND misses"]
+    style D fill:#e3edfb,stroke:#0072B2
+    style E fill:#fde8dd,stroke:#E69F00
+    style F fill:#d9f2ec,stroke:#00B894
 ```
 
-> All studies are conducted independently and are not official Brunel University London projects.
-
-> 🤖 **Use of AI assistance.** An AI assistant, Claude (by Anthropic), helped write and test the code, draft documents and check preregistrations against the code in every project, under my direction. The research ideas, study designs and every key decision are my own. I reviewed all outputs and take full responsibility for the work. Claude is a tool, not an author.
+> 🤖 **Use of AI assistance.** An AI assistant, Claude (by Anthropic), helped write and test code, draft documents and check preregistrations against the code in KP26 projects, under my direction. The research ideas, study designs and every key decision are my own. I reviewed all outputs and take full responsibility for the work. Claude is a tool, not an author.
 
 ---
 
@@ -74,29 +87,6 @@ KP26 is a side path I walk by choice, not out of need. I can always go back to f
 
 ---
 
-## 🔬 Research at a glance
-
-<p align="center">
-  <img src="https://img.shields.io/badge/OSF%20registrations-15-0072B2?style=flat-square&logo=osf&logoColor=white" alt="15 OSF registrations"/>
-  <img src="https://img.shields.io/badge/public%20research%20repos-14-6C5CE7?style=flat-square&logo=github" alt="14 public research repos"/>
-  <img src="https://img.shields.io/badge/registered%20results%20out-5-00B894?style=flat-square" alt="5 registered results"/>
-  <img src="https://img.shields.io/badge/models-open--weight-CC79A7?style=flat-square&logo=huggingface&logoColor=white" alt="Open-weight models"/>
-  <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-555555?style=flat-square" alt="SHA-256 locked"/>
-  <a href="https://github.com/keyur140/kp26-method"><img src="https://img.shields.io/badge/built%20on-the%20KP26%20Method-257de0?style=flat-square" alt="Built on the KP26 Method"/></a>
-</p>
-
-```mermaid
-flowchart LR
-    A["💡 Idea"] --> B["🧪 Synthetic validation<br/>known-answer worlds"]
-    B --> C["🔍 Exploratory pilot<br/>disclosed, held out"]
-    C --> D["🔒 SHA-256 freeze"]
-    D --> E["📝 OSF preregistration"]
-    E --> F["✅ Confirmatory run"]
-    F --> G["📊 Report, hits AND misses"]
-    style D fill:#e3edfb,stroke:#0072B2
-    style E fill:#fde8dd,stroke:#E69F00
-    style F fill:#d9f2ec,stroke:#00B894
-```
 
 ---
 
@@ -110,7 +100,7 @@ flowchart LR
   <a href="https://github.com/keyur140/kp26-method/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/kp26kit%20tests-324%20%28107%20adversarial%29-00b894?style=for-the-badge" alt="kp26kit: 324 tests, 107 adversarial"/></a>
 </p>
 
-⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); v1.2.2: [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054); v1.2.3: [10.5281/zenodo.25331502](https://doi.org/10.5281/zenodo.25331502)). Twelve public KP26 research repositories on this page are built on it; the method text describes the newer practices of MEWS, Vidya Open and the Regional Opportunity Finder in its section 7. It has its own repository: the full method written from the code of the first nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
+⭐ **[The KP26 Method](https://github.com/keyur140/kp26-method)** is the lab's own blueprint and its main engine, created by Keyur Shaileshkumar Patel, registered on OSF as a method ([osf.io/xte3m](https://osf.io/xte3m/)) and archived on Zenodo (v1.0.0: [10.5281/zenodo.25094075](https://doi.org/10.5281/zenodo.25094075); v1.2.2: [10.5281/zenodo.25199054](https://doi.org/10.5281/zenodo.25199054); v1.2.3: [10.5281/zenodo.25331502](https://doi.org/10.5281/zenodo.25331502)). Twelve public KP26 research repositories on this page are built on it; the method text describes the newer practices of MEWS, Vidya Open and the Regional Opportunity Finder in its section 7. It has its own repository: the full method written from the code of the first nine repositories ([METHOD.md](https://github.com/keyur140/kp26-method/blob/main/METHOD.md)), a guide for using it on any AI, software, data or offline-app project ([ANY_PROJECT.md](https://github.com/keyur140/kp26-method/blob/main/ANY_PROJECT.md)), a seed standard, a 20-item checklist, and **kp26kit**, a dependency-free Python toolkit that does the checks in code. Code AGPL-3.0 + commercial; method documents CC BY-NC-ND 4.0 + commercial.
 
 **New in v1.2 (December 2026).** v1.2.0 added the 🧙 **[KP26 Wizard](https://github.com/keyur140/kp26-method/blob/main/docs/WIZARD.md)**, an optional guide that sets up, checks, drafts and helps publish a project, and the 🪑 **[Otla](https://github.com/keyur140/kp26-method/blob/main/docs/OTLA.md)** module for community problems. The AI is optional and is never allowed to write the freeze file or the hashes. v1.2.1 is a security and integrity hardening release that answers an adversarial code review: [SECURITY.md](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md) lists the rules the code must keep (20 as of v1.2.2) and the test for each, and [ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md) lists every known problem and limit. The method text itself is unchanged since v1.1.0.
 
@@ -141,6 +131,9 @@ Every study repository follows the same protocol:
 
 ---
 
+
+---
+
 ## 🏆 Registered results
 
 | Project | Registered result |
@@ -152,6 +145,71 @@ Every study repository follows the same protocol:
 | 📚 **[Vidya Open](https://github.com/keyur140/Vidya-Open)**<br/><sub>Safety of the 3-source fact check</sub> | Registered fact-check run, once (18 Dec 2026): the checker wrongly confirmed **2 of 1,405** planted false facts and **0 of 349** sealed false science answers, so the safety hypothesis **P1 holds** (p = 0.030). It confirmed 0 of 818 HaluEval and 0 of 242 PubHealth false claims, and **36 of 378** true facts. P2, H3 and H5 are not run yet. [OSF](https://doi.org/10.17605/OSF.IO/2GE6C) |
 
 ---
+
+
+---
+
+## 🗺️ Project atlas
+
+All 15 public KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
+
+| Project | What it is | Live / record | Status |
+|---|---|---|---|
+| 📐 **[KP26 Method](https://github.com/keyur140/kp26-method)** | The lab blueprint + `kp26kit`: preregistered, frozen, seeded, SHA-256 fingerprinted research anyone can check | [OSF](https://osf.io/xte3m/) | 📐 Method v1.2.3 |
+| 🌾 **[EARLY-ACT](https://github.com/keyur140/early-act-kp26)** | Early warning of worldwide food-price spikes, sealed monthly forecasts | [Live UI](https://keyur140.github.io/early-act-kp26/) · [OSF](https://doi.org/10.17605/OSF.IO/8EYXK) | ✅ Registered result · ⏳ live track |
+| 🌊 **[MEWS](https://github.com/keyur140/MEWS)** | Open Migration Early-Warning and Scenario System: crossings + deaths, 1–24 months ahead, monthly totals only | [Live UI](https://keyur140.github.io/MEWS/) · [OSF](https://doi.org/10.17605/OSF.IO/24W5N) | ✅ Registered result (2 of 5) |
+| 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26)** | Checked-number AI ranking new export products/industries for countries and Indian states | [Live UI](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [OSF](https://doi.org/10.17605/OSF.IO/CSDQ5) | ✅ Registered result (4 of 25) |
+| 📚 **[Vidya Open](https://github.com/keyur140/Vidya-Open)** | Offline-first lessons in English + 16 languages, verification engine, quote-only tutor | [Live UI](https://keyur140.github.io/Vidya-Open/) · [OSF](https://doi.org/10.17605/OSF.IO/2GE6C) | ✅ Registered safety result · 🧪 audits |
+| 🎻 **[KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra)** | Plain-language music requests → score-like plan for AI music generation | [OSF](https://doi.org/10.17605/OSF.IO/AMBGF) | ✅ Registered result (MIDI 3/4, prompt-only 0/4) |
+| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | How far ahead can a time-frozen LLM see? H50 temporal horizon | [Live ledger](https://keyur140.github.io/discovery-horizon/) · [OSF](https://doi.org/10.17605/OSF.IO/AEVJ8) | 🔒 Confirmatory run in progress |
+| 🧠 **[Logic × AI](https://github.com/keyur140/logic-x-ai)** | Does logical reasoning amplify who gains from AI help? Planted AI errors, exactly scored | [OSF](https://doi.org/10.17605/OSF.IO/6H89J) | 🔒 Confirmatory run started |
+| 🗣️ **[Meaning Translator](https://github.com/keyur140/meaning-translator)** | Private meanings of vague words: measure, predict, correct | [OSF](https://doi.org/10.17605/OSF.IO/839BN) | 🔒 Preregistered |
+| 🌱 **[Monoculture Alarm](https://github.com/keyur140/monoculture-alarm)** | Is widespread LLM use narrowing scientific idea diversity? | [OSF](https://osf.io/wvuc7/) | 🔒 Preregistered · 🧪 pilot null |
+| 😴 **[Wake-up Engine](https://github.com/keyur140/wakeup-engine)** | Can AI find science's “sleeping beauties” before they wake? | [OSF](https://doi.org/10.17605/OSF.IO/H948R) | 🔒 Confirmatory test running |
+| 🔮 **[Replication Oracle](https://github.com/keyur140/Replication-Oracle)** | Can LLM “silicon participants” forecast which psychology findings replicate? | [Live UI](https://keyur140.github.io/Replication-Oracle/) · [OSF](https://doi.org/10.17605/OSF.IO/DZWGQ) | 🔒 Registered, forecasts locked before outcomes |
+| 🫀 **[AI-to-learner ECG age](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a perceptual skill from plain-language cues extracted from an AI teacher? | [Live UI](https://keyur140.github.io/ai-to-learner-ecg-age/) · [OSF](https://doi.org/10.17605/OSF.IO/S8RDX) | 🔒 Preregistered |
+| 🕉️ **[Charter-Eval](https://github.com/keyur140/Charter-Eval)** | Does giving an LLM the Universal Ethical Charter change its behaviour vs UNESCO/OECD/Floridi-Cowls controls? | [OSF](https://osf.io/2thbc/) | 🔒 Preregistered · development runs reported |
+| 🏎️ **[FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN)** | Open, tested driverless software for the IMechE FS-AI ADS-DV (independent project, no Brunel endorsement) | [Zenodo](https://doi.org/10.5281/zenodo.25083247) | 🧪 Synthetic-validated |
+
+
+---
+
+## 📄 Papers under review
+
+Five papers submitted in December 2026 and **under review — not accepted**. One further paper is built and held for its venue window. Titles and venues only; no result is claimed from review status.
+
+| Paper | Venue | Status |
+|---|---|---|
+| *Checkable by Construction: A Code-Enforced Method for Evaluating Web AI Beyond Headline Scores* | TIME 2027 | Under review |
+| *Checked Before Taught: A Verification Engine for AI-Generated Lessons* | TIME 2027 | Under review |
+| *One Lesson, Sixteen Languages: An Open Multilingual Course Engine with Quote-Only Tutoring* | Language Resources and Evaluation (Springer) | Under consideration |
+| MEWS — migration early warning | AI4SG 2027 workshop | Under review |
+| EARLY-ACT — food-price early warning | AI4SG 2027 workshop | Under review |
+| KeyurTattva Orchestra | ISMIR 2027 | Built, held for submission window |
+
+## 🧾 Public record
+
+| Record | Where |
+|---|---|
+| ORCID — 37 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
+| OSF — registrations, results and project records | [osf.io/user/e2k6f](https://osf.io/user/e2k6f) |
+| Zenodo — archived software releases with DOIs | [Creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch) |
+| LinkedIn — project posts, one by one | [Keyur Shaileshkumar Patel](https://www.linkedin.com/in/keyur-patel-b883a51a2/) |
+| X | [@KP26_RESEARCH](https://x.com/KP26_RESEARCH) |
+| Lab email | [kp26.research.lab@gmail.com](mailto:kp26.research.lab@gmail.com) |
+
+**Honest limits, on the record:** nobody outside the lab has rerun a KP26 study yet; Vidya Open's languages beyond Gujarati/Hindi/English have no native-speaker validation yet and there has been no learner testing; MEWS/EARLY-ACT future numbers are forecasts, with counted live tracks only beginning. External validation is the lab's next frontier — reruns, replications and criticism are welcome.
+
+## 📬 Contact and collaboration
+
+- **Rerun a study:** start with [OUTSIDE_RERUN.md](https://github.com/keyur140/kp26-method/blob/main/docs/OUTSIDE_RERUN.md) — one page, smallest study, report pass or fail.
+- **Research contact:** [kp26.research.lab@gmail.com](mailto:kp26.research.lab@gmail.com)
+- **Identity:** ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) · GitHub [@keyur140](https://github.com/keyur140) · topic [`kp26`](https://github.com/topics/kp26)
+
+---
+
+<details>
+<summary><b>🏛️ Benchmark & evaluation suite — full tables, leaderboards and per-benchmark numbers (click to open)</b></summary>
 
 ## 🏛️ Benchmark & evaluation suite
 
@@ -561,6 +619,12 @@ They share one low-cost setup: free public data, open-weight models that can run
 
 ---
 
+
+</details>
+
+<details>
+<summary><b>🚀 Featured projects — deep dives (click to open)</b></summary>
+
 ## 🚀 Featured projects
 
 <table>
@@ -690,6 +754,12 @@ Open, tested driverless software for the IMechE FS-AI ADS-DV car: CAN safety bri
 
 ---
 
+
+</details>
+
+<details>
+<summary><b>🛠️ Tech stack & GitHub stats (click to open)</b></summary>
+
 ## 🛠️ Tech stack
 
 <p align="center">
@@ -738,6 +808,12 @@ Open, tested driverless software for the IMechE FS-AI ADS-DV car: CAN safety bri
 
 ---
 
+
+</details>
+
+<details>
+<summary><b>📜 Repositories & licences (click to open)</b></summary>
+
 ## 📜 Repositories & licences
 
 Every public repository and the licence it carries, refreshed automatically every day from each repository's own LICENSE, NOTICE and COMMERCIAL files. AGPL-3.0 is still open source: anyone may use, study, change and share the code for free, as long as changed versions run as an online service share their source code too.
@@ -766,6 +842,12 @@ Every public repository and the licence it carries, refreshed automatically ever
 
 ---
 
+
+</details>
+
+<details>
+<summary><b>🏅 Archives & quality checks — Zenodo DOIs, Scorecard, tests (click to open)</b></summary>
+
 ## 🏅 Archives & quality checks
 
 Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanent DOI. Each repository runs the **OpenSSF Scorecard** (Open Source Security Foundation, Linux Foundation) security check and its own automated tests, and the **OpenSSF Best Practices** badge is added as each repository is registered. All badges are live.
@@ -792,6 +874,12 @@ Zenodo DOIs as listed on the lab's Zenodo GitHub page on 18 December 2026. All Z
 
 ---
 **🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS](https://keyur140.github.io/MEWS/) · [MEWS worldwide](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/) · [Vidya Open app](https://keyur140.github.io/Vidya-Open/)
+
+
+</details>
+
+<details>
+<summary><b>📚 Preregistrations — full OSF list (click to open)</b></summary>
 
 ## 📚 Preregistrations
 
@@ -825,3 +913,7 @@ Fifteen OSF registrations: thirteen study plans, the Charter test campaign and t
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B894,50:6C5CE7,100:0072B2&height=110&section=footer" alt="footer" width="100%"/>
 </p>
+
+</details>
+
+<p align="center"><sub>KP26 Research Lab · Keyur Shaileshkumar Patel · Verified, not just trusted. · Satya (truth) · Ahimsa (non-harm)</sub></p>

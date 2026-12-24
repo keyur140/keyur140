@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="KP26 research programmes">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#10b981"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="#0b1026"/>
+  <text x="48" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#fff">One lab. Five research programmes.</text>
+  <text x="48" y="92" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#cbd5e1">Every programme runs on the KP26 Method: preregister · seal · known-answer gate · report everything.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g><rect x="48" y="124" width="204" height="128" rx="18" fill="#123a7a"/><text x="68" y="166" font-size="34">📐</text><text x="68" y="202" font-size="21" font-weight="700" fill="#fff">Checkable</text><text x="68" y="228" font-size="21" font-weight="700" fill="#fff">research</text></g>
+    <g><rect x="272" y="124" width="204" height="128" rx="18" fill="#065f46"/><text x="292" y="166" font-size="34">🌍</text><text x="292" y="202" font-size="21" font-weight="700" fill="#fff">Early warning</text><text x="292" y="228" font-size="21" font-weight="700" fill="#fff">&amp; opportunity</text></g>
+    <g><rect x="496" y="124" width="204" height="128" rx="18" fill="#5b21b6"/><text x="516" y="166" font-size="34">🧠</text><text x="516" y="202" font-size="21" font-weight="700" fill="#fff">LLM evaluation</text><text x="516" y="228" font-size="21" font-weight="700" fill="#fff">&amp; metascience</text></g>
+    <g><rect x="720" y="124" width="204" height="128" rx="18" fill="#9a3412"/><text x="740" y="166" font-size="34">📚</text><text x="740" y="202" font-size="21" font-weight="700" fill="#fff">Verified</text><text x="740" y="228" font-size="21" font-weight="700" fill="#fff">education</text></g>
+    <g><rect x="944" y="124" width="208" height="128" rx="18" fill="#831843"/><text x="964" y="166" font-size="34">🎻</text><text x="964" y="202" font-size="21" font-weight="700" fill="#fff">Creative &amp;</text><text x="964" y="228" font-size="21" font-weight="700" fill="#fff">embodied AI</text></g>
+  </g>
+  <rect x="48" y="272" width="1104" height="6" rx="3" fill="url(#g)"/>
+</svg>
