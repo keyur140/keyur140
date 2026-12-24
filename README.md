@@ -46,8 +46,8 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
 ## 🔬 Lab at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/public%20projects-15-0072B2?style=for-the-badge&logo=github" alt="15 public projects"/>
-  <img src="https://img.shields.io/badge/OSF%20registrations-15-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="15 OSF registrations"/>
+  <img src="https://img.shields.io/badge/public%20projects-16-0072B2?style=for-the-badge&logo=github" alt="16 public projects"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-16-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="16 OSF registrations"/>
   <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
   <img src="https://img.shields.io/badge/papers%20under%20review-5-F47230?style=for-the-badge" alt="5 papers under review"/>
   <img src="https://img.shields.io/badge/ORCID%20public%20works-37-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="37 ORCID public works"/>
@@ -159,7 +159,7 @@ Every study repository follows the same protocol:
 
 ## 🗺️ Project atlas
 
-All 15 public KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
+<h3>KP26 Shrink</h3><p><strong><a href="https://github.com/keyur140/kp26-shrink">KP26 Shrink</a></strong> — <a href="https://github.com/keyur140/kp26-shrink/releases/tag/v1.1.0">Release v1.1.0</a> · <a href="https://keyur140.github.io/kp26-shrink/">Website</a> · <a href="https://github.com/keyur140/kp26-shrink/wiki">Wiki</a> · <a href="https://osf.io/sbda3/overview">OSF</a> (DOI: <a href="https://doi.org/10.17605/OSF.IO/SBDA3">10.17605/OSF.IO/SBDA3</a>)<br/>Exploratory benchmark result: x23.47. Testing: 44 tests. The release includes the Android APK and accompanying PDF reports.</p>All 16 public  KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
 
 | Project | What it is | Live / record | Status |
 |---|---|---|---|
