@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KP26 Research Lab — Keyur Shaileshkumar Patel</title>
-<meta name="description" content="KP26 Research Lab: open, preregistered AI research, SHA-256 locked. 15 projects, 15 OSF registrations, 5 registered results, 5 papers under review.">
+<meta property="og:title" content="KP26 Research Lab"><meta property="og:description" content="Open, preregistered AI research — SHA-256 locked. Verified, not just trusted."><meta property="og:type" content="website"><meta name="theme-color" content="#070b1d"><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📐</text></svg>"><meta name="description" content="KP26 Research Lab: open, preregistered AI research, SHA-256 locked. 15 projects, 15 OSF registrations, 5 registered results, 5 papers under review.">
 <style>
 :root{--bg:#070b1d;--panel:#0e1533;--panel2:#121c42;--text:#eef2ff;--muted:#aab6dd;--line:#26336b;--blue:#38bdf8;--violet:#8b5cf6;--green:#34d399;--orange:#fb923c;--pink:#f472b6}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,#312e81 0,transparent 60%),radial-gradient(900px 500px at -10% 20%,#064e3b 0,transparent 55%),var(--bg);color:var(--text)}
@@ -48,7 +48,23 @@ section{scroll-margin-top:96px}
 .hero{animation:rise 1s ease both}@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 @media(max-width:760px){.nav{gap:12px}.nav a{font-size:14px}section{scroll-margin-top:150px}}
 @media(prefers-reduced-motion:reduce){.orb,.hero{animation:none}.reveal{transition:none;opacity:1;transform:none}}
+
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#38bdf8,#8b5cf6,#34d399);z-index:50;width:0}
+.fab{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;flex-direction:column;gap:10px}
+.fab button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.10);backdrop-filter:blur(16px);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+#palette{position:fixed;inset:0;z-index:60;display:none;align-items:flex-start;justify-content:center;padding-top:12vh;background:rgba(3,6,20,.55);backdrop-filter:blur(10px)}
+#palette.open{display:flex}.pal{width:min(620px,92vw);background:rgba(18,24,58,.82);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:18px;backdrop-filter:blur(24px);box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.pal input{width:100%}.pal a{display:block;padding:12px 14px;border-radius:12px;color:#e0e7ff}.pal a:hover{background:rgba(255,255,255,.10);text-decoration:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#fff;cursor:pointer;font-weight:700}.chip.on{background:linear-gradient(90deg,#0284c7,#7c3aed)}
+body.light{--bg:#eef2ff;--text:#0f172a;--muted:#475569}.light .card,.light .kpi,.light .step,.light table{background:rgba(255,255,255,.55)}.light td{color:#1e293b}.light h1{background:linear-gradient(90deg,#0f172a,#0369a1,#6d28d9);-webkit-background-clip:text;background-clip:text}
+details.faq{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 20px;margin:12px 0;backdrop-filter:blur(14px)}details.faq summary{cursor:pointer;font-weight:800}
+.timeline{border-left:3px solid rgba(125,211,252,.5);margin:24px 0 0 8px;padding-left:24px}.timeline div{margin:18px 0}.timeline b{color:#7dd3fc}
+kbd{background:rgba(255,255,255,.14);border-radius:6px;padding:2px 7px}
 </style></head><body><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div><canvas id="stars"></canvas>
+
+<div id="progress"></div>
+<div class="fab"><button id="themeBtn" title="Theme">◐</button><button id="palBtn" title="Search (Ctrl+K)">⌕</button><button id="topBtn" title="Top">↑</button></div>
+<div id="palette"><div class="pal"><input id="palQ" placeholder="Jump to project, section, record…"><div id="palList"></div><p class="sub">Press <kbd>Esc</kbd> to close · <kbd>Ctrl</kbd>+<kbd>K</kbd> anywhere</p></div></div>
 <nav><div class="nav"><span class="brand">KP26 RESEARCH LAB</span><span class="sp"></span>
 <a href="#programmes">Programmes</a><a href="#method">Method</a><a href="#results">Results</a><a href="#atlas">Project atlas</a><a href="#papers">Papers</a><a href="#record">Record</a><a href="#contact">Contact</a></div></nav>
 <div class="wrap">
@@ -71,7 +87,7 @@ section{scroll-margin-top:96px}
 <div class="kpi"><b data-n="37">0</b><span>ORCID public works</span></div>
 <div class="kpi"><b>SHA-256</b><span>sealed &amp; checkable</span></div>
 </div>
-<p class="sub">Independent research name — not a registered company and not part of Brunel University London. Pilot/exploratory results are labelled as first signs, not findings. Papers under review are not accepted papers.</p>
+<p class="sub" id="liveStats">Live GitHub: loading…</p><p class="sub">Independent research name — not a registered company and not part of Brunel University London. Pilot/exploratory results are labelled as first signs, not findings. Papers under review are not accepted papers.</p>
 </header>
 
 <section id="programmes"><h2>One lab. Five research programmes.</h2><p class="sub">Every programme runs on the same blueprint: preregister, seal, known-answer gate, report everything.</p>
@@ -117,6 +133,21 @@ section{scroll-margin-top:96px}
 <div class="note"><b>Honest limits, on the record:</b> nobody outside the lab has rerun a KP26 study yet; Vidya Open languages beyond Gujarati/Hindi/English have no native-speaker validation yet and no learner testing has happened; MEWS/EARLY-ACT future numbers are forecasts, with counted live tracks only beginning.</div>
 </section>
 
+
+<section id="timeline"><h2>2026 timeline</h2><div class="timeline">
+<div><b>2026</b> — KP26 Research Lab founded; 15 projects built in the open.</div>
+<div><b>Dec 2026</b> — 15 OSF registrations; 5 registered results reported, misses included.</div>
+<div><b>20 Dec 2026</b> — 5 papers submitted (TIME 2027 ×2, AI4SG 2027 ×2, Language Resources and Evaluation).</div>
+<div><b>21 Dec 2026</b> — ORCID record completed to 37 public works.</div>
+<div><b>23 Dec 2026</b> — All 15 projects posted/scheduled on LinkedIn within 2026.</div>
+<div><b>24 Dec 2026</b> — KP26 lab website + established-lab profile launched.</div>
+<div><b>2027</b> — Counted live sealed forecast tracks begin; external reruns invited.</div></div></section>
+<section id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>Is KP26 part of Brunel University?</summary><p class="sub">No. KP26 Research Lab is Keyur Shaileshkumar Patel's independent research name, not a registered company and not part of Brunel University London.</p></details>
+<details class="faq"><summary>Are the papers accepted?</summary><p class="sub">No — five papers are under review and one is held for ISMIR 2027. Review status is never claimed as acceptance.</p></details>
+<details class="faq"><summary>Can I rerun a KP26 study?</summary><p class="sub">Yes — start with OUTSIDE_RERUN.md in kp26-method. Nobody outside the lab has rerun one yet; be the first, pass or fail.</p></details>
+<details class="faq"><summary>What does SHA-256 locked mean?</summary><p class="sub">Plans, files and forecasts are fingerprinted before outcomes exist, so anyone can check nothing was quietly changed afterwards.</p></details>
+</section>
 <section id="contact"><h2>Contact &amp; collaboration</h2>
 <p class="sub">Research contact: <a href="mailto:kp26.research.lab@gmail.com">kp26.research.lab@gmail.com</a> · Reruns, replications and criticism welcome.</p>
 <p class="sub">🤖 An AI assistant, Claude (by Anthropic), helped write and test code, draft documents and check preregistrations against the code in KP26 projects, under my direction. The research ideas, study designs and every key decision are my own. I reviewed all outputs and take full responsibility. Claude is a tool, not an author.</p>
@@ -161,4 +192,17 @@ requestAnimationFrame(tick)})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
 document.querySelectorAll('section,.card,.kpi').forEach(el=>{el.classList.add('reveal');io.observe(el)});
 document.addEventListener('mousemove',e=>{document.querySelectorAll('.card').forEach(c=>{const r=c.getBoundingClientRect();if(Math.abs(e.clientX-(r.left+r.width/2))<r.width&&Math.abs(e.clientY-(r.top+r.height/2))<r.height){const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`}else c.style.transform=''}})});
+
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+document.getElementById('topBtn').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.getElementById('themeBtn').onclick=()=>document.body.classList.toggle('light');
+const pal=document.getElementById('palette'),palQ=document.getElementById('palQ'),palList=document.getElementById('palList');
+const items=[...P.map(p=>[p[0]+' '+p[1],'https://github.com/keyur140/'+p[4]]),['📐 Method','#method'],['🏆 Registered results','#results'],['🗺️ Project atlas','#atlas'],['📄 Papers','#papers'],['🧾 Public record','#record'],['🕰️ Timeline','#timeline'],['❓ FAQ','#faq'],['📬 Contact','#contact'],['ORCID','https://orcid.org/0009-0008-5261-043X'],['OSF','https://osf.io/user/e2k6f']];
+function palRender(){const q=palQ.value.toLowerCase();palList.innerHTML=items.filter(i=>i[0].toLowerCase().includes(q)).slice(0,9).map(i=>`<a href="${i[1]}">${i[0]}</a>`).join('')}
+palQ.oninput=palRender;palRender();
+function palToggle(o){pal.classList.toggle('open',o);if(o)palQ.focus()}
+document.getElementById('palBtn').onclick=()=>palToggle(true);
+pal.onclick=e=>{if(e.target===pal)palToggle(false)};
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();palToggle(true)}if(e.key==='Escape')palToggle(false)});
+fetch('https://api.github.com/users/keyur140').then(r=>r.json()).then(u=>{document.getElementById('liveStats').textContent=`Live GitHub: ${u.public_repos} public repositories · ${u.followers} followers · @${u.login}`}).catch(()=>{document.getElementById('liveStats').textContent='Live GitHub: github.com/keyur140'});
 </script></body></html>
