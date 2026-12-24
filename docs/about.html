@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About & record — KP26 Research Lab</title>
+<meta property="og:title" content="KP26 Research Lab"><meta property="og:description" content="Open, preregistered AI research — SHA-256 locked. Verified, not just trusted."><meta property="og:type" content="website"><meta name="theme-color" content="#070b1d"><link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📐</text></svg>"><meta name="description" content="KP26 Research Lab: open, preregistered AI research, SHA-256 locked. 15 projects, 15 OSF registrations, 5 registered results, 5 papers under review.">
+<style>
+:root{--bg:#070b1d;--panel:#0e1533;--panel2:#121c42;--text:#eef2ff;--muted:#aab6dd;--line:#26336b;--blue:#38bdf8;--violet:#8b5cf6;--green:#34d399;--orange:#fb923c;--pink:#f472b6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(1000px 600px at 85% -10%,#312e81 0,transparent 60%),radial-gradient(900px 500px at -10% 20%,#064e3b 0,transparent 55%),var(--bg);color:var(--text)}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,11,29,.78);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;display:flex;gap:22px;align-items:center;padding:14px 20px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.08em;color:#fff}.nav a{color:var(--muted);font-weight:600}.nav .sp{flex:1}
+.wrap{max-width:1180px;margin:auto;padding:0 20px 70px}
+.hero{padding:78px 0 46px}.eyebrow{letter-spacing:.28em;color:var(--blue);font-weight:800;font-size:13px}
+h1{font-size:clamp(44px,8vw,88px);line-height:.98;margin:16px 0;background:linear-gradient(90deg,#fff,#7dd3fc 45%,#c4b5fd 70%,#6ee7b7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(18px,2.4vw,24px);color:#dbe4ff;max-width:860px;line-height:1.55}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:#fff;font-weight:700}.btn.primary{background:linear-gradient(90deg,#0284c7,#7c3aed);border:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:38px 0}
+.kpi{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px}.kpi b{font-size:42px;display:block}.kpi span{color:var(--muted);font-weight:600}
+section{padding:52px 0 8px}h2{font-size:clamp(30px,4vw,44px);margin:0 0 10px}.sub{color:var(--muted);line-height:1.6;max-width:880px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:24px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#3b4c9a}
+.card h3{margin:10px 0 8px;font-size:21px}.card p{color:var(--muted);line-height:1.55}.icon{font-size:34px}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;background:#1e2a5c;color:#bfdbfe;font-size:12px;font-weight:800;letter-spacing:.04em}
+.tag.ok{background:#064e3b;color:#a7f3d0}.tag.lock{background:#451a03;color:#fed7aa}.tag.pilot{background:#500724;color:#fbcfe8}
+.pipe{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.step{flex:1;min-width:140px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;font-weight:700}.step span{display:block;color:var(--muted);font-weight:500;font-size:13px;margin-top:6px;line-height:1.4}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:12px 16px;font-size:15px}input{flex:1;min-width:220px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:#bfdbfe}td{color:#dbe4ff}tr:last-child td{border:0}
+.note{border-left:4px solid var(--orange);background:#1c1408;padding:18px 20px;border-radius:12px;color:#fde68a;line-height:1.6;margin-top:24px}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0;color:var(--muted);line-height:1.7}
+@media(max-width:640px){th:nth-child(3),td:nth-child(3){display:none}}
+
+/* KP26 glass / floating layer */
+body{overflow-x:hidden}
+.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none;z-index:0;animation:float 14s ease-in-out infinite}
+.orb.a{width:520px;height:520px;background:#2563eb;top:-160px;right:-120px}
+.orb.b{width:460px;height:460px;background:#7c3aed;top:38%;left:-220px;animation-delay:-5s}
+.orb.c{width:420px;height:420px;background:#059669;bottom:-180px;right:12%;animation-delay:-9s}
+@keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-46px) scale(1.06)}}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.8}
+nav,.wrap{position:relative;z-index:1}
+nav{background:rgba(10,14,38,.45);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.card,.kpi,.step,table,.note,input,select{background:linear-gradient(150deg,rgba(255,255,255,.10),rgba(255,255,255,.03));backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 50px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18)}
+.card{transform-style:preserve-3d;will-change:transform}
+.card:hover{border-color:rgba(125,211,252,.55);box-shadow:0 26px 70px rgba(37,99,235,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn{background:rgba(255,255,255,.07);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18)}
+section{scroll-margin-top:96px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.hero{animation:rise 1s ease both}@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.fab button{width:44px;height:44px}.fab{right:12px;bottom:12px}}@media(max-width:760px){.nav{gap:12px}.nav a{font-size:14px}section{scroll-margin-top:150px}}
+@media(prefers-reduced-motion:reduce){.orb,.hero{animation:none}.reveal{transition:none;opacity:1;transform:none}}
+
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#38bdf8,#8b5cf6,#34d399);z-index:50;width:0}
+.fab{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;flex-direction:column;gap:10px}
+.fab button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.10);backdrop-filter:blur(16px);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+#palette{position:fixed;inset:0;z-index:60;display:none;align-items:flex-start;justify-content:center;padding-top:12vh;background:rgba(3,6,20,.55);backdrop-filter:blur(10px)}
+#palette.open{display:flex}.pal{width:min(620px,92vw);background:rgba(18,24,58,.82);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:18px;backdrop-filter:blur(24px);box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.pal input{width:100%}.pal a{display:block;padding:12px 14px;border-radius:12px;color:#e0e7ff}.pal a:hover{background:rgba(255,255,255,.10);text-decoration:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{padding:8px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);color:#fff;cursor:pointer;font-weight:700}.chip.on{background:linear-gradient(90deg,#0284c7,#7c3aed)}
+body.light{--bg:#eef2ff;--text:#0f172a;--muted:#475569}.light .card,.light .kpi,.light .step,.light table{background:rgba(255,255,255,.55)}.light td{color:#1e293b}.light h1{background:linear-gradient(90deg,#0f172a,#0369a1,#6d28d9);-webkit-background-clip:text;background-clip:text}
+details.faq{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 20px;margin:12px 0;backdrop-filter:blur(14px)}details.faq summary{cursor:pointer;font-weight:800}
+.timeline{border-left:3px solid rgba(125,211,252,.5);margin:24px 0 0 8px;padding-left:24px}.timeline div{margin:18px 0}.timeline b{color:#7dd3fc}
+kbd{background:rgba(255,255,255,.14);border-radius:6px;padding:2px 7px}
+</style></head><body><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div><canvas id="stars"></canvas><div id="progress"></div>
+<nav><div class="nav"><span class="brand">KP26 RESEARCH LAB</span><span class="sp"></span><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="method.html">Method</a><a href="papers.html">Papers</a><a href="about.html">About &amp; record</a></div></nav><div class="wrap"><header class="hero"><div class="eyebrow">ABOUT THE DIRECTOR</div><h1>Keyur Shaileshkumar Patel</h1><p class="lede">MSc Artificial Intelligence student at Brunel University London; BSc Computer Science (Software Engineering) with a one-year full-stack developer placement; from Gujarat, speaking Gujarati, Hindi and English. KP26 Research Lab is his independent research name — not a registered company and not part of Brunel.</p><div class="btns"><a class="btn primary" href="mailto:kp26.research.lab@gmail.com">kp26.research.lab@gmail.com</a><a class="btn" href="https://orcid.org/0009-0008-5261-043X">ORCID</a><a class="btn" href="https://www.linkedin.com/in/keyur-patel-b883a51a2/">LinkedIn</a><a class="btn" href="https://x.com/KP26_RESEARCH">X @KP26_RESEARCH</a></div></header><section id="record"><h2>Public record</h2>
+<table><tr><th>Record</th><th>Where</th></tr>
+<tr><td>ORCID — 37 public works</td><td><a href="https://orcid.org/0009-0008-5261-043X">0009-0008-5261-043X</a></td></tr>
+<tr><td>OSF — registrations &amp; results</td><td><a href="https://osf.io/user/e2k6f">osf.io/user/e2k6f</a></td></tr>
+<tr><td>GitHub — all code, topic kp26</td><td><a href="https://github.com/keyur140">github.com/keyur140</a></td></tr>
+<tr><td>LinkedIn — project posts</td><td><a href="https://www.linkedin.com/in/keyur-patel-b883a51a2/">Keyur Shaileshkumar Patel</a></td></tr>
+<tr><td>X</td><td><a href="https://x.com/KP26_RESEARCH">@KP26_RESEARCH</a></td></tr></table>
+<div class="note"><b>Honest limits, on the record:</b> nobody outside the lab has rerun a KP26 study yet; Vidya Open languages beyond Gujarati/Hindi/English have no native-speaker validation yet and no learner testing has happened; MEWS/EARLY-ACT future numbers are forecasts, with counted live tracks only beginning.</div>
+</section><section id="timeline"><h2>2026 timeline</h2><div class="timeline">
+<div><b>2026</b> — KP26 Research Lab founded; 15 projects built in the open.</div>
+<div><b>Dec 2026</b> — 15 OSF registrations; 5 registered results reported, misses included.</div>
+<div><b>20 Dec 2026</b> — 5 papers submitted (TIME 2027 ×2, AI4SG 2027 ×2, Language Resources and Evaluation).</div>
+<div><b>21 Dec 2026</b> — ORCID record completed to 37 public works.</div>
+<div><b>23 Dec 2026</b> — All 15 projects posted/scheduled on LinkedIn within 2026.</div>
+<div><b>24 Dec 2026</b> — KP26 lab website + established-lab profile launched.</div>
+<div><b>2027</b> — Counted live sealed forecast tracks begin; external reruns invited.</div></div></section><section id="faq"><h2>FAQ</h2>
+<details class="faq"><summary>Is KP26 part of Brunel University?</summary><p class="sub">No. KP26 Research Lab is Keyur Shaileshkumar Patel's independent research name, not a registered company and not part of Brunel University London.</p></details>
+<details class="faq"><summary>Are the papers accepted?</summary><p class="sub">No — five papers are under review and one is held for ISMIR 2027. Review status is never claimed as acceptance.</p></details>
+<details class="faq"><summary>Can I rerun a KP26 study?</summary><p class="sub">Yes — start with OUTSIDE_RERUN.md in kp26-method. Nobody outside the lab has rerun one yet; be the first, pass or fail.</p></details>
+<details class="faq"><summary>What does SHA-256 locked mean?</summary><p class="sub">Plans, files and forecasts are fingerprinted before outcomes exist, so anyone can check nothing was quietly changed afterwards.</p></details>
+</section><footer>KP26 Research Lab · Keyur Shaileshkumar Patel · Verified, not just trusted.<br>Satya (truth) · Ahimsa (non-harm)</footer></div>
+<script>const cv=document.getElementById('stars'),cx=cv.getContext('2d');let W,H,pts=[];function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;pts=Array.from({length:Math.min(90,W/14)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.7+.4,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}))}size();addEventListener('resize',size);(function tick(){cx.clearRect(0,0,W,H);cx.fillStyle='rgba(191,219,254,.85)';for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}requestAnimationFrame(tick)})();
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
+const q=document.getElementById('q');if(q){q.oninput=()=>{const v=q.value.toLowerCase();document.querySelectorAll('#cards .card').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(v)?'':'none')}}</script></body></html>
