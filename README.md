@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <a href="https://keyur140.github.io/keyur140/"><img src="https://img.shields.io/badge/🌐_KP26_Lab_Website-keyur140.github.io%2Fkeyur140-7c3aed?style=for-the-badge" alt="KP26 Lab website"/></a>
+</p>
+
+<p align="center">
   <b><a href="#-lab-at-a-glance">Lab at a glance</a></b> ·
   <b><a href="#-the-kp26-method-the-labs-main-engine">KP26 Method</a></b> ·
   <b><a href="#-registered-results">Registered results</a></b> ·
