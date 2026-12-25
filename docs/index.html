@@ -15,7 +15,7 @@ h1{font-size:clamp(44px,8vw,88px);line-height:.98;margin:16px 0;background:linea
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:38px 0}
 .kpi{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:22px}.kpi b{font-size:42px;display:block}.kpi span{color:var(--muted);font-weight:600}
 section{padding:52px 0 8px}h2{font-size:clamp(30px,4vw,44px);margin:0 0 10px}.sub{color:var(--muted);line-height:1.6;max-width:880px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-top:24px}
 .card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:24px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#3b4c9a}
 .card h3{margin:10px 0 8px;font-size:21px}.card p{color:var(--muted);line-height:1.55}.icon{font-size:34px}
 .tag{display:inline-block;padding:4px 10px;border-radius:999px;background:#1e2a5c;color:#bfdbfe;font-size:12px;font-weight:800;letter-spacing:.04em}
@@ -26,7 +26,7 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:#bfdbfe}td{color:#dbe4ff}tr:last-child td{border:0}
 .note{border-left:4px solid var(--orange);background:#1c1408;padding:18px 20px;border-radius:12px;color:#fde68a;line-height:1.6;margin-top:24px}
 footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0;color:var(--muted);line-height:1.7}
-@media(max-width:640px){th:nth-child(3),td:nth-child(3){display:none}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}table{display:block;overflow-x:auto}}
 
 /* KP26 glass / floating layer */
 body{overflow-x:hidden}
