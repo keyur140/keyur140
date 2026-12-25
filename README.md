@@ -50,7 +50,7 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
   <img src="https://img.shields.io/badge/OSF%20registrations-16-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="17 OSF registrations"/>
   <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
   <img src="https://img.shields.io/badge/papers%20under%20review-5-F47230?style=for-the-badge" alt="7 papers under review"/>
-  <img src="https://img.shields.io/badge/ORCID%20public%20works-37-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="41 ORCID public works"/>
+  <img src="https://img.shields.io/badge/ORCID%20public%20works-37-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="42 ORCID public works"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-111827?style=for-the-badge" alt="SHA-256 locked"/>
 </p>
 
@@ -203,7 +203,7 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 
 | Record | Where |
 |---|---|
-| ORCID — 41 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
+| ORCID — 42 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
 | OSF — registrations, results and project records | [osf.io/user/e2k6f](https://osf.io/user/e2k6f) |
 | Zenodo — archived software releases with DOIs | [Creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch) |
 | LinkedIn — project posts, one by one | [Keyur Shaileshkumar Patel](https://www.linkedin.com/in/keyur-patel-b883a51a2/) |
@@ -939,11 +939,11 @@ Sixteen OSF registrations: fourteen study plans (two of them are MEWS, one proje
 
 _Auto-fetched 2026-12-25 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
 
-**17 public projects** · **41 ORCID works**
+**17 public projects** · **42 ORCID works**
 
+- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build 0.1.0 with every benchmark and audit result, failed ones included.
 - [AI-Audit-Early-Act-Kp26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) — AI AUDIT ACT KP26: an LLM pipeline that audits ML systems against the EU AI Act, compared with UK principles. Real duties 37/40, testability 8/37, author agreement 6/10. Results frozen, OSF results deposit. Not legal advice.
 - [kp26-shrink](https://github.com/keyur140/kp26-shrink) — KP26 Shrink — verifiable adaptive storage & reconstruction engine: exact, perceptual and regenerative preservation with measured quality gates and Merkle-sealed .kp26 containers. KP26 Research Lab.
-- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build 0.1.0 with every benchmark and audit result, failed ones included.
 - [logic-x-ai](https://github.com/keyur140/logic-x-ai) — Preregistered computational study: does logical reasoning amplify who gains from AI help? 28 open-weight LLMs as solvers, planted AI errors, SHA-256 frozen. OSF DOI 10.17605/OSF.IO/6H89J
 - [wakeup-engine](https://github.com/keyur140/wakeup-engine) — Preregistered, $0, fully computational test of whether AI can find science's "sleeping beauties" before they wake up. OSF DOI 10.17605/OSF.IO/H948R
 - [discovery-horizon](https://github.com/keyur140/discovery-horizon) — How far ahead can a time-frozen language model see? Pre-registered computational study on the temporal horizon of LLMs.
