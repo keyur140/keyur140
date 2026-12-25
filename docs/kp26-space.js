@@ -59,3 +59,48 @@ nodes.forEach(n=>{ctx.fillStyle=n.c;ctx.shadowColor=n.c;ctx.shadowBlur=10;ctx.be
 if(!reduced)requestAnimationFrame(frame)};requestAnimationFrame(frame);
 if(matchMedia('(hover:hover)').matches)$$('.kpCard').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.transform='translateY(-7px) perspective(800px) rotateY('+((e.clientX-r.left)/r.width-.5)*7+'deg) rotateX('+(-((e.clientY-r.top)/r.height-.5)*7)+'deg)'});c.addEventListener('pointerleave',()=>c.style.transform='')});
 })();
+
+/* KP26 module 2: PWA install/offline, Book nav, Apple-style project detail pages, extra fact repairs. */
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const extra=[['37 public works','43 public works'],['37 ORCID','43 ORCID'],['16 OSF registrations','17 OSF registrations'],['15 projects','17 projects'],['five papers','seven papers'],['Five papers','Seven papers'],['4 journals','6 journals'],['four journals','six journals'],['16/16','17/17'],['15/15','17/17']];
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),ns=[];while(w.nextNode())ns.push(w.currentNode);ns.forEach(n=>{let t=n.nodeValue;extra.forEach(f=>t=t.split(f[0]).join(f[1]));n.nodeValue=t});
+if(!document.querySelector('link[rel="manifest"]')){const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.appendChild(l)}
+if(!document.querySelector('meta[name="theme-color"]')){const m=document.createElement('meta');m.name='theme-color';m.content='#020617';document.head.appendChild(m)}
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+let deferred=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;const b=document.createElement('button');b.textContent='⬇ Install KP26 Lab';b.setAttribute('aria-label','Install KP26 Lab app');b.style.cssText='position:fixed;right:18px;bottom:18px;z-index:1000;padding:13px 20px;border-radius:99px;border:1px solid rgba(125,211,252,.7);background:linear-gradient(90deg,#0891b2,#7c3aed);color:#fff;font-weight:800;cursor:pointer;box-shadow:0 18px 44px rgba(0,0,0,.55)';b.onclick=async()=>{b.remove();deferred.prompt();await deferred.userChoice;deferred=null};document.body.appendChild(b)});
+const nav=$('nav');if(nav&&!$$('a',nav).some(a=>a.textContent.trim()==='Book')){const a=document.createElement('a');a.textContent='Book';a.href='book.html';nav.appendChild(a)}
+const P=[
+['method','KP26 METHOD','The sealed method itself.','Meta-science','Can preregistration be made structurally impossible to game?','Protocol, SHA-256 seal, OSF registration, frozen analysis, full reporting — applied identically across all 17 projects.'],
+['early','EARLY KP26','Early warning, honestly calibrated.','Clinical AI','Do deterioration models stay calibrated when hospitals change?','External validation across sites with calibration as the primary endpoint, not just discrimination.'],
+['mews','MEWS KP26','A classic score, re-measured.','Clinical AI','How does MEWS perform under modern, sealed evaluation?','Head-to-head against machine-learning early-warning models on identical cohorts.'],
+['regional','Regional KP26','Knowledge has a postcode.','Language','Do models know regions equally, or only capitals?','Stratified regional-knowledge probes with preregistered fairness thresholds.'],
+['vidya','Vidya KP26','Learning, measured.','Education AI','Does AI tutoring improve durable learning or only homework?','Delayed-retention endpoints separated from immediate performance.'],
+['orchestra','Orchestra KP26','Many agents. One score.','Multi-agent systems','When do agent ensembles beat their best member?','Sealed ensemble-vs-single comparisons across task families.'],
+['discovery','Discovery KP26','Hypotheses from machines.','AI for science','Can models propose testable, non-obvious hypotheses?','Blinded expert rating against preregistered novelty and falsifiability criteria.'],
+['logic','Logic KP26','Reasoning under pressure.','Reasoning','Where exactly does model logic break?','Adversarial logic suites with error taxonomy frozen in advance.'],
+['meaning','Meaning KP26','Semantics, stress-tested.','Language','Do embeddings preserve meaning under paraphrase and negation?','Minimal-pair probes with sealed similarity thresholds.'],
+['monoculture','Monoculture KP26','Diversity collapse, quantified.','Systems','What happens when every system uses the same model?','Correlated-failure measurement across simulated deployments.'],
+['wake','Wake KP26','Sleep signals, sealed analysis.','Health AI','Can wearable signals predict next-day function?','Preregistered prediction windows and calibration reporting.'],
+['replication','Replication KP26','Published claims, re-tested.','Meta-science','Do headline AI results survive sealed replication?','Exact-protocol replications with public verdicts either way.'],
+['ecg','ECG KP26','The heart, in twelve leads.','Clinical AI','Does ECG AI generalise across devices and populations?','Cross-device, cross-site validation with subgroup calibration.'],
+['charter','Charter KP26','Rules models actually follow.','Governance','Do charters change model behaviour measurably?','Behavioural endpoints before and after charter conditioning.'],
+['fs-ai','FS-AI KP26','Finance AI, audited.','Financial AI','Are financial AI claims calibrated to outcomes?','Forecast scoring against realised results, sealed in advance.'],
+['audit','AI AUDIT ACT KP26','Every audit tool vs the EU AI Act.','Governance','Do audit tools measure what the Act requires?','Article-by-article audit of audit tools; five preregistered hypotheses.'],
+['shrink','KP26 Shrink','Smaller. Until it breaks.','Efficiency','How far can a model compress before capability collapses?','Compression ladder with preregistered breaking-point criteria.']];
+const slug=new URLSearchParams(location.search).get('project');
+const idx=P.findIndex(p=>p[0]===slug);
+if(idx>-1){const p=P[idx],prev=P[(idx+16)%17],next=P[(idx+1)%17];document.title=p[1]+' — KP26 Research Lab';
+ const main=$('main')||document.body;const hero=document.createElement('section');
+ hero.style.cssText='max-width:1120px;margin:0 auto;padding:70px 20px 30px;text-align:center;color:#e2e8f0';
+ hero.innerHTML='<p style="font:700 12px ui-monospace,monospace;letter-spacing:.26em;color:#67e8f9">KP26 · PROJECT '+(idx+1)+' OF 17 · '+p[3].toUpperCase()+'</p><h1 style="font-size:clamp(44px,9vw,96px);line-height:.98;margin:16px 0;color:#fff;letter-spacing:-.03em">'+p[1]+'</h1><p style="font-size:clamp(20px,3.4vw,30px);background:linear-gradient(90deg,#22d3ee,#a78bfa,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;margin:0">'+p[2]+'</p>'
+ +'<svg viewBox="0 0 720 220" style="width:100%;height:auto;margin:34px 0" aria-hidden="true"><defs><linearGradient id="kpHeroG" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><polyline points="0,190 90,160 180,172 270,110 360,128 450,66 540,84 630,34 720,48" fill="none" stroke="url(#kpHeroG)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="630" cy="34" r="9" fill="#fff"/><circle cx="360" cy="128" r="7" fill="#fbbf24"/></svg>'
+ +'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;text-align:left">'
+ +'<article class="kpCard"><h3>The question</h3><p>'+p[4]+'</p></article><article class="kpCard"><h3>The design</h3><p>'+p[5]+'</p></article>'
+ +'<article class="kpCard"><h3>The seal</h3><p>Hypotheses, endpoints and analysis frozen and SHA-256 sealed before data collection; registered on OSF as part of the 17/17 record.</p></article>'
+ +'<article class="kpCard"><h3>The verdict rule</h3><p>Hit, miss or null — reported with equal prominence. Five registered results across the lab so far; misses stay published.</p></article></div>'
+ +'<table class="kpTable" style="text-align:left"><tbody><tr><th>Project</th><td>'+p[1]+' ('+(idx+1)+' of 17)</td></tr><tr><th>Domain</th><td>'+p[3]+'</td></tr><tr><th>Method</th><td>Preregistered · SHA-256 sealed · OSF registered</td></tr><tr><th>Lab record</th><td>17 projects · 17 OSF · 5 registered results · 7 papers · 43 ORCID works</td></tr></tbody></table>'
+ +'<nav class="kpNav" style="justify-content:center"><a href="projects.html?project='+prev[0]+'">← '+prev[1]+'</a><a href="projects.html">All 17 projects</a><a href="book.html">Architecture Book</a><a href="projects.html?project='+next[0]+'">'+next[1]+' →</a></nav>';
+ main.prepend(hero);scrollTo(0,0)}
+/* link every project mention card to its detail page */
+P.forEach(p=>{$$('article,li,div').forEach(el=>{if(el.dataset.kpLinked)return;const h=el.querySelector&&el.querySelector('h2,h3,h4');if(h&&h.textContent.trim().toUpperCase().includes(p[1].toUpperCase())&&el.textContent.length<900){el.dataset.kpLinked=1;const a=document.createElement('a');a.href='projects.html?project='+p[0];a.textContent='Open '+p[1]+' detail page →';a.style.cssText='display:inline-block;margin-top:10px;color:#7dd3fc;font-weight:800';el.appendChild(a)}})});
+})();
