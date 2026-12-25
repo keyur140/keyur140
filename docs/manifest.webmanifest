@@ -1,0 +1,24 @@
+{
+  "name": "KP26 Research Lab — Keyur Shaileshkumar Patel",
+  "short_name": "KP26 Lab",
+  "description": "17 preregistered AI research projects, 17 OSF registrations, 5 registered results, 7 papers submitted, 43 ORCID works.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "lang": "en-GB",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "assets/kp26-logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/kp26-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Projects", "url": "./projects.html" },
+    { "name": "Papers", "url": "./papers.html" },
+    { "name": "Method", "url": "./method.html" },
+    { "name": "Architecture Book", "url": "./book.html" }
+  ]
+}
