@@ -27,7 +27,7 @@ ICON = {"early-act-kp26": "🌾", "ai-to-learner-ecg-age": "🫀", "meaning-tran
         "FS-AI-OPEN": "🏎️", "kp26-method": "📐", "MEWS": "🌊",
         "regional-opportunity-finder-kp26": "🧭",
         "Vidya-Open": "📚", "Charter-Eval": "🕉️", "charter-eval": "🕉️",
-        "Replication-Oracle": "🔮"}
+        "Replication-Oracle": "🔮", "kp26-shrink": "🗜️"}
 CC = re.compile(r"CC BY 4\.0|Creative Commons Attribution 4\.0", re.I)
 CC_NCND = re.compile(r"CC BY-NC-ND 4\.0|Attribution-NonCommercial-NoDerivatives 4\.0", re.I)
 # CC BY-SA counts only when a LICENSE-CONTENT or LICENSE-DOCS file grants it (a passing mention elsewhere does not).
