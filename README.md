@@ -46,11 +46,11 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
 ## 🔬 Lab at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/public%20projects-16-0072B2?style=for-the-badge&logo=github" alt="16 public projects"/>
-  <img src="https://img.shields.io/badge/OSF%20registrations-16-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="16 OSF registrations"/>
+  <img src="https://img.shields.io/badge/public%20projects-16-0072B2?style=for-the-badge&logo=github" alt="17 public projects"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-16-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="17 OSF registrations"/>
   <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
-  <img src="https://img.shields.io/badge/papers%20under%20review-5-F47230?style=for-the-badge" alt="5 papers under review"/>
-  <img src="https://img.shields.io/badge/ORCID%20public%20works-37-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="37 ORCID public works"/>
+  <img src="https://img.shields.io/badge/papers%20under%20review-5-F47230?style=for-the-badge" alt="7 papers under review"/>
+  <img src="https://img.shields.io/badge/ORCID%20public%20works-37-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="41 ORCID public works"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-111827?style=for-the-badge" alt="SHA-256 locked"/>
 </p>
 
@@ -159,7 +159,7 @@ Every study repository follows the same protocol:
 
 ## 🗺️ Project atlas
 
-All 16 public  KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
+All 17 public  KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
 
 | Project | What it is | Live / record | Status |
 |---|---|---|---|
@@ -178,14 +178,15 @@ All 16 public  KP26 projects. Live UI where one exists; OSF where registered; st
 | 🫀 **[AI-to-learner ECG age](https://github.com/keyur140/ai-to-learner-ecg-age)** | Can a learner gain a perceptual skill from plain-language cues extracted from an AI teacher? | [Live UI](https://keyur140.github.io/ai-to-learner-ecg-age/) · [OSF](https://doi.org/10.17605/OSF.IO/S8RDX) | 🔒 Preregistered |
 | 🕉️ **[Charter-Eval](https://github.com/keyur140/Charter-Eval)** | Does giving an LLM the Universal Ethical Charter change its behaviour vs UNESCO/OECD/Floridi-Cowls controls? | [OSF](https://osf.io/2thbc/) | 🔒 Preregistered · development runs reported |
 | 🏎️ **[FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN)** | Open, tested driverless software for the IMechE FS-AI ADS-DV (independent project, no Brunel endorsement) | [Zenodo](https://doi.org/10.5281/zenodo.25083247) | 🧪 Synthetic-validated |
-| 🗜️ **[KP26 Shrink](https://github.com/keyur140/kp26-shrink)** | Verifiable adaptive storage: exact, perceptual and regenerative modes, Android app (release v1.1.0 with APK); 44 tests | [Website](https://keyur140.github.io/kp26-shrink/) · [OSF](https://doi.org/10.17605/OSF.IO/SBDA3) · [Zenodo](https://doi.org/10.5281/zenodo.25616748) | 🧪 Research prototype. Device test on the author's phone (24 Dec 2026, 6 files, Smart mode, perceptual, not bit-exact): 139.18 MB → 5.93 MB (×23.47) |
+| ⚖️ [AI AUDIT ACT KP26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) | Can a program read the EU AI Act, make a checklist, test an AI system and write a report? Real duties 37/40 · testability 8/37 · author agreement 6/10 · EU–UK 10/74/26 model-labelled. OSF results deposit, not preregistration. | [Live page](https://keyur140.github.io/AI-Audit-Early-Act-Kp26/) · [Wiki](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/wiki) · [OSF DOI](https://doi.org/10.17605/OSF.IO/8AP4S) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25635255) · [Release v1.0.0](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/releases/tag/v1.0.0) | Frozen · public |
+| 🗜️ [KP26 Shrink](https://github.com/keyur140/kp26-shrink)** | Verifiable adaptive storage: exact, perceptual and regenerative modes, Android app (release v1.1.0 with APK); 44 tests | [Website](https://keyur140.github.io/kp26-shrink/) · [OSF](https://doi.org/10.17605/OSF.IO/SBDA3) · [Zenodo](https://doi.org/10.5281/zenodo.25616748) | 🧪 Research prototype. Device test on the author's phone (24 Dec 2026, 6 files, Smart mode, perceptual, not bit-exact): 139.18 MB → 5.93 MB (×23.47) |
 
 
 ---
 
 ## 📄 Papers under review
 
-Five papers submitted in December 2026 and **under review — not accepted**. One further paper is built and held for its venue window. Titles and venues only; no result is claimed from review status.
+Seven papers submitted in December 2026 and **under review — not accepted**. One further paper is built and held for its venue window. Titles and venues only; no result is claimed from review status.
 
 | Paper | Venue | Status |
 |---|---|---|
@@ -195,12 +196,14 @@ Five papers submitted in December 2026 and **under review — not accepted**. On
 | MEWS — migration early warning | AI4SG 2027 workshop | Under review |
 | EARLY-ACT — food-price early warning | AI4SG 2027 workshop | Under review |
 | KeyurTattva Orchestra | ISMIR 2027 | Built, held for submission window |
+| AI AUDIT ACT KP26 — auditing ML systems against the EU AI Act, compared with UK principles (TIME Submission 20, yf4bIJGlk0; OSF results deposit, not preregistration) | TIME 2027 | Under review |
+| KP26 Shrink — device test of adaptive inference, no adaptive superiority claimed (TIME Submission 18) | TIME 2027 | Under review |
 
 ## 🧾 Public record
 
 | Record | Where |
 |---|---|
-| ORCID — 37 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
+| ORCID — 41 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
 | OSF — registrations, results and project records | [osf.io/user/e2k6f](https://osf.io/user/e2k6f) |
 | Zenodo — archived software releases with DOIs | [Creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch) |
 | LinkedIn — project posts, one by one | [Keyur Shaileshkumar Patel](https://www.linkedin.com/in/keyur-patel-b883a51a2/) |
