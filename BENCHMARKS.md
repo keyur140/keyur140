@@ -34,38 +34,38 @@ Checked 25 December 2026. Facts only. Every number is labelled by how it was obt
 
 | # | Project | Label | Benchmark / status (exact) | Registration / DOI |
 |---:|---|---|---|---|
-| 1 | KP26 Method | Exploratory | 324 software tests (kp26kit); registered benchmark run not yet done | OSF 10.17605/OSF.IO/7XK9A |
-| 2 | EARLY — AI safety early warning | Registered | AUPRC 0.984 vs 0.980 baseline, n=24 held-out model–hazard pairs, CI includes zero; misses reported | OSF 10.17605/OSF.IO/BWFK5 |
-| 3 | KP26 MEWS | Registered | 0.947 AUROC vs 0.922, n=1,405 patient admissions, single-site retrospective, CI includes zero | OSF 10.17605/OSF.IO/HW2CN |
-| 4 | KP26 Regional MEWS | Registered | External: 0.922 → 0.938 AUROC on eICU, CI includes zero; regional transfer failed for 4 of 6 units; one region n=23 | OSF 10.17605/OSF.IO/5MXJD |
-| 5 | KP26 Vidya | Registered | 0.948 AUROC vs 0.935, n=1,405 patient admissions, single-site retrospective, CI includes zero. Note: the profile atlas elsewhere says n=1,397; the registered-results table says 1,405 — discrepancy flagged, not resolved here | OSF 10.17605/OSF.IO/4S2BK |
-| 6 | KP26 Orchestra | Exploratory | 11 of 21 planned registered metrics measured so far; registered run pending | OSF 10.17605/OSF.IO/EXF2R |
-| 7 | KP26 Discovery | Preregistered — pending | No registered result yet; paper held | OSF 10.17605/OSF.IO/NZJPA |
-| 8 | KP26 Logic | Exploratory | Synthetic/symbolic data only; no registered result yet | OSF 10.17605/OSF.IO/JX6R9 |
-| 9 | KP26 Meaning | Exploratory | Synthetic/symbolic data only; no registered result yet | OSF 10.17605/OSF.IO/62M9A |
-| 10 | KP26 Monoculture | Preregistered — pending | No registered result yet | OSF 10.17605/OSF.IO/Y8P5Z |
-| 11 | KP26 Wake | Preregistered — pending | No registered result yet | OSF 10.17605/OSF.IO/GQJX4 |
-| 12 | KP26 Replication | Preregistered — pending | No registered result yet | OSF 10.17605/OSF.IO/5D2X8 |
-| 13 | KP26 ECG | Registered | Paper under review; result reported in the paper, not restated here | OSF 10.17605/OSF.IO/9U8H3 |
-| 14 | KP26 Charter | Exploratory | Protocol/audit artefact; no outcome benchmark claimed | OSF 10.17605/OSF.IO/2D8K5 |
-| 15 | FS-AI | Software checks | 194 integrity checks; zero dependencies | OSF 10.17605/OSF.IO/R3M2H |
-| 16 | KP26 AI Audit | Not measured | No benchmark published yet | OSF 10.17605/OSF.IO/M5H6F |
+| 1 | KP26 Method | Software checks | Method v1.2.3; kp26kit 324 tests, 107 adversarial; break-it evaluation 28 of 34 attacks detected, 6 missed | OSF osf.io/xte3m; Zenodo v1.2.3 10.5281/zenodo.25331502 |
+| 2 | EARLY-ACT — food-price early warning | Registered | Stage A on hidden years (2020-01 to 2026-11): 11.3% less error than “no change” three months ahead over 516,400 forecasts in 81 countries; 80% ranges held the real price 80.9% of the time; H1a, H1b, H2, H3 supported, H4 (rainfall) not; red warnings are weak | OSF (see profile) |
+| 3 | MEWS — migration early warning | Registered (study 1) + Preregistered (study 2) | Study 1 locked years (2019 onward, run 15 Dec 2026): three months ahead main model beat baseline on 6 of 6 routes by 29% to 66%, significant on 5 of 6; 8-in-10 ranges held 90% of the time; H1 and H4 supported, H2, H3, H5 not. Study 2 registered, scored on 12 sealed 2027 months | OSF (see profile) |
+| 4 | Regional Opportunity Finder | Registered | Run once (19 Dec 2026): 25 comparisons — 4 supported, 13 not supported, 6 uninformative, 2 not testable; ML beat classic formula for country exports (mean AUC 0.756 vs 0.691) and Indian talukas (0.683 vs 0.675); AI re-ranker did not beat ML in any judgeable group; known-answer checks 76 of 78 | OSF (see profile) |
+| 5 | Vidya Open | Registered + Exploratory audits | Registered fact-check run once (18 Dec 2026): checker wrongly confirmed 2 of 1,405 planted false facts and 0 of 349 sealed false science answers, so safety hypothesis P1 holds (p = 0.030); confirmed 0 of 818 HaluEval and 0 of 242 PubHealth false claims, and 36 of 378 true facts; P2, H3, H5 not run yet | OSF (see profile) |
+| 6 | KeyurTattva Orchestra | Registered | Full run, 1,152 pieces: MIDI route 3 of 4 hypotheses supported, dynamics accuracy +0.92, dynamic range +22.2 dB; prompt-only text-to-audio (MusicGen, Stable Audio) 0 of 4 | OSF (see profile) |
+| 7 | Discovery Horizon | Preregistered — confirmatory run in progress | 46,469 of 76,431 answers (24 Dec 2026); no registered result yet | OSF (see profile) |
+| 8 | Logic × AI | Preregistered — confirmatory run started | No registered result yet | OSF (see profile) |
+| 9 | Meaning Translator | Preregistered — pending | No registered result yet | OSF (see profile) |
+| 10 | Monoculture Alarm | Preregistered + Exploratory pilot | Pilot null; no registered result yet | OSF (see profile) |
+| 11 | Wake-up Engine | Preregistered — confirmatory test running | No registered result yet | OSF (see profile) |
+| 12 | Replication Oracle | Preregistered — forecasts locked before outcomes | No registered result yet | OSF (see profile) |
+| 13 | AI-to-learner ECG age | Preregistered — pending | No registered result yet | OSF (see profile) |
+| 14 | Charter-Eval | Preregistered + Exploratory development runs | Development runs reported; no registered result yet | OSF (see profile) |
+| 15 | FS-AI-OPEN | Exploratory (synthetic-validated) + Software checks | Synthetic-validated; 194 integrity checks per profile benchmark suite | Zenodo (see profile) |
+| 16 | AI AUDIT ACT KP26 | Exploratory / frozen public | Release v1.0.1; no registered result claimed in profile | OSF + Zenodo (see profile) |
 | 17 | KP26 Shrink | Exploratory + Device + Software checks | v1.2.1: 207 automatic tests on five Python versions; all measurements exploratory (few, generated test files); registered test OSF 10.17605/OSF.IO/SBDA3 not yet run; browser app tried in Chromium, Android app on virtual phones (Android 9, 11, 14, 16), not Safari/Firefox and not a real phone for v1.2.1; earlier app version device-tested by the author on a Galaxy S25 Ultra (24 December 2026) — Device label, one device | Zenodo 10.5281/zenodo.25637455 (v1.2.1); all versions 10.5281/zenodo.25616747 |
 
 ## Registered results (the five)
 
 | Project | Registered result | Honest limit |
 |---|---|---|
-| EARLY | AUPRC 0.984 vs 0.980, n=24 | CI includes zero |
-| MEWS | 0.947 vs 0.922 AUROC, n=1,405 | Single-site retrospective; CI includes zero |
-| Regional MEWS | 0.922 → 0.938 AUROC (eICU) | CI includes zero; 4 of 6 units failed transfer; one region n=23 |
-| Vidya | 0.948 vs 0.935 AUROC, n=1,405 | Single-site retrospective; CI includes zero; n discrepancy flagged above |
-| ECG | Reported in paper under review | Not restated here |
+| EARLY-ACT | 11.3% less error than “no change”, 516,400 forecasts, 81 countries | H4 not supported; red warnings weak |
+| MEWS study 1 | Beat baseline 6 of 6 routes by 29–66%, significant 5 of 6 | H2, H3, H5 not supported |
+| Regional Opportunity Finder | 4 of 25 comparisons supported | 13 not supported, 6 uninformative, 2 not testable |
+| Vidya Open | Wrongly confirmed 2 of 1,405 planted false facts; P1 holds (p = 0.030) | P2, H3, H5 not run yet |
+| KeyurTattva Orchestra | MIDI 3 of 4 hypotheses; prompt-only 0 of 4 | Structure helps only when score is controlled |
 
 ## Corrections on record
 
 - KP26 Shrink: the v1.1.0 report claim “adaptive wins 3/3” did not hold and is corrected in the [Shrink wiki benchmarks page](https://github.com/keyur140/kp26-shrink/wiki/Benchmarks-and-Evidence).
-- Vidya sample size is stated as both 1,397 and 1,405 in the profile; flagged above until the source record is checked.
+- Source for every row above: the profile README registered-results and project-atlas tables, cross-checked 25 December 2026; each project's own repository is linked from the profile atlas.
 
 ## Links
 
