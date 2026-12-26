@@ -187,3 +187,12 @@ const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;whil
 /* Shrink fact corrected: verifiable adaptive preservation storage and reconstruction engine — not neural networks. */
 (()=>{const fixes=[['Adaptive storage and reconstruction for neural networks.','Verifiable adaptive preservation storage and reconstruction engine.'],['KP26 Shrink: adaptive storage and reconstruction for neural networks.','KP26 Shrink: a verifiable adaptive preservation storage and reconstruction engine.'],['Preservation-aware model compression for phones.','Verifiable adaptive preservation storage and reconstruction engine.'],['How far can a model shrink before it breaks?','How far can storage shrink while reconstruction stays verifiable?'],['How far can a network shrink before reconstruction breaks?','How far can storage shrink while reconstruction stays verifiable?'],['Store a network adaptively and reconstruct it, measuring exactly what capability is preserved — and where it breaks.','Store data adaptively with preservation guarantees, then reconstruct it verifiably — measuring exactly what is preserved and where it breaks.'],['Preserved benchmark scores are not preserved usefulness; both are measured, and the break point is the finding.','Preservation must be verifiable, not asserted; the break point is the finding.'],['Lock the model, task set and size budget, then compress.','Lock the data set, preservation rule and size budget, then shrink and verify reconstruction.']];
 const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())fixes.forEach(f=>{if(n.nodeValue.includes(f[0]))n.nodeValue=n.nodeValue.split(f[0]).join(f[1])})})();
+
+
+/* Research lab only: no brand wording anywhere visible. */
+(()=>{const fixes=[['02 · Brand','02 · Research lab'],['Brand, method, platform and record','Research lab, method, platform and record'],['Brand','Research lab'],['brand','research lab']];
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())fixes.forEach(f=>{if(n.nodeValue.includes(f[0]))n.nodeValue=n.nodeValue.split(f[0]).join(f[1])});
+document.querySelectorAll('a[href="#brand"]').forEach(a=>a.setAttribute('href','#lab'));
+const sec=document.querySelector('#brand');if(sec)sec.id='lab';
+const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=meta.content.replace(/Brand/g,'Research lab').replace(/brand/g,'research lab');
+if(document.title.includes('Brand'))document.title=document.title.replace(/Brand/g,'Research lab')})();
