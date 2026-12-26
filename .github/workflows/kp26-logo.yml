@@ -16,10 +16,23 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, shutil, glob
-          from PIL import Image
+          from PIL import Image, ImageDraw
           SRC='assets/1000096116_38_gmtg.png'
           BG=(4,6,11,255)
-          logo=Image.open(SRC).convert('RGBA')
+          rgb=Image.open(SRC).convert('RGB')
+          print('source',rgb.size,'corners',rgb.getpixel((0,0)),rgb.getpixel((rgb.width-1,0)))
+          # Flood-fill only the connected white background; white lettering is preserved
+          for xy in [(0,0),(rgb.width-1,0),(0,rgb.height-1),(rgb.width-1,rgb.height-1)]:
+              ImageDraw.floodfill(rgb,xy,(255,0,255),thresh=10)
+          logo=rgb.convert('RGBA')
+          px=logo.load()
+          for y in range(logo.height):
+              for x in range(logo.width):
+                  r,g,b,a=px[x,y]
+                  if r>200 and g<80 and b>200:
+                      px[x,y]=(0,0,0,0)
+                  elif min(r,g,b)>205:
+                      px[x,y]=(255,255,255,255)
           bbox=logo.getbbox()
           art=logo.crop(bbox) if bbox else logo
           def canvas(w,h,scale=0.92):
@@ -52,7 +65,7 @@ jobs:
                   depth=path.count('/')-1
                   t=tags.replace('assets/apple','../'*depth+'assets/apple') if depth else tags
                   open(path,'w',encoding='utf-8').write(s.replace('</head>',t+'</head>',1))
-          print('logo',logo.size,'art',art.size)
+          print('art',art.size)
           PY
       - name: Commit generated assets
         run: |
