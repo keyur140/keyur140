@@ -108,3 +108,12 @@ const D=[
 ['<svg viewBox="0 0 80 90" '+S+'><ellipse cx="40" cy="18" rx="28" ry="11"/><path d="M12 18 V70 C12 82 68 82 68 70 V18 M12 44 C12 56 68 56 68 44"/></svg>',7,83,66],
 ['&lt;/&gt;',91,35,30],['{ AI }',1,37,24],['0101',63,7,17],['λx.f x',30,91,18]];
 D.forEach((d,i)=>{const el=document.createElement('div');el.className='doodle';el.innerHTML=d[0];el.style.cssText='left:'+d[1]+'%;top:'+d[2]+'%;width:'+d[3]+'px;font-size:'+d[3]+'px;animation-delay:'+(-i*2.6)+'s;animation-duration:'+(16+i*2.2)+'s';amb.appendChild(el)})})();
+
+
+/* Hello, KP26 World: the method in one tiny example, home page only. */
+(()=>{if(!/(\/|index\.html)$/.test(location.pathname))return;const main=document.querySelector('main');if(!main||document.querySelector('.hello'))return;const s=document.createElement('section');s.className='hello reveal';s.innerHTML='<div class="wrap"><p class="eyebrow">Example</p><h2>Hello, KP26 World</h2><p class="lead">Every field starts with hello world. KP26 starts by sealing the prediction before the world answers.</p>'
++'<pre><span class="c"># 1 · say it before you see it</span>\n<span class="k">hypothesis</span> = <span class="s">"Hello, KP26 World"</span>\n<span class="k">endpoint</span>   = <span class="s">"the world replies, or it does not"</span>\n\n<span class="c"># 2 · seal it</span>\nseal = sha256(hypothesis + endpoint)  <span class="c"># timestamped on OSF</span>\n\n<span class="c"># 3 · run it, then report exactly what happened</span>\nverdict = run()  <span class="c"># hit · miss · null — all three publish</span>\nprint(<span class="s">"Hello, KP26 World →"</span>, verdict)</pre>'
++'<div class="detail-meta"><div><span>Say it first</span>Hypothesis and endpoint frozen before outcomes</div><div><span>Seal it</span>SHA-256 hash, OSF timestamp</div><div><span>Run it</span>No tuning after seeing results</div><div><span>Report it</span>Hit, miss or null — published either way</div></div>'
++'<p><a class="btn" href="method.html">Read the method</a> <a class="btn ghost" href="projects.html">See it applied to 17 projects</a></p></div>';
+const secs=main.querySelectorAll(':scope > section');if(secs.length>1)main.insertBefore(s,secs[secs.length-1]);else main.appendChild(s);
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.disconnect()}}),{threshold:.12}).observe(s)})();
