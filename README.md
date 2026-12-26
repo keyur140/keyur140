@@ -190,11 +190,11 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 
 | Paper | Venue | Status |
 |---|---|---|
-| *Checkable by Construction: A Code-Enforced Method for Evaluating Web AI Beyond Headline Scores* | TIME 2027 | Under review |
-| *Checked Before Taught: A Verification Engine for AI-Generated Lessons* | TIME 2027 | Under review |
+| *Checkable by Construction: A Code-Enforced Method for Evaluating Web AI Beyond Headline Scores* (TIME Submission 10) | TIME 2027 | Under review |
+| *Checked Before Taught: A Verification Engine for AI-Generated Lessons* (TIME Submission 11) | TIME 2027 | Under review |
 | *One Lesson, Sixteen Languages: An Open Multilingual Course Engine with Quote-Only Tutoring* | Language Resources and Evaluation (Springer) | Under consideration |
-| MEWS — migration early warning | AI4SG 2027 workshop | Under review |
-| EARLY-ACT — food-price early warning | AI4SG 2027 workshop | Under review |
+| MEWS — migration early warning (AI4SG Submission 335) | AI4SG 2027 workshop | Under review |
+| EARLY-ACT — food-price early warning (AI4SG Submission 336) | AI4SG 2027 workshop | Under review |
 | KeyurTattva Orchestra | ISMIR 2027 | Built, held for submission window |
 | AI AUDIT ACT KP26 — auditing ML systems against the EU AI Act, compared with UK principles (TIME Submission 20, yf4bIJGlk0; OSF results deposit, not preregistration) | TIME 2027 | Under review |
 | KP26 Shrink — device test of adaptive inference, no adaptive superiority claimed (TIME Submission 18) | TIME 2027 | Under review |
