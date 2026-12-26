@@ -129,3 +129,31 @@ const onScroll=()=>{const h=document.documentElement;const max=h.scrollHeight-in
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(pointer: fine)').matches)return;
 addEventListener('pointermove',e=>{const h=document.documentElement;h.style.setProperty('--mx',(e.clientX/innerWidth-.5)*2);h.style.setProperty('--my',(e.clientY/innerHeight-.5)*2)},{passive:true})})();
+
+
+/* Book corrected: every project linked, every public repo named and linked, facts from the repos. */
+(()=>{const R={
+method:['kp26-method','The KP26 Method itself — blueprint and kp26kit package. Published.'],
+early:['early-act-kp26','Design locked: 20 country–commodity pairs, WFP food prices, three pre-committed alert rules. 100% design, 0% result.'],
+mews:['MEWS','Migration Early Warning System. Registration in progress: 80% design, 0% result.'],
+regional:['regional-opportunity-finder-kp26','Export opportunity mapped by region. 90% design, 0% result.'],
+vidya:['Vidya-Open','Free, open, accessible lessons in English and 16 more languages, with zero tracking. 90% design, 0% result.'],
+orchestra:['keyurtattva-orchestra','AI music diversity, measured. 70% design, 0% result.'],
+discovery:['discovery-horizon','Discovery Horizon H50: the measurable horizon of AI-assisted discovery. 60% design, 0% result.'],
+logic:['logic-x-ai','Reasoning amplifies knowledge-gains in 28 open-weight models; planted errors in arguments, caught or missed. 80% design, 0% result.'],
+meaning:['meaning-translator','Vague words translated into testable meaning. 70% design, 0% result.'],
+monoculture:['monoculture-alarm','Model diversity watched with sealed thresholds. 70% design, 0% result.'],
+wake:['wakeup-engine','Sleeping-beauty papers predicted before they wake. 70% design, 0% result.'],
+replication:['Replication-Oracle','Which psychology claims will replicate, predicted in advance. 80% design, 0% result.'],
+ecg:['ai-to-learner-ecg-age','ECG age and perceptual bias in learners. Ethics-gated: 60% design, 0% result, no human data before approval.'],
+charter:['Charter-Eval','AI charters evaluated against behaviour. 80% design, 0% result.'],
+'fs-ai':['FS-AI-OPEN','Open driverless software for IMechE Formula Student AI (ADS-DV). 70% design, 0% result.'],
+audit:['AI-Audit-Early-Act-Kp26','LLM pipeline auditing ML systems against the EU AI Act and UK law. 80% design, 0% result.'],
+shrink:['kp26-shrink','Adaptive storage and reconstruction for neural networks. 50% design, 0% result.']};
+const row=(name,href,repo,fact)=>'<div class="repo-row"><a href="'+href+'"><strong>'+name+'</strong></a> · <a class="repo" href="https://github.com/keyur140/'+repo+'">keyur140/'+repo+'</a><small>'+fact+'</small></div>';
+const book=document.querySelector('#book-projects');
+if(book){book.innerHTML=KP26_PROJECTS.map(p=>row(p[1],'projects.html?project='+p[0],R[p[0]][0],R[p[0]][1])).join('')
++row('KP26 Research Lab — profile and this site','index.html','keyur140','The lab record: this site, BENCHMARKS.md, 17 OSF registrations, 5 results, 7 papers, 43 ORCID works. 18 public repositories in total; private repositories are not listed.')}
+const detail=document.querySelector('#project-detail');const slug=new URLSearchParams(location.search).get('project');
+if(detail&&R[slug]&&!detail.querySelector('.repo')){const meta=detail.querySelector('.detail-meta');if(meta)meta.insertAdjacentHTML('beforeend','<div><span>Repository</span><a class="repo" href="https://github.com/keyur140/'+R[slug][0]+'">keyur140/'+R[slug][0]+'</a></div>')}
+})();
