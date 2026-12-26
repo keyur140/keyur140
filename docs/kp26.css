@@ -44,3 +44,14 @@ svg.in .draw{animation:kp-draw 1.7s cubic-bezier(.22,1,.36,1) var(--d,0ms) forwa
 @keyframes kp-draw{to{stroke-dashoffset:0}}
 [data-parallax]{will-change:transform;transform:translate3d(0,var(--py,0px),0)}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}.reveal{filter:none}svg .draw{stroke-dashoffset:0;animation:none}[data-parallax]{transform:none}}
+
+/* Futuristic science ambience: slow-floating orbs and points, faint behind content. */
+.ambient{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.ambient i{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(194,97,10,.13),rgba(184,134,11,.05) 45%,transparent 70%);animation:kp-float 20s ease-in-out infinite alternate}
+.ambient b{position:absolute;width:3px;height:3px;border-radius:50%;background:rgba(184,134,11,.4);box-shadow:0 0 8px rgba(194,97,10,.35);animation:kp-drift 18s ease-in-out infinite alternate}
+@keyframes kp-float{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(28px,-42px,0) scale(1.06)}}
+@keyframes kp-drift{from{transform:translate3d(0,0,0);opacity:.25}to{transform:translate3d(-18px,-34px,0);opacity:.7}}
+main,footer{position:relative;z-index:1}
+.hero .mark{animation:kp-bob 7s ease-in-out infinite alternate}
+@keyframes kp-bob{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+@media(prefers-reduced-motion:reduce){.ambient{display:none}.hero .mark{animation:none}}
