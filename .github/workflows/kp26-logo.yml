@@ -43,7 +43,7 @@ jobs:
               for nx,ny in ((x+1,y),(x-1,y),(x,y+1),(x,y-1)):
                   if 0<=nx<W and 0<=ny<H and not seen[ny*W+nx]:
                       nr,ng,nb=src[nx,ny]
-                      if min(nr,ng,nb)>155 and max(nr,ng,nb)-min(nr,ng,nb)<40 and max(abs(nr-r),abs(ng-g),abs(nb-b))<=5:
+                      if min(nr,ng,nb)>244 and max(nr,ng,nb)-min(nr,ng,nb)<40 and max(abs(nr-r),abs(ng-g),abs(nb-b))<=5:
                           seen[ny*W+nx]=1; q.append((nx,ny))
           print('background pixels removed',removed,'of',W*H)
           for y in range(H):
