@@ -91,3 +91,7 @@ host.innerHTML='<p class="eyebrow">Project '+(i+1)+' of 17 · '+p[2]+'</p><h1>'+
 +'<div class="pager"><a href="projects.html?project='+prev[0]+'">← '+prev[1]+'</a><a href="projects.html">All projects</a><a href="projects.html?project='+next[0]+'">'+next[1]+' →</a></div>';
 const svg=host.querySelector('svg');if(svg&&!matchMedia('(prefers-reduced-motion: reduce)').matches){let n=0;svg.querySelectorAll('polyline,line,circle').forEach(s=>{try{const L=s.getTotalLength();s.classList.add('draw');s.style.setProperty('--len',L);s.style.setProperty('--d',(n++*140)+'ms')}catch(e){}});requestAnimationFrame(()=>svg.classList.add('in'))}
 })();
+
+
+/* Drifting science symbols in the ambient layer. */
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const amb=document.querySelector('.ambient');if(!amb)return;[['Σ',6,18,30],['π',88,22,26],['Δ',14,64,24],['λ',80,72,28],['∞',62,12,30],['φ',34,84,24],['√',92,52,22],['θ',44,30,20]].forEach((s,i)=>{const el=document.createElement('span');el.textContent=s[0];el.style.cssText='left:'+s[1]+'%;top:'+s[2]+'%;font-size:'+s[3]+'px;animation-delay:'+(-i*2.3)+'s;animation-duration:'+(14+i*2)+'s';amb.appendChild(el)})})();
