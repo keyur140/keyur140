@@ -65,3 +65,8 @@ main,footer{position:relative;z-index:1}
 @keyframes kp-orbit{to{transform:rotate(360deg)}}
 .ambient span{position:absolute;font-family:Georgia,serif;color:rgba(194,97,10,.32);animation:kp-drift 16s ease-in-out infinite alternate}
 @media(prefers-reduced-motion:reduce){.ambient::before,.ambient::after,.ambient span{animation:none}}
+
+/* Responsive: every screen, no horizontal overflow. */
+html,body{overflow-x:hidden}img,svg{max-width:100%}.figure svg{width:100%;height:auto}
+@media(max-width:720px){.hero{padding:72px 0 48px}section{padding:44px 0}.figure{padding:20px}.detail-meta{grid-template-columns:1fr}.pager{flex-wrap:wrap}.ambient span{font-size:18px!important}.ambient::before{width:340px;height:340px;right:-150px;top:-150px}.ambient::after{width:260px;height:260px;left:-120px;bottom:-120px}}
+@media(min-width:1600px){.wrap{max-width:1200px}}
