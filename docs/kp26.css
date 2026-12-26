@@ -107,3 +107,9 @@ h1 .w{display:inline-block;transform-origin:50% 100%;animation:kp-word .95s cubi
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
 @media(prefers-reduced-motion:reduce){.ambient{transform:none;transition:none}.btn,.card{transition:none}}
 .hello pre{font-size:clamp(11.5px,2.6vw,14px);padding:clamp(18px,4vw,28px)}
+
+/* Book: linked projects and repositories with correct facts. */
+.repo-row{padding:16px 0;border-top:1px solid var(--line)}
+.repo-row a{text-decoration:none}.repo-row a:hover{color:var(--accent)}
+.repo-row .repo{font:600 13px var(--mono);color:var(--accent);word-break:break-all}
+.repo-row small{display:block;color:var(--muted);margin-top:5px;line-height:1.55}
