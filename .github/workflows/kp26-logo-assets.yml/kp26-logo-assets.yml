@@ -1,0 +1,63 @@
+name: KP26 logo assets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['assets/1000096116_38_gmtg.png']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - name: Composite exact logo on dark background and inject OG tags
+        run: |
+          python3 - <<'PY'
+          import os, shutil, glob
+          from PIL import Image
+          SRC='assets/1000096116_38_gmtg.png'
+          BG=(4,6,11,255)
+          logo=Image.open(SRC).convert('RGBA')
+          bbox=logo.getbbox()
+          art=logo.crop(bbox) if bbox else logo
+          def canvas(w,h,scale=0.92):
+              im=Image.new('RGBA',(w,h),BG)
+              a=art.copy()
+              a.thumbnail((int(w*scale),int(h*scale)),Image.LANCZOS)
+              im.alpha_composite(a,((w-a.width)//2,(h-a.height)//2))
+              return im
+          os.makedirs('docs/assets',exist_ok=True)
+          square=canvas(1024,1024,0.94)
+          square.save('assets/kp26-logo-dark.png')
+          square.save('assets/kp26-logo.png')
+          square.save('docs/assets/kp26-logo.png')
+          square.resize((512,512),Image.LANCZOS).save('docs/assets/apple-touch-icon.png')
+          square.save('docs/favicon.ico',sizes=[(16,16),(32,32),(48,48),(64,64)])
+          og=canvas(1280,640,0.94)
+          og.save('assets/social-preview.png')
+          og.save('assets/kp26-banner.png')
+          og.save('docs/assets/og-image.png')
+          shutil.copyfile(SRC,'docs/assets/1000096116_38_gmtg.png')
+          tags=('<meta property="og:image" content="https://keyur140.github.io/keyur140/assets/og-image.png">\n'
+                '<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">\n'
+                '<meta name="twitter:card" content="summary_large_image">\n'
+                '<meta name="twitter:image" content="https://keyur140.github.io/keyur140/assets/og-image.png">\n'
+                '<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">\n'
+                '<meta name="theme-color" content="#04060b">\n')
+          for path in glob.glob('docs/**/*.html',recursive=True):
+              s=open(path,encoding='utf-8',errors='ignore').read()
+              if 'og:image' not in s and '</head>' in s:
+                  depth=path.count('/')-1
+                  t=tags.replace('assets/apple','../'*depth+'assets/apple') if depth else tags
+                  open(path,'w',encoding='utf-8').write(s.replace('</head>',t+'</head>',1))
+          print('logo',logo.size,'art',art.size)
+          PY
+      - name: Commit generated assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m 'Use exact KP26 logo on dark background for favicon, OG and banner'
+          git push
