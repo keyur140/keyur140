@@ -27,3 +27,20 @@ footer{border-top:1px solid var(--line);padding:52px 0 64px;color:var(--muted);f
 .pager{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:34px;margin-top:60px}.pager a{text-decoration:none;font-weight:600}.pager a:hover{color:var(--accent)}
 
 #project-detail:not(:empty){padding:84px 0 30px}
+
+
+/* Motion: premium and restrained — view transitions, soft reveal, SVG draw, parallax. */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:kp-out .38s cubic-bezier(.22,1,.36,1) both}
+::view-transition-new(root){animation:kp-in .52s cubic-bezier(.22,1,.36,1) both}
+@keyframes kp-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes kp-in{from{opacity:0;transform:translateY(10px)}}
+header{view-transition-name:kp26-header}
+::view-transition-old(kp26-header),::view-transition-new(kp26-header){animation:none}
+.reveal{filter:blur(6px);transition:opacity .85s cubic-bezier(.22,1,.36,1) var(--d,0ms),transform .85s cubic-bezier(.22,1,.36,1) var(--d,0ms),filter .85s cubic-bezier(.22,1,.36,1) var(--d,0ms)}
+.reveal.in{filter:none}
+svg .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
+svg.in .draw{animation:kp-draw 1.7s cubic-bezier(.22,1,.36,1) var(--d,0ms) forwards}
+@keyframes kp-draw{to{stroke-dashoffset:0}}
+[data-parallax]{will-change:transform;transform:translate3d(0,var(--py,0px),0)}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}.reveal{filter:none}svg .draw{stroke-dashoffset:0;animation:none}[data-parallax]{transform:none}}
