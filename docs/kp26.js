@@ -95,3 +95,16 @@ const svg=host.querySelector('svg');if(svg&&!matchMedia('(prefers-reduced-motion
 
 /* Drifting science symbols in the ambient layer. */
 (()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const amb=document.querySelector('.ambient');if(!amb)return;[['Σ',6,18,30],['π',88,22,26],['Δ',14,64,24],['λ',80,72,28],['∞',62,12,30],['φ',34,84,24],['√',92,52,22],['θ',44,30,20]].forEach((s,i)=>{const el=document.createElement('span');el.textContent=s[0];el.style.cssText='left:'+s[1]+'%;top:'+s[2]+'%;font-size:'+s[3]+'px;animation-delay:'+(-i*2.3)+'s;animation-duration:'+(14+i*2)+'s';amb.appendChild(el)})})();
+
+
+/* CS/AI computational research doodles: 3D floating, subtle. */
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const amb=document.querySelector('.ambient');if(!amb)return;const S='fill="none" stroke="currentColor" stroke-width="1.6"';
+const D=[
+['<svg viewBox="0 0 120 90" '+S+'><path d="M18 20 L58 14 L100 30 M18 20 L58 45 L100 30 M18 45 L58 14 M18 45 L58 45 L100 62 M18 70 L58 45 M18 70 L58 76 L100 62 M58 14 L100 62" opacity=".55"/><circle cx="18" cy="20" r="6"/><circle cx="18" cy="45" r="6"/><circle cx="18" cy="70" r="6"/><circle cx="58" cy="14" r="7"/><circle cx="58" cy="45" r="7"/><circle cx="58" cy="76" r="7"/><circle cx="100" cy="30" r="6"/><circle cx="100" cy="62" r="6"/></svg>',3,15,118],
+['<svg viewBox="0 0 90 90" '+S+'><rect x="24" y="24" width="42" height="42" rx="7"/><rect x="36" y="36" width="18" height="18" rx="3"/><path d="M34 24 V10 M45 24 V10 M56 24 V10 M34 66 V80 M45 66 V80 M56 66 V80 M24 34 H10 M24 45 H10 M24 56 H10 M66 34 H80 M66 45 H80 M66 56 H80"/></svg>',85,13,84],
+['<svg viewBox="0 0 110 80" '+S+'><path d="M8 14 H52 V42 H92 M8 66 H34 V42 M66 66 V26 H102" opacity=".7"/><circle cx="8" cy="14" r="4"/><circle cx="92" cy="42" r="4"/><circle cx="8" cy="66" r="4"/><circle cx="102" cy="26" r="4"/><circle cx="52" cy="42" r="3"/></svg>',86,57,104],
+['<svg viewBox="0 0 90 90" '+S+'><path d="M24 30 L58 16 L76 34 L42 48 Z M24 30 V62 L42 76 V48 M42 76 L76 62 V34 M24 62 L58 48"/></svg>',4,57,82],
+['<svg viewBox="0 0 110 80" '+S+'><path d="M12 8 V68 H102" opacity=".6"/><path d="M16 14 C42 18 52 52 96 62"/><circle cx="34" cy="26" r="3"/><circle cx="58" cy="48" r="3"/><circle cx="84" cy="59" r="3"/></svg>',76,83,102],
+['<svg viewBox="0 0 80 90" '+S+'><ellipse cx="40" cy="18" rx="28" ry="11"/><path d="M12 18 V70 C12 82 68 82 68 70 V18 M12 44 C12 56 68 56 68 44"/></svg>',7,83,66],
+['&lt;/&gt;',91,35,30],['{ AI }',1,37,24],['0101',63,7,17],['λx.f x',30,91,18]];
+D.forEach((d,i)=>{const el=document.createElement('div');el.className='doodle';el.innerHTML=d[0];el.style.cssText='left:'+d[1]+'%;top:'+d[2]+'%;width:'+d[3]+'px;font-size:'+d[3]+'px;animation-delay:'+(-i*2.6)+'s;animation-duration:'+(16+i*2.2)+'s';amb.appendChild(el)})})();
