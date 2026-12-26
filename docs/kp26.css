@@ -55,3 +55,13 @@ main,footer{position:relative;z-index:1}
 .hero .mark{animation:kp-bob 7s ease-in-out infinite alternate}
 @keyframes kp-bob{from{transform:translateY(0)}to{transform:translateY(-7px)}}
 @media(prefers-reduced-motion:reduce){.ambient{display:none}.hero .mark{animation:none}}
+
+/* Moving science: orbiting rings and drifting symbols, faint and slow. */
+.ambient i{background:radial-gradient(circle,rgba(194,97,10,.22),rgba(184,134,11,.08) 45%,transparent 70%)}
+.ambient b{width:4px;height:4px;background:rgba(194,97,10,.55)}
+.ambient::before,.ambient::after{content:"";position:absolute;border-radius:50%;border:1px dashed rgba(184,134,11,.35);border-top-color:rgba(194,97,10,.65)}
+.ambient::before{width:540px;height:540px;right:-180px;top:-180px;animation:kp-orbit 55s linear infinite}
+.ambient::after{width:380px;height:380px;left:-140px;bottom:-140px;animation:kp-orbit 70s linear infinite reverse}
+@keyframes kp-orbit{to{transform:rotate(360deg)}}
+.ambient span{position:absolute;font-family:Georgia,serif;color:rgba(194,97,10,.32);animation:kp-drift 16s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.ambient::before,.ambient::after,.ambient span{animation:none}}
