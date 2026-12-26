@@ -117,3 +117,7 @@ D.forEach((d,i)=>{const el=document.createElement('div');el.className='doodle';e
 +'<p><a class="btn" href="method.html">Read the method</a> <a class="btn ghost" href="projects.html">See it applied to 17 projects</a></p></div>';
 const secs=main.querySelectorAll(':scope > section');if(secs.length>1)main.insertBefore(s,secs[secs.length-1]);else main.appendChild(s);
 new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.disconnect()}}),{threshold:.12}).observe(s)})();
+
+
+/* Big words: heading words rise in 3D, one by one. */
+(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('h1').forEach(h=>{if(h.children.length)return;h.innerHTML=h.textContent.trim().split(/\s+/).map((w,i)=>'<span class="w" style="--i:'+i+'">'+w+'</span>').join(' ')})})();
