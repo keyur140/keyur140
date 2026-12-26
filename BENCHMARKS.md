@@ -25,10 +25,10 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 | ORCID works | 43 | ORCID record, after adding KP26 Shrink v1.2.1 DOI |
 | Papers under review | 7 | Profile |
 | Papers held (not submitted) | 1 | Profile |
-| KP26 Shrink release | v1.3.1 (Latest, without the Android app); v1.2.1 is the last one with the Android app | GitHub releases, 26 December 2026 |
-| KP26 Shrink Zenodo version DOI | v1.3.1: 10.5281/zenodo.25660806; v1.2.1: 10.5281/zenodo.25637455 | Zenodo records |
+| KP26 Shrink release | v1.3.2 (Latest, with the signed Android app) | GitHub releases, 26 December 2026 |
+| KP26 Shrink Zenodo version DOI | v1.3.2: 10.5281/zenodo.25667554 | Zenodo records |
 | KP26 Shrink Zenodo all-versions DOI | 10.5281/zenodo.25616747 | Zenodo record |
-| KP26 Shrink APK SHA-256 (v1.2.1) | `d304032d629d519903f302918f5950df8f21f57bca9fd8edf9e9fbb2d6c7611b` | Release asset digest |
+| KP26 Shrink APK SHA-256 (v1.3.2) | `9c829c0919c859e38fc2f2997cc24edba7801aff93ec91c532807fdd2ad59eec` | Release asset digest |
 
 ## All 17 projects
 
@@ -50,7 +50,7 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 | 14 | Charter-Eval | Preregistered + Exploratory development runs | Development runs reported; no registered result yet | OSF (see profile) |
 | 15 | FS-AI-OPEN | Exploratory (synthetic-validated) + Software checks | Synthetic-validated; 194 integrity checks per profile benchmark suite | Zenodo (see profile) |
 | 16 | AI AUDIT ACT KP26 | Exploratory / frozen public | Release v1.0.1; no registered result claimed in profile | OSF + Zenodo (see profile) |
-| 17 | KP26 Shrink | Exploratory + Device + Software checks | v1.2.1: 207 automatic tests on five Python versions; all measurements exploratory (few, generated test files); registered test OSF 10.17605/OSF.IO/SBDA3 not yet run; browser app tried in Chromium, Android app on virtual phones (Android 9, 11, 14, 16), not Safari/Firefox and not a real phone for v1.2.1; earlier app version device-tested by the author on a Galaxy S25 Ultra (24 December 2026) — Device label, one device | Zenodo 10.5281/zenodo.25637455 (v1.2.1); all versions 10.5281/zenodo.25616747 |
+| 17 | KP26 Shrink | Exploratory + Device + Software checks | v1.3.2: 235 automatic tests on five Python versions; all measurements exploratory (few, generated test files); registered test OSF 10.17605/OSF.IO/SBDA3 not yet run; browser app tried in Chromium, Android app on virtual phones (Android 9, 11, 14, 16), not Safari/Firefox and not a real phone for v1.3.2; earlier app version device-tested by the author on a Galaxy S25 Ultra (24 December 2026) — Device label, one device | Zenodo 10.5281/zenodo.25667554 (v1.3.2); all versions 10.5281/zenodo.25616747 |
 
 ## Registered results (the five)
 
