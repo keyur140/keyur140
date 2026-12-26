@@ -31,7 +31,7 @@ def main():
     lines += ['', '<!-- KP26-AUTO:END -->', '']
     section = '\n'.join(lines)
     readme = ROOT / 'README.md'; t = readme.read_text()
-    t = re.sub(r'public_projects-\d+', f'public_projects-{n}', t)
+    t = re.sub(r'(public(?:_|%20)projects)-\d+', rf'\g<1>-{n}', t)
     t = re.sub(r'\b\d+ public projects\b', f'{n} public projects', t)
     t = re.sub(r'\b\d+ projects\b', f'{n} projects', t)
     if works:

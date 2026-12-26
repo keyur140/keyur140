@@ -46,10 +46,10 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
 ## 🔬 Lab at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/public%20projects-16-0072B2?style=for-the-badge&logo=github" alt="17 public projects"/>
-  <img src="https://img.shields.io/badge/OSF%20registrations-16-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="17 OSF registrations"/>
+  <img src="https://img.shields.io/badge/public%20projects-17-0072B2?style=for-the-badge&logo=github" alt="17 public projects"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-17-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="17 OSF registrations"/>
   <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
-  <img src="https://img.shields.io/badge/papers%20under%20review-5-F47230?style=for-the-badge" alt="7 papers under review"/>
+  <img src="https://img.shields.io/badge/papers%20under%20review-7-F47230?style=for-the-badge" alt="7 papers under review"/>
   <img src="https://img.shields.io/badge/ORCID%20public%20works-43-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="43 ORCID public works"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-111827?style=for-the-badge" alt="SHA-256 locked"/>
 </p>
@@ -905,7 +905,7 @@ Zenodo DOIs as listed on the lab's Zenodo GitHub page on 26 December 2026; for A
 
 ## 📚 Preregistrations
 
-Sixteen OSF registrations: fourteen study plans (two of them are MEWS, one project with two studies), the Charter test campaign and the method itself. MEWS also has separate OSF records of its study 1 results and of each study's December 2026 practice issue (never counted).
+Seventeen OSF registrations: fourteen study plans (two of them are MEWS, one project with two studies), the Charter test campaign, the method itself and one deposit of finished results (AI AUDIT ACT KP26), which is not a preregistration. MEWS also has separate OSF records of its study 1 results and of each study's December 2026 practice issue (never counted).
 
 | Study | OSF |
 |---|---|
@@ -925,6 +925,7 @@ Sixteen OSF registrations: fourteen study plans (two of them are MEWS, one proje
 | KP26 Shrink (approved 24 Dec 2026) | [10.17605/OSF.IO/SBDA3](https://doi.org/10.17605/OSF.IO/SBDA3) |
 | Universal Ethical Charter for AI: test campaign ([charter-eval](https://github.com/keyur140/charter-eval)) | [osf.io/2thbc](https://osf.io/2thbc/) |
 | 📐 The KP26 Method v1.0.0 (method registration) | [10.17605/OSF.IO/XTE3M](https://doi.org/10.17605/OSF.IO/XTE3M) (registered 2026-12-11) |
+| AI AUDIT ACT KP26 (deposit of finished results, not a preregistration) | [10.17605/OSF.IO/8AP4S](https://doi.org/10.17605/OSF.IO/8AP4S) |
 
 ---
 
