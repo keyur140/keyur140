@@ -12,17 +12,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet pillow
-      - name: Composite exact logo on dark background and inject OG tags
+      - name: Composite exact KP26 emblem on dark background with white lettering
         run: |
           python3 - <<'PY'
           import os, shutil, glob
           from collections import deque
-          from PIL import Image
+          from PIL import Image, ImageDraw, ImageFont
           SRC='assets/1000096116_38_gmtg.png'
           BG=(4,6,11,255)
-          orig=Image.open(SRC)
-          print('source',orig.size,orig.mode,'alpha extrema',orig.convert('RGBA').getchannel('A').getextrema())
-          rgb=orig.convert('RGB')
+          rgb=Image.open(SRC).convert('RGB')
           W,H=rgb.size
           src=rgb.load()
           logo=rgb.convert('RGBA')
@@ -42,58 +40,44 @@ jobs:
                       nr,ng,nb=src[nx,ny]
                       if min(nr,ng,nb)>244 and max(nr,ng,nb)-min(nr,ng,nb)<40 and max(abs(nr-r),abs(ng-g),abs(nb-b))<=5:
                           seen[ny*W+nx]=1; q.append((nx,ny))
-          # Rescue white lettering: its faint outline encloses white interiors in the lower band
-          top=int(H*0.64)
-          outline=bytearray(W*H)
-          for y in range(top,H):
-              for x in range(W):
-                  r,g,b=src[x,y]
-                  if 255-min(r,g,b)>9 and max(r,g,b)-min(r,g,b)<45:
-                      outline[y*W+x]=1
-          outside=bytearray(W*H)
-          q=deque()
-          for x in range(W):
-              for y in (top,H-1):
-                  if not outline[y*W+x] and not outside[y*W+x]:
-                      outside[y*W+x]=1; q.append((x,y))
-          for y in range(top,H):
-              for x in (0,W-1):
-                  if not outline[y*W+x] and not outside[y*W+x]:
-                      outside[y*W+x]=1; q.append((x,y))
-          while q:
-              x,y=q.popleft()
-              for nx,ny in ((x+1,y),(x-1,y),(x,y+1),(x,y-1)):
-                  if 0<=nx<W and top<=ny<H and not outside[ny*W+nx] and not outline[ny*W+nx]:
-                      outside[ny*W+nx]=1; q.append((nx,ny))
-          rescued=0
-          for y in range(top,H):
-              for x in range(W):
-                  if not outside[y*W+x]:
-                      r,g,b=src[x,y]
-                      if max(r,g,b)-min(r,g,b)<60:
-                          px[x,y]=(255,255,255,255); rescued+=1
-          print('lettering pixels rescued',rescued)
-          for y in range(H):
-              for x in range(W):
-                  r,g,b,a=px[x,y]
-                  if a and min(r,g,b)>200 and max(r,g,b)-min(r,g,b)<32:
-                      px[x,y]=(255,255,255,255)
           bbox=logo.getbbox()
           art=logo.crop(bbox) if bbox else logo
-          def canvas(w,h,scale=0.92):
+          print('emblem',art.size)
+          SERIF='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'
+          SANS='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+          def spaced(d,cx,y,text,font,fill,tracking):
+              widths=[d.textlength(c,font=font) for c in text]
+              total=sum(widths)+tracking*(len(text)-1)
+              x=cx-total/2
+              for c,wd in zip(text,widths):
+                  d.text((x,y),c,font=font,fill=fill)
+                  x+=wd+tracking
+          def canvas(w,h,with_text=True):
               im=Image.new('RGBA',(w,h),BG)
               a=art.copy()
-              a.thumbnail((int(w*scale),int(h*scale)),Image.LANCZOS)
-              im.alpha_composite(a,((w-a.width)//2,(h-a.height)//2))
+              if with_text:
+                  a.thumbnail((int(w*0.72),int(h*0.62)),Image.LANCZOS)
+                  im.alpha_composite(a,((w-a.width)//2,int(h*0.04)))
+                  d=ImageDraw.Draw(im)
+                  f1=ImageFont.truetype(SERIF,max(20,int(h*0.062)))
+                  f2=ImageFont.truetype(SANS,max(14,int(h*0.036)))
+                  spaced(d,w//2,int(h*0.70),'KEYUR PATEL',f1,(255,255,255,255),int(h*0.012))
+                  ly=int(h*0.815)
+                  d.line([(w//2-int(w*0.16),ly),(w//2+int(w*0.16),ly)],fill=(201,162,39,255),width=max(2,int(h*0.004)))
+                  spaced(d,w//2,int(h*0.845),'RESEARCH LAB',f2,(235,240,245,255),int(h*0.02))
+              else:
+                  a.thumbnail((int(w*0.94),int(h*0.94)),Image.LANCZOS)
+                  im.alpha_composite(a,((w-a.width)//2,(h-a.height)//2))
               return im
           os.makedirs('docs/assets',exist_ok=True)
-          square=canvas(1024,1024,0.94)
+          square=canvas(1024,1024,True)
           square.save('assets/kp26-logo-dark.png')
           square.save('assets/kp26-logo.png')
           square.save('docs/assets/kp26-logo.png')
-          square.resize((512,512),Image.LANCZOS).save('docs/assets/apple-touch-icon.png')
-          square.save('docs/favicon.ico',sizes=[(16,16),(32,32),(48,48),(64,64)])
-          og=canvas(1280,640,0.94)
+          icon=canvas(512,512,False)
+          icon.save('docs/assets/apple-touch-icon.png')
+          icon.save('docs/favicon.ico',sizes=[(16,16),(32,32),(48,48),(64,64)])
+          og=canvas(1280,640,True)
           og.save('assets/social-preview.png')
           og.save('assets/kp26-banner.png')
           og.save('docs/assets/og-image.png')
@@ -110,7 +94,6 @@ jobs:
                   depth=path.count('/')-1
                   t=tags.replace('assets/apple','../'*depth+'assets/apple') if depth else tags
                   open(path,'w',encoding='utf-8').write(s.replace('</head>',t+'</head>',1))
-          print('art',art.size)
           PY
       - name: Commit generated assets
         run: |
