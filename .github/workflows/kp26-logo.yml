@@ -20,12 +20,10 @@ jobs:
           from PIL import Image
           SRC='assets/1000096116_38_gmtg.png'
           BG=(4,6,11,255)
-          rgb=Image.open(SRC).convert('RGB')
+          orig=Image.open(SRC)
+          print('source',orig.size,orig.mode,'alpha extrema',orig.convert('RGBA').getchannel('A').getextrema())
+          rgb=orig.convert('RGB')
           W,H=rgb.size
-          print('source',rgb.size)
-          for fy in (0,0.1,0.25,0.5,0.75,0.9,0.99):
-              y=min(H-1,int(H*fy))
-              print('row',fy,[rgb.getpixel((min(W-1,int(W*fx)),y)) for fx in (0,0.1,0.25,0.5,0.75,0.9,0.99)])
           src=rgb.load()
           logo=rgb.convert('RGBA')
           px=logo.load()
@@ -35,17 +33,46 @@ jobs:
           for x,y in seeds:
               if not seen[y*W+x]:
                   seen[y*W+x]=1; q.append((x,y))
-          removed=0
           while q:
               x,y=q.popleft()
               r,g,b=src[x,y]
-              px[x,y]=(0,0,0,0); removed+=1
+              px[x,y]=(0,0,0,0)
               for nx,ny in ((x+1,y),(x-1,y),(x,y+1),(x,y-1)):
                   if 0<=nx<W and 0<=ny<H and not seen[ny*W+nx]:
                       nr,ng,nb=src[nx,ny]
                       if min(nr,ng,nb)>244 and max(nr,ng,nb)-min(nr,ng,nb)<40 and max(abs(nr-r),abs(ng-g),abs(nb-b))<=5:
                           seen[ny*W+nx]=1; q.append((nx,ny))
-          print('background pixels removed',removed,'of',W*H)
+          # Rescue white lettering: its faint outline encloses white interiors in the lower band
+          top=int(H*0.64)
+          outline=bytearray(W*H)
+          for y in range(top,H):
+              for x in range(W):
+                  r,g,b=src[x,y]
+                  if 255-min(r,g,b)>9 and max(r,g,b)-min(r,g,b)<45:
+                      outline[y*W+x]=1
+          outside=bytearray(W*H)
+          q=deque()
+          for x in range(W):
+              for y in (top,H-1):
+                  if not outline[y*W+x] and not outside[y*W+x]:
+                      outside[y*W+x]=1; q.append((x,y))
+          for y in range(top,H):
+              for x in (0,W-1):
+                  if not outline[y*W+x] and not outside[y*W+x]:
+                      outside[y*W+x]=1; q.append((x,y))
+          while q:
+              x,y=q.popleft()
+              for nx,ny in ((x+1,y),(x-1,y),(x,y+1),(x,y-1)):
+                  if 0<=nx<W and top<=ny<H and not outside[ny*W+nx] and not outline[ny*W+nx]:
+                      outside[ny*W+nx]=1; q.append((nx,ny))
+          rescued=0
+          for y in range(top,H):
+              for x in range(W):
+                  if not outside[y*W+x]:
+                      r,g,b=src[x,y]
+                      if max(r,g,b)-min(r,g,b)<60:
+                          px[x,y]=(255,255,255,255); rescued+=1
+          print('lettering pixels rescued',rescued)
           for y in range(H):
               for x in range(W):
                   r,g,b,a=px[x,y]
