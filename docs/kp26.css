@@ -95,3 +95,14 @@ section{padding:clamp(56px,9vw,104px) 0}.hero{padding:clamp(76px,12vw,150px) 0 c
 h1 .w{display:inline-block;transform-origin:50% 100%;animation:kp-word .95s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*95ms)}
 @keyframes kp-word{from{opacity:0;transform:translateY(.55em) rotateX(42deg);filter:blur(10px)}}
 @media(prefers-reduced-motion:reduce){h1 .w{animation:none}}
+
+/* Creative layer: pointer parallax, scroll progress, tactile buttons. */
+.ambient{transform:translate3d(calc(var(--mx,0)*-14px),calc(var(--my,0)*-10px),0);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.progress{position:fixed;top:0;left:0;height:3px;width:calc(var(--scroll,0)*100%);background:linear-gradient(90deg,var(--accent),var(--gold));z-index:60;pointer-events:none}
+.btn{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(21,23,28,.18)}
+.card{transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.card:hover{transform:translateY(-6px) rotateX(2deg);box-shadow:0 24px 50px rgba(21,23,28,.10)}
+::selection{background:rgba(194,97,10,.28)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+@media(prefers-reduced-motion:reduce){.ambient{transform:none;transition:none}.btn,.card{transition:none}}
