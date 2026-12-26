@@ -42,7 +42,7 @@ jobs:
                           seen[ny*W+nx]=1; q.append((nx,ny))
           bbox=logo.getbbox()
           art=logo.crop(bbox) if bbox else logo
-          print('emblem',art.size)
+          art=art.crop((0,0,art.width,int(art.height*0.78)))
           SERIF='/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf'
           SANS='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
           def spaced(d,cx,y,text,font,fill,tracking):
