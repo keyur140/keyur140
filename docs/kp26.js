@@ -38,3 +38,25 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 /* PWA */
 if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 })();
+
+
+/* Motion: staggered reveal, SVG line draw, subtle parallax, floating ambience. */
+(()=>{
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.reveal').forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList&&c.classList.contains('reveal'));el.style.setProperty('--d',Math.min(Math.max(sib.indexOf(el),0),5)*70+'ms')});
+if(rm)return;
+const amb=document.createElement('div');amb.className='ambient';amb.setAttribute('aria-hidden','true');
+[[8,12,340],[82,8,280],[68,62,420],[14,78,300],[46,38,220]].forEach((o,i)=>{const el=document.createElement('i');el.style.cssText='left:'+o[0]+'%;top:'+o[1]+'%;width:'+o[2]+'px;height:'+o[2]+'px;animation-delay:'+(-i*4)+'s';amb.appendChild(el)});
+for(let i=0;i<22;i++){const d=document.createElement('b');d.style.cssText='left:'+((i*47)%100)+'%;top:'+((i*31)%100)+'%;animation-delay:'+(-i*1.7)+'s;animation-duration:'+(14+(i%5)*4)+'s';amb.appendChild(d)}
+document.body.prepend(amb);
+const svgs=document.querySelectorAll('main svg');
+svgs.forEach(svg=>{let i=0;svg.querySelectorAll('polyline,path,line,circle').forEach(s=>{try{const L=s.getTotalLength();if(!L)return;s.classList.add('draw');s.style.setProperty('--len',L);s.style.setProperty('--d',(i++*140)+'ms')}catch(e){}})});
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io2.unobserve(e.target)}}),{threshold:.25});
+svgs.forEach(s=>io2.observe(s));
+const px=[...document.querySelectorAll('.seal,.figure svg')];
+px.forEach(el=>el.dataset.parallax='');
+let ticking=false;
+const update=()=>{ticking=false;const mid=innerHeight/2;px.forEach(el=>{const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const off=Math.max(-10,Math.min(10,(mid-(r.top+r.height/2))*.035));el.style.setProperty('--py',off.toFixed(1)+'px')})};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+update();
+})();
