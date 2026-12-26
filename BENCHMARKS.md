@@ -2,7 +2,7 @@
 
 Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent) · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 
-Checked 25 December 2026. Facts only. Every number is labelled by how it was obtained; numbers from different labels are never added together as if they were the same kind of evidence.
+Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 December 2026. Facts only. Every number is labelled by how it was obtained; numbers from different labels are never added together as if they were the same kind of evidence.
 
 ## Labels
 
@@ -25,16 +25,16 @@ Checked 25 December 2026. Facts only. Every number is labelled by how it was obt
 | ORCID works | 43 | ORCID record, after adding KP26 Shrink v1.2.1 DOI |
 | Papers under review | 7 | Profile |
 | Papers held (not submitted) | 1 | Profile |
-| KP26 Shrink release | v1.2.1 (Latest) | GitHub release, 25 December 2026 |
-| KP26 Shrink Zenodo version DOI | 10.5281/zenodo.25637455 | Zenodo record |
+| KP26 Shrink release | v1.3.1 (Latest, without the Android app); v1.2.1 is the last one with the Android app | GitHub releases, 26 December 2026 |
+| KP26 Shrink Zenodo version DOI | v1.3.1: 10.5281/zenodo.25660806; v1.2.1: 10.5281/zenodo.25637455 | Zenodo records |
 | KP26 Shrink Zenodo all-versions DOI | 10.5281/zenodo.25616747 | Zenodo record |
-| KP26 Shrink APK SHA-256 | `d304032d629d519903f302918f5950df8f21f57bca9fd8edf9e9fbb2d6c7611b` | Release asset digest |
+| KP26 Shrink APK SHA-256 (v1.2.1) | `d304032d629d519903f302918f5950df8f21f57bca9fd8edf9e9fbb2d6c7611b` | Release asset digest |
 
 ## All 17 projects
 
 | # | Project | Label | Benchmark / status (exact) | Registration / DOI |
 |---:|---|---|---|---|
-| 1 | KP26 Method | Software checks | Method v1.2.3; kp26kit 324 tests, 107 adversarial; break-it evaluation 28 of 34 attacks detected, 6 missed | OSF osf.io/xte3m; Zenodo v1.2.3 10.5281/zenodo.25331502 |
+| 1 | KP26 Method | Software checks | Method v1.2.6; kp26kit 415 tests, 107 adversarial; break-it evaluation 28 of 34 attacks detected, 6 missed | OSF osf.io/xte3m; Zenodo v1.2.6 10.5281/zenodo.25662229; PyPI kp26kit 1.2.6 |
 | 2 | EARLY-ACT — food-price early warning | Registered | Stage A on hidden years (2020-01 to 2026-11): 11.3% less error than “no change” three months ahead over 516,400 forecasts in 81 countries; 80% ranges held the real price 80.9% of the time; H1a, H1b, H2, H3 supported, H4 (rainfall) not; red warnings are weak | OSF (see profile) |
 | 3 | MEWS — migration early warning | Registered (study 1) + Preregistered (study 2) | Study 1 locked years (2019 onward, run 15 Dec 2026): three months ahead main model beat baseline on 6 of 6 routes by 29% to 66%, significant on 5 of 6; 8-in-10 ranges held 90% of the time; H1 and H4 supported, H2, H3, H5 not. Study 2 registered, scored on 12 sealed 2027 months | OSF (see profile) |
 | 4 | Regional Opportunity Finder | Registered | Run once (19 Dec 2026): 25 comparisons — 4 supported, 13 not supported, 6 uninformative, 2 not testable; ML beat classic formula for country exports (mean AUC 0.756 vs 0.691) and Indian talukas (0.683 vs 0.675); AI re-ranker did not beat ML in any judgeable group; known-answer checks 76 of 78 | OSF (see profile) |

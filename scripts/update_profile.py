@@ -35,7 +35,7 @@ def main():
     t = re.sub(r'\b\d+ public projects\b', f'{n} public projects', t)
     t = re.sub(r'\b\d+ projects\b', f'{n} projects', t)
     if works:
-        t = re.sub(r'ORCID(_public)?_works-\d+', lambda m: m.group(0).rsplit('-', 1)[0] + f'-{works}', t)
+        t = re.sub(r'ORCID(?:(?:_|%20)public)?(?:_|%20)works-\d+', lambda m: m.group(0).rsplit('-', 1)[0] + f'-{works}', t)
         t = re.sub(r'\b\d+ ORCID (public )?works\b', lambda m: f"{works} ORCID {m.group(1) or ''}works", t)
         t = re.sub(r'ORCID — \d+ public works', f'ORCID — {works} public works', t)
     if '<!-- KP26-AUTO:START -->' in t:
