@@ -79,3 +79,7 @@ html,body{overflow-x:hidden}img,svg{max-width:100%}.figure svg{width:100%;height
 @keyframes kp-doodle{from{transform:translate3d(0,0,-60px) rotateX(14deg) rotateY(-18deg) rotateZ(-3deg)}to{transform:translate3d(16px,-38px,50px) rotateX(-12deg) rotateY(20deg) rotateZ(4deg)}}
 @media(max-width:720px){.ambient .doodle{opacity:.55;scale:.72}}
 @media(prefers-reduced-motion:reduce){.ambient .doodle{display:none}}
+
+/* Hello, KP26 World example. */
+.hello pre{background:#15171c;color:#f5efe4;border-radius:18px;padding:26px 28px;overflow-x:auto;font:14px/1.75 var(--mono);box-shadow:0 24px 60px rgba(21,23,28,.16)}
+.hello pre .k{color:#e8a34c}.hello pre .s{color:#a8d8a8}.hello pre .c{color:#8b8fa3}
