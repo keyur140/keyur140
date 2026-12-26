@@ -121,3 +121,11 @@ new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.cl
 
 /* Big words: heading words rise in 3D, one by one. */
 (()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('h1').forEach(h=>{if(h.children.length)return;h.innerHTML=h.textContent.trim().split(/\s+/).map((w,i)=>'<span class="w" style="--i:'+i+'">'+w+'</span>').join(' ')})})();
+
+
+/* Creative layer: pointer parallax + scroll progress. */
+(()=>{const bar=document.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');document.body.appendChild(bar);
+const onScroll=()=>{const h=document.documentElement;const max=h.scrollHeight-innerHeight;h.style.setProperty('--scroll',max>0?Math.min(1,scrollY/max):0)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(pointer: fine)').matches)return;
+addEventListener('pointermove',e=>{const h=document.documentElement;h.style.setProperty('--mx',(e.clientX/innerWidth-.5)*2);h.style.setProperty('--my',(e.clientY/innerHeight-.5)*2)},{passive:true})})();
