@@ -946,14 +946,14 @@ Seventeen OSF registrations: fourteen study plans (two of them are MEWS, one pro
 
 ## Auto-updated public projects
 
-_Auto-fetched 2026-12-27 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
+_Auto-fetched 2026-12-28 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
 
 **17 public projects** · **43 ORCID works**
 
-- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build 0.1.0 with every benchmark and audit result, failed ones included.
 - [wakeup-engine](https://github.com/keyur140/wakeup-engine) — Preregistered, $0, fully computational test of whether AI can find science's "sleeping beauties" before they wake up. OSF DOI 10.17605/OSF.IO/H948R
-- [meaning-translator](https://github.com/keyur140/meaning-translator) — Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study.
 - [kp26-shrink](https://github.com/keyur140/kp26-shrink) — KP26 Shrink — verifiable adaptive storage & reconstruction engine: exact, perceptual and regenerative preservation with measured quality gates and Merkle-sealed .kp26 containers. KP26 Research Lab.
+- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build 0.1.0 with every benchmark and audit result, failed ones included.
+- [meaning-translator](https://github.com/keyur140/meaning-translator) — Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study.
 - [discovery-horizon](https://github.com/keyur140/discovery-horizon) — How far ahead can a time-frozen language model see? Pre-registered computational study on the temporal horizon of LLMs.
 - [kp26-method](https://github.com/keyur140/kp26-method) — The KP26 Method: the shared blueprint of KP26 Research Lab — preregistered, frozen, seeded, SHA-256 fingerprinted research anyone can check, plus the kp26kit toolkit.
 - [AI-Audit-Early-Act-Kp26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) — AI AUDIT ACT KP26: an LLM pipeline that audits ML systems against the EU AI Act, compared with UK principles. Real duties 37/40, testability 8/37, author agreement 6/10. Results frozen, OSF results deposit. Not legal advice.
