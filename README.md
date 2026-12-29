@@ -946,7 +946,7 @@ Seventeen OSF registrations: fourteen study plans (two of them are MEWS, one pro
 
 ## Auto-updated public projects
 
-_Auto-fetched 2026-12-28 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
+_Auto-fetched 2026-12-29 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
 
 **17 public projects** · **43 ORCID works**
 
