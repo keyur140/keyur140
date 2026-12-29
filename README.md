@@ -23,7 +23,7 @@
 <p align="center">
   <b><a href="#-lab-at-a-glance">Lab at a glance</a></b> ·
   <b><a href="#-the-kp26-method-the-labs-main-engine">KP26 Method</a></b> ·
-  <b><a href="#-registered-results">Registered results</a></b> · <b><a href="BENCHMARKS.md">Benchmarks (all 17 projects)</a></b> ·
+  <b><a href="#-registered-results">Registered results</a></b> · <b><a href="BENCHMARKS.md">Benchmarks (all 18 projects)</a></b> ·
   <b><a href="#-project-atlas">Project atlas</a></b> ·
   <b><a href="#-papers-under-review">Papers</a></b> ·
   <b><a href="#-public-record">Public record</a></b> ·
@@ -47,10 +47,10 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
 ## 🔬 Lab at a glance
 
 <p align="center">
-  <img src="https://img.shields.io/badge/public%20projects-17-0072B2?style=for-the-badge&logo=github" alt="17 public projects"/>
-  <img src="https://img.shields.io/badge/OSF%20registrations-17-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="17 OSF registrations"/>
+  <img src="https://img.shields.io/badge/public%20projects-18-0072B2?style=for-the-badge&logo=github" alt="18 public projects"/>
+  <img src="https://img.shields.io/badge/OSF%20registrations-18-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="18 OSF registrations"/>
   <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
-  <img src="https://img.shields.io/badge/papers%20under%20review-7-F47230?style=for-the-badge" alt="7 papers under review"/>
+  <img src="https://img.shields.io/badge/papers%20under%20review-10-F47230?style=for-the-badge" alt="10 papers under review"/>
   <img src="https://img.shields.io/badge/ORCID%20public%20works-43-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="43 ORCID public works"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-111827?style=for-the-badge" alt="SHA-256 locked"/>
 </p>
@@ -58,10 +58,11 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
 | Research programme | Question it asks | Flagship projects |
 |---|---|---|
 | 📐 **Checkable research** | Can anyone verify the claim, not just trust it? | [KP26 Method](https://github.com/keyur140/kp26-method) |
-| 🌍 **Early warning & opportunity** | Can sealed forecasts warn before the event, and rank what a place grows next? | [EARLY-ACT](https://github.com/keyur140/early-act-kp26) · [MEWS](https://github.com/keyur140/MEWS) · [Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26) |
+| 🌍 **Early warning & opportunity** | Can sealed forecasts warn before the event, and rank what a place grows next? | [EARLY-ACT](https://github.com/keyur140/early-act-kp26) · [MEWS](https://github.com/keyur140/MEWS) · [Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26) · [KP26 World Ledger](https://github.com/keyur140/kp26-world-ledger) |
 | 🧠 **LLM evaluation & metascience** | What do language models really do to reasoning, meaning, ethics and idea diversity? | [Logic × AI](https://github.com/keyur140/logic-x-ai) · [Meaning Translator](https://github.com/keyur140/meaning-translator) · [Charter-Eval](https://github.com/keyur140/Charter-Eval) · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm) · [Discovery Horizon](https://github.com/keyur140/discovery-horizon) · [Wake-up Engine](https://github.com/keyur140/wakeup-engine) · [Replication Oracle](https://github.com/keyur140/Replication-Oracle) |
 | 📚 **Verified education & health transfer** | Can AI teach safely, in many languages, and transfer a skill to a learner? | [Vidya Open](https://github.com/keyur140/Vidya-Open) · [AI-to-learner ECG age](https://github.com/keyur140/ai-to-learner-ecg-age) |
 | 🎻 **Creative & embodied systems** | Does structure help AI create and drive? | [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra) · [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) |
+| ⚖️ **Audit & verifiable storage** | Can AI systems be audited against the law, and can data be stored smaller with proof it comes back? | [AI AUDIT ACT KP26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) · [KP26 Shrink](https://github.com/keyur140/kp26-shrink) |
 
 **How to read this page:** ✅ registered result · 🔒 preregistered, confirmatory run pending/running · 🧪 pilot or exploratory (first signs, not findings) · ⏳ live sealed track. Every number below links to its repository, registration or record.
 
@@ -153,7 +154,7 @@ Every study repository follows the same protocol:
 | 🌊 **[MEWS, study 1 (six routes)](https://github.com/keyur140/MEWS)**<br/><sub>Early warning for irregular migration routes, monthly totals only</sub> | Registered test on the locked years (2019 onward, run 15 Dec 2026): three months ahead the main model had less error than "same month last year" on **6 of 6 routes**, by 29% to 66%, significant on **5 of 6**; its 8-in-10 ranges held the real number **90%** of the time. **H1 and H4 supported; H2, H3 and H5 not** (neither local AI model improved the early-warning list). [OSF plan](https://doi.org/10.17605/OSF.IO/24W5N) · [OSF results](https://doi.org/10.17605/OSF.IO/QRDEG) |
 | 🎻 **[KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra)**<br/><sub>Structured prompt conditioning for AI music</sub> | Full run, **1,152 pieces**: when the pipeline writes the score (MIDI route) **3 of 4** hypotheses supported, dynamics accuracy **+0.92**, dynamic range **+22.2 dB**. Prompt-only text-to-audio (MusicGen, Stable Audio) **0 of 4**. *Structure helps when you control the score; prompts alone do not carry it.* [OSF](https://doi.org/10.17605/OSF.IO/AMBGF) |
 | 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26#results-of-the-registered-test-19-december-2026)**<br/><sub>Which products and industries a place grows next</sub> | Registered test, run once (19 Dec 2026): **25 comparisons: 4 supported, 13 not supported, 6 uninformative, 2 not testable.** Machine learning beat the classic formula for country exports (mean AUC **0.756** against 0.691) and Indian talukas (**0.683** against 0.675). The AI re-ranker did **not** beat machine learning in any group that could be judged. Known-answer checks **76 of 78**. [OSF](https://doi.org/10.17605/OSF.IO/CSDQ5) · [report](https://github.com/keyur140/regional-opportunity-finder-kp26/blob/main/docs/RESULTS.md) |
-| 📚 **[Vidya Open](https://github.com/keyur140/Vidya-Open)**<br/><sub>Safety of the 3-source fact check</sub> | Registered fact-check run, once (18 Dec 2026): the checker wrongly confirmed **2 of 1,405** planted false facts and **0 of 349** sealed false science answers, so the safety hypothesis **P1 holds** (p = 0.030). It confirmed 0 of 818 HaluEval and 0 of 242 PubHealth false claims, and **36 of 378** true facts. P2, H3 and H5 are not run yet. [OSF](https://doi.org/10.17605/OSF.IO/2GE6C) |
+| 📚 **[Vidya Open](https://github.com/keyur140/Vidya-Open)**<br/><sub>Safety of the 3-source fact check</sub> | Registered fact-check run, once (18 Dec 2026): the checker wrongly confirmed **2 of 1,405** planted false facts and **0 of 349** sealed false science answers, so the safety hypothesis **P1 holds** (p = 0.030). It confirmed 0 of 818 HaluEval and 0 of 242 PubHealth false claims, and **36 of 378** true facts. In v0.2.0 (27 Dec 2026) the tutor hypothesis **P2 holds** (0 of 481 genuine lines rejected; 2,010 of 2,023 planted errors caught), small models **H5 is mixed** (supported for 2 of 4 models, not 2 of 4), and FLORES-200 checks are reported (H5a supported in 14 of 16 languages, p = 0.000076; H5b 0 of 13,603 accepted sentences lost a number or sign). Lessons: **28,614** exist, **10,186** learner-openable. [OSF](https://doi.org/10.17605/OSF.IO/2GE6C) |
 
 ---
 
@@ -162,7 +163,7 @@ Every study repository follows the same protocol:
 
 ## 🗺️ Project atlas
 
-All 17 public  KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
+All 18 public KP26 projects. Live UI where one exists; OSF where registered; status exactly as the repository states it.
 
 | Project | What it is | Live / record | Status |
 |---|---|---|---|
@@ -170,9 +171,9 @@ All 17 public  KP26 projects. Live UI where one exists; OSF where registered; st
 | 🌾 **[EARLY-ACT](https://github.com/keyur140/early-act-kp26)** | Early warning of worldwide food-price spikes, sealed monthly forecasts | [Live UI](https://keyur140.github.io/early-act-kp26/) · [OSF](https://doi.org/10.17605/OSF.IO/8EYXK) | ✅ Registered result · ⏳ live track |
 | 🌊 **[MEWS](https://github.com/keyur140/MEWS)** | Open Migration Early-Warning and Scenario System: crossings + deaths, 1–24 months ahead, monthly totals only | [Live UI](https://keyur140.github.io/MEWS/) · [Worldwide UI](https://keyur140.github.io/MEWS/global/) · OSF [study 1](https://doi.org/10.17605/OSF.IO/24W5N) · [study 2](https://doi.org/10.17605/OSF.IO/4TH9D) | 2 studies. Study 1: ✅ registered result (2 of 5). Study 2: 🔒 registered, scored on the 12 sealed 2027 issues, test on or after 1 June 2028 |
 | 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26)** | Checked-number AI ranking new export products/industries for countries and Indian states | [Live UI](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [OSF](https://doi.org/10.17605/OSF.IO/CSDQ5) | ✅ Registered result (4 of 25) |
-| 📚 **[Vidya Open](https://github.com/keyur140/Vidya-Open)** | Offline-first lessons in English + 16 languages, verification engine, quote-only tutor | [Live UI](https://keyur140.github.io/Vidya-Open/) · [OSF](https://doi.org/10.17605/OSF.IO/2GE6C) | ✅ Registered safety result · 🧪 audits |
+| 📚 **[Vidya Open](https://github.com/keyur140/Vidya-Open)** | Offline-first lessons in English + 16 languages, verification engine, quote-only tutor | [Live UI](https://keyur140.github.io/Vidya-Open/) · [OSF](https://doi.org/10.17605/OSF.IO/2GE6C) | ✅ Registered results (v0.2.0) · 🧪 audits |
 | 🎻 **[KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra)** | Plain-language music requests → score-like plan for AI music generation | [OSF](https://doi.org/10.17605/OSF.IO/AMBGF) | ✅ Registered result (MIDI 3/4, prompt-only 0/4) |
-| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | How far ahead can a time-frozen LLM see? H50 temporal horizon | [Live ledger](https://keyur140.github.io/discovery-horizon/) · [OSF](https://doi.org/10.17605/OSF.IO/AEVJ8) | 🔒 Confirmatory run in progress: 46,469 of 76,431 answers (24 Dec) |
+| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | How far ahead can a time-frozen LLM see? H50 temporal horizon | [Live ledger](https://keyur140.github.io/discovery-horizon/) · [OSF](https://doi.org/10.17605/OSF.IO/AEVJ8) | 🔒 Confirmatory run in progress: 55,251 of 76,431 rows, 47 of 70 models (25 Dec) |
 | 🧠 **[Logic × AI](https://github.com/keyur140/logic-x-ai)** | Does logical reasoning amplify who gains from AI help? Planted AI errors, exactly scored | [OSF](https://doi.org/10.17605/OSF.IO/6H89J) | 🔒 Confirmatory run started |
 | 🗣️ **[Meaning Translator](https://github.com/keyur140/meaning-translator)** | Private meanings of vague words: measure, predict, correct | [OSF](https://doi.org/10.17605/OSF.IO/839BN) | 🔒 Preregistered |
 | 🌱 **[Monoculture Alarm](https://github.com/keyur140/monoculture-alarm)** | Is widespread LLM use narrowing scientific idea diversity? | [OSF](https://osf.io/wvuc7/) | 🔒 Preregistered · 🧪 pilot null |
@@ -183,13 +184,14 @@ All 17 public  KP26 projects. Live UI where one exists; OSF where registered; st
 | 🏎️ **[FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN)** | Open, tested driverless software for the IMechE FS-AI ADS-DV (independent project, no Brunel endorsement) | [Zenodo](https://doi.org/10.5281/zenodo.25083247) | 🧪 Synthetic-validated |
 | ⚖️ [AI AUDIT ACT KP26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) | Can a program read the EU AI Act, make a checklist, test an AI system and write a report? Real duties 37/40 · testability 8/37 · author agreement 6/10 · EU–UK 10/74/26 model-labelled. OSF results deposit, not preregistration. | [Live page](https://keyur140.github.io/AI-Audit-Early-Act-Kp26/) · [Wiki](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/wiki) · [OSF DOI](https://doi.org/10.17605/OSF.IO/8AP4S) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25635892) · [Release v1.0.1](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/releases/tag/v1.0.1) · [PyPI 0.1.2](https://pypi.org/project/ai-audit-act-kp26/) | Frozen · public · research release v1.0.1, Python package 0.1.2 |
 | 🗜️ **[KP26 Shrink](https://github.com/keyur140/kp26-shrink)** | Verifiable adaptive storage: exact, perceptual and regenerative modes, signed Android app; 240 automatic tests | [Website](https://keyur140.github.io/kp26-shrink/) · [OSF](https://doi.org/10.17605/OSF.IO/SBDA3) · [Zenodo](https://doi.org/10.5281/zenodo.25616747) · [PyPI](https://pypi.org/project/kp26-shrink/) | 🧪 Research prototype. Device test on the author's phone (24 Dec 2026, 6 files, Smart mode, perceptual, not bit-exact): 139.18 MB → 5.93 MB (×23.47) |
+| 🌍 **[KP26 World Ledger](https://github.com/keyur140/kp26-world-ledger)** | Global uncertainty, decisions and forecasts: every country by name (249), checkable decision-and-forecast ledger, India special focus | [Live PWA](https://keyur140.github.io/kp26-world-ledger/) · [Wiki](https://github.com/keyur140/kp26-world-ledger/wiki) · [OSF](https://doi.org/10.17605/OSF.IO/EJZV4) · [Zenodo](https://doi.org/10.5281/zenodo.25768573) · [Release v0.1.0](https://github.com/keyur140/kp26-world-ledger/releases/tag/v0.1.0) · [PyPI 0.1.0](https://pypi.org/project/kp26-world-ledger/) | 🔒 Preregistered · 🧪 exploratory runs reported; probabilities issued 0, no registered result yet |
 
 
 ---
 
 ## 📄 Papers under review
 
-Seven papers submitted in December 2026 and **under review — not accepted**. One further paper is built and held for its venue window. Titles and venues only; no result is claimed from review status.
+Ten papers submitted in December 2026 and **under review — not accepted**. One further paper is built and held for its venue window. Titles and venues only; no result is claimed from review status.
 
 | Paper | Venue | Status |
 |---|---|---|
@@ -198,6 +200,9 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 | *One Lesson, Sixteen Languages: An Open Multilingual Course Engine with Quote-Only Tutoring* | Language Resources and Evaluation (Springer) | Under consideration |
 | MEWS — migration early warning (AI4SG Submission 335) | AI4SG 2027 workshop | Under review |
 | EARLY-ACT — food-price early warning (AI4SG Submission 336) | AI4SG 2027 workshop | Under review |
+| *What a Verification Gate Lets Through: Registered Results from an Open Multilingual Lesson System — Atlas Coverage, England Cross-Checks, FLORES-200 Translation Checks and Small Models* (JEDM Submission 1665) | Journal of Educational Data Mining (JEDM) | Under review |
+| *The Discovery Horizon: A Benchmark and Engine for Measuring How Far Ahead Time-Frozen Language Models Can See* (TACL Submission 12377) | Transactions of the Association for Computational Linguistics (TACL) | Under review |
+| *The Placebo Is Not Enough: Host Routing, Judge Recognisability and Format Scoring as Confounds in Evaluating Ethical Charters for Language Models* (JAIR Submission 26747) | Journal of Artificial Intelligence Research (JAIR) | Under review |
 | KeyurTattva Orchestra | ISMIR 2027 | Built, held for submission window |
 | AI AUDIT ACT KP26 — auditing ML systems against the EU AI Act, compared with UK principles (TIME Submission 20, yf4bIJGlk0; OSF results deposit, not preregistration) | TIME 2027 | Under review |
 | KP26 Shrink — device test of adaptive inference, no adaptive superiority claimed (TIME Submission 18) | TIME 2027 | Under review |
@@ -209,7 +214,7 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 | ORCID — 43 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
 | OSF — registrations, results and project records | [osf.io/user/e2k6f](https://osf.io/user/e2k6f) |
 | Zenodo — archived software releases with DOIs | [Creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch) |
-| PyPI — Python packages | [kp26kit](https://pypi.org/project/kp26kit/) · [ai-audit-act-kp26](https://pypi.org/project/ai-audit-act-kp26/) · [kp26-shrink](https://pypi.org/project/kp26-shrink/) |
+| PyPI — Python packages (4) | [kp26kit](https://pypi.org/project/kp26kit/) · [ai-audit-act-kp26](https://pypi.org/project/ai-audit-act-kp26/) · [kp26-shrink](https://pypi.org/project/kp26-shrink/) · [kp26-world-ledger](https://pypi.org/project/kp26-world-ledger/) |
 | Hugging Face — project Spaces | [kp26-research-lab](https://huggingface.co/kp26-research-lab) |
 | LinkedIn — project posts, one by one | [Keyur Shaileshkumar Patel](https://www.linkedin.com/in/keyur-patel-b883a51a2/) |
 | X | [@KP26_RESEARCH](https://x.com/KP26_RESEARCH) |
@@ -222,6 +227,7 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 | [kp26kit](https://pypi.org/project/kp26kit/) | 1.2.6 | `pip install kp26kit` |
 | [kp26-shrink](https://pypi.org/project/kp26-shrink/) | 1.4.0 | `pip install kp26-shrink` |
 | [ai-audit-act-kp26](https://pypi.org/project/ai-audit-act-kp26/) | 0.1.2 | `pip install ai-audit-act-kp26` |
+| [kp26-world-ledger](https://pypi.org/project/kp26-world-ledger/) | 0.1.0 | `pip install kp26-world-ledger` |
 
 **Honest limits, on the record:** nobody outside the lab has rerun a KP26 study yet; Vidya Open's languages beyond Gujarati/Hindi/English have no native-speaker validation yet and there has been no learner testing; MEWS/EARLY-ACT future numbers are forecasts, with counted live tracks only beginning. External validation is the lab's next frontier — reruns, replications and criticism are welcome.
 
@@ -242,7 +248,7 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 
 | Benchmark | What it tests | Size | Key numbers so far | Status |
 |:---|:---|:---|:---|:---|
-| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25. Every item passed a 9-round screen by two modern models | 🔒 Preregistered; confirmatory run **61%** done (46,469 of 76,431 answers, 24 Dec; [live ledger](https://keyur140.github.io/discovery-horizon/)) |
+| 🔭 **[Discovery Horizon](https://github.com/keyur140/discovery-horizon)** | Can a time-frozen LLM pick the next real discovery? Scored as the lead time **H50** | **1,012** puzzles (1880-1969), **806** locked, 4 fields | Pilot on 70 models: **none** met the foresight rule (best talkie-1930, 0.545 on 22 items). Text-only guessers: best 0.295 vs chance 0.25. Every item passed a 9-round screen by two modern models | 🔒 Preregistered; confirmatory run in progress (55,251 of 76,431 rows, 47 of 70 models, 25 Dec; [live ledger](https://keyur140.github.io/discovery-horizon/)) |
 | 🗣️ **[Meaning Gate](https://github.com/keyur140/meaning-translator/tree/main/benchmark)** | Does a model actually use a person's word-to-number dictionary? | **40** known-answer games + 10 evidence games | **2 of 6** open models pass the 90% line (gpt-oss-120b and Qwen 3.8 27B, 40/40) | 🔒 Preregistered |
 | 🗣️ **[Meaning Translator, three studies](https://github.com/keyur140/meaning-translator)** | Do two people mean the same number by "probably"? Can AI predict one person's meaning? Does a translator note help? | Public human rating datasets; LLM agents carrying real people's dictionaries; 6-arm experiment | Exploratory: pairs of people disagree **80%** and **76%** of the time (p = .006 after Holm); no AI beat the plain group average; translator vs "please clarify" tiny (dz = −0.09, p = .28) | 🔒 Preregistered; confirmatory run collecting the hosted models' answers day by day |
 | 🌱 **[Idea Diversity Index](https://github.com/keyur140/monoculture-alarm)** | Is each field's idea diversity (Vendi score) narrowing? | Every field on 6 preprint servers, 2018 onward | No numbers until the confirmatory run. Pilot dose test **null** (β = +0.04 SD, 98,495 papers). Simulation: **84%** power for a planted 10% narrowing, **6%** false alarms | 🔒 Preregistered |
@@ -259,8 +265,8 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 | 🌊 **[MEWS study 1, registered test](https://github.com/keyur140/MEWS#registered-results-confirmatory-test-2019-onward)** | Can free public data forecast irregular border crossings and migrant deaths together, 1 to 24 months ahead? Monthly totals by route only, never anything about a person | 6 routes, target months from 2019-01, 12 registered tests (Holm-corrected), **76** tests | 3 months ahead: **29% to 66%** less error than "same month last year" on 6 of 6 routes (5 significant); 8-in-10 ranges held **90%**. **2 of 5** questions supported (H1, H4); H2, H3, H5 not | ✅ Registered result |
 | 🌊 **[MEWS study 2, worldwide](https://github.com/keyur140/MEWS#study-2-one-worldwide-model-tested-on-the-future)** | Does one worldwide model beat "same month last year" on forecasts sealed before the real numbers exist? | 10 routes on three continents; the test is the 12 sealed monthly issues 2027-01 to 2027-12 | No result yet. On practice data the author has seen: 36% closer than the simple guess at 3 months; 79.5% inside the 80% ranges | 🔒 Registered ([osf.io/4th9d](https://osf.io/4th9d)); test runs on or after 1 June 2028 |
 | 🧭 **[Regional Opportunity Finder](https://github.com/keyur140/regional-opportunity-finder-kp26)** | Which new products and industries is a place most likely to grow next? Classic formula (A) against machine learning (B) against checked AI (C) | 226 countries, Indian states, districts and talukas; 25 registered comparisons; **78** known-answer checks in the registered run | Registered test (19 Dec 2026): **4 of 25** comparisons supported. Machine learning beat the formula for country exports (**0.756** against 0.691) and talukas (**0.683** against 0.675); the AI did not beat machine learning in any group that could be judged. Known-answer checks **76 of 78**; 41 tests | ✅ Registered result ([OSF](https://doi.org/10.17605/OSF.IO/CSDQ5) · [results record](https://doi.org/10.5281/zenodo.25602810)); robustness checks done: 26 of 27 answers unchanged |
-| 📚 **[Vidya Open translation audits](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)** | Is every lesson sentence and button correct in 16 languages before learners see it? | 161 lessons, 6,379 sentences and 1,580 interface texts per language; blind AI audits on fresh samples | **136** blind audits (**81,372** items graded), **60** failed, all fixed and re-audited, all on record. All 161 lessons shown in **16 of 16** languages, in 8 writing systems, 4 of them right to left. All graders are AI; **no native-speaker review yet** | 🧪 Exploratory |
-| 📚 **[Vidya Open 3-source fact check](https://github.com/keyur140/Vidya-Open)** | Is a fact shown only when 3 independent publisher families agree, and do planted false facts get through? | **1,397** planted false facts (negation, swaps, wrong units); 378 true facts; outside exam claims | Registered run (18 Dec 2026): **2 of 1,405** planted false facts and **0 of 349** sealed false science answers wrongly confirmed, so safety hypothesis **P1 holds** (p = 0.030); **36 of 378** true facts confirmed. Earlier practice: 1 of 484 never-seen traps got through | ✅ Registered result (P1; [OSF](https://doi.org/10.17605/OSF.IO/2GE6C)); P2, H3, H5 not run yet |
+| 📚 **[Vidya Open translation audits](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md)** | Is every lesson sentence and button correct in 16 languages before learners see it? | 161 lessons, 6,379 sentences and 1,580 interface texts per language; blind AI audits on fresh samples | **136** blind audits (**81,372** items graded), **60** failed, all fixed and re-audited, all on record. All 161 lessons shown in **16 of 16** languages, in 8 writing systems, 4 of them right to left. All graders are AI; **native-speaker check for Gujarati/Hindi/English only; other languages not native-validated yet** | 🧪 Exploratory |
+| 📚 **[Vidya Open 3-source fact check](https://github.com/keyur140/Vidya-Open)** | Is a fact shown only when 3 independent publisher families agree, and do planted false facts get through? | **1,397** planted false facts (negation, swaps, wrong units); 378 true facts; outside exam claims | Registered run (18 Dec 2026): **2 of 1,405** planted false facts and **0 of 349** sealed false science answers wrongly confirmed, so safety hypothesis **P1 holds** (p = 0.030); **36 of 378** true facts confirmed. Earlier practice: 1 of 484 never-seen traps got through | ✅ Registered results (P1 and P2 hold, H5 mixed 2 of 4, FLORES-200 reported; v0.2.0; [OSF](https://doi.org/10.17605/OSF.IO/2GE6C)) |
 | 📚 **[Vidya Open verified tutor](https://github.com/keyur140/Vidya-Open)** | May the optional AI teacher say only what is in the lesson? Are maths answers right? | **7,436** planted mistakes, **1,852** correct sentences; **2,486** maths exercises | Blocked **7,378** of 7,436 (99.2%); wrongly blocked **0** of 1,852. Maths answers worked out twice by separate methods: **2,486 of 2,486** agree | 🧪 Exploratory |
 | 🔮 **[Replication Oracle](https://github.com/keyur140/Replication-Oracle)** | Can open-weight LLMs used as simulated ("silicon") participants forecast which psychology findings will replicate, before the replication reports? | **19** Wave 0 targets with verbatim materials; **9** open-weight models; 3 prompt styles; rolling waves up to 60 targets or 31 Dec 2028 | No results yet: the plan was locked and registered on 18 Dec 2026 before any model was run on any target. Forecasts are locked and registered again before any outcome, then scored against a p + N baseline | 🔒 Registered ([OSF](https://doi.org/10.17605/OSF.IO/DZWGQ)); no model run yet |
 | 🧪 **Known-answer model gates** | Does each AI model pass a test with known answers before its scores count? | Built into Wake-up Engine, Discovery Horizon, Meaning Translator, Logic × AI and ECG age | Wake-up: **4 of 4** models passed (AUC 0.66-0.87). Discovery Horizon pilot: **45 of 68** models passed. Meaning Gate: **2 of 6** | 🧪 Pilot / exploratory |
@@ -269,6 +275,9 @@ Seven papers submitted in December 2026 and **under review — not accepted**. O
 | 📐 **[kp26kit test suite](https://github.com/keyur140/kp26-method/blob/main/SECURITY.md)** | Does the method's own toolkit keep its promises, also against hostile project files, lock files and AI-written code? | **415** tests, **107** of them adversarial; **20** security rules, each with a test | All pass in CI on Python 3.10 to 3.14. Not yet reviewed by an outside person, and no container sandbox for AI-written code ([ISSUES.md](https://github.com/keyur140/kp26-method/blob/main/ISSUES.md)) | 🧪 Self-tested |
 | 👋 **[Hello World break-it evaluation](https://github.com/keyur140/kp26-method/blob/main/examples/hello-kp26-world/evaluation/EVALUATION.md)** | Do the method's checks catch deliberate tampering with a small, complete project? | 34 controlled attacks and 1 control, on throw-away copies | **28/34** detected by the check asked; **6** missed, each documented with what closes it; control correctly not flagged | 🧪 Self-tested: attacks chosen by the author and an AI assistant, not an outside review |
 | 🏎️ **[fsai-open test suite](https://github.com/keyur140/FS-AI-OPEN)** | Does driverless software obey every FS-AI 2026 rule and safety limit? | 194 checks, 15 events, 4 inspections, 11 real-time runs | **194/194** checks; **8/8** safety scenarios; **15/15** events and **4/4** inspections clean; **11/11** real-time runs; cone detection on real LiDAR **75%** vs 95% in simulation | 🧪 Synthetic-validated |
+| ⚖️ **[AI AUDIT ACT KP26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26)** | Can a program read the EU AI Act, make a checklist, test an AI system and write a report? | EU AI Act duties, compared with UK principles | Real duties **37/40** · testability **8/37** · author agreement **6/10** · EU–UK **10/74/26** model-labelled | 🧪 Exploratory / frozen public; OSF results deposit, not preregistration |
+| 🗜️ **[KP26 Shrink](https://github.com/keyur140/kp26-shrink)** | Verifiable adaptive storage: exact, perceptual and regenerative modes with measured quality gates | **240** automatic tests; signed Android app (v1.4.0) | Device test on the author's phone (24 Dec 2026, 6 files, Smart mode, perceptual, not bit-exact): 139.18 MB → 5.93 MB (×23.47). All measurements exploratory | 🧪 Exploratory + Device; registered test ([OSF](https://doi.org/10.17605/OSF.IO/SBDA3)) not yet run |
+| 🌍 **[KP26 World Ledger](https://github.com/keyur140/kp26-world-ledger)** | Global uncertainty, decisions and forecasts for every country, with unknowns stated, never guessed | **249** country entries; snapshot of **296** entities × **12** series, **120,593** values, **47.77%** missing | Exploratory Run A: no-change baseline best in **54/60** cells vs drift **5** — an honest null. Probabilities issued **0** | 🔒 Preregistered ([OSF](https://doi.org/10.17605/OSF.IO/EJZV4)) + 🧪 Exploratory; no registered result yet |
 
 <details>
 <summary><b>📊 Leaderboards (click to open)</b></summary>
@@ -555,15 +564,18 @@ This is a self-test, not a measured detection rate: the attacks were chosen by t
 
 Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not tested until human labels validate the judge. The confirmatory Run 8, on held-out scenarios, has not happened.
 
-**Vidya Open, at a glance** (release v0.1.0, 17 December 2026; [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md))
+**Vidya Open, at a glance** (release v0.2.0, 27 December 2026; [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md))
 
 | Measure | Result |
 |---|---|
-| Lessons | 167 written for Vidya Open in 19 starter subjects, plus **10,119** Oak National Academy lessons and **77,143** quiz questions in 51 England-curriculum courses (10,286 lessons in all) |
-| Languages | English plus **16**; every lesson sentence and button reviewed by AI; **136** blind AI audits, **60** failed and fixed; no native-speaker review yet |
+| Lessons | **28,614** English lessons exist; **10,186** are learner-openable and **18,428** are held for expert approval |
+| Languages | English plus **16**; every lesson sentence and button reviewed by AI; **136** blind AI audits, **60** failed and fixed; native-speaker check for Gujarati/Hindi/English only; other languages not native-validated yet |
 | Learn a language | a module for each of **7,923** ISO 639-3 languages: 17 full courses, 296 basics, 254 word courses, and 7,356 that honestly say there is not enough data yet |
 | Maths answer keys | **2,486 of 2,486** agree between two separate computer methods |
 | Registered fact-check run (18 Dec 2026, once) | **2 of 1,405** planted false facts and **0 of 349** sealed false science answers wrongly confirmed: safety hypothesis **P1 holds** (p = 0.030). Practice before it: 1 of 484 traps got through |
+| Registered tutor test (v0.2.0) | **P2 holds**: **0 of 481** genuine lines rejected; **2,010 of 2,023** planted errors caught |
+| Small models (v0.2.0) | **H5 mixed**: supported for **2 of 4** models, not supported for 2 of 4 |
+| FLORES-200 translation checks (v0.2.0) | H5a supported in **14 of 16** languages (p = 0.000076); H5b **0 of 13,603** accepted sentences lost a number or sign (13,603 of 16,192 accepted) |
 | Lessons added 18 Dec | **613** English starter lessons, one for every field and level, held until their facts are confirmed |
 | Verified tutor | **7,378 of 7,436** planted mistakes blocked (99.2%); **0 of 1,852** correct sentences wrongly blocked |
 | Two curricula compared | **41,314** key points compared, **0** lost, 139 held for teachers |
@@ -571,7 +583,7 @@ Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not test
 | Rebuild | **5,072 of 5,086** files byte-identical in an empty folder; the other 14 differ only in times, durations and folder paths |
 | Privacy and integrity | requests to other hosts **0**; a tampered pack is refused; the learner's name is not in plain storage |
 | Speed (simulated slow phone and network, first visit) | first screen 5,050 ms, a lesson 183 ms |
-| Lesson search, right lesson in the top 3 | **78 of 80** test searches (old search 29) |
+| Lesson finder, right lesson in the top 3 | **65 of 80** (old finder 13 of 80) |
 | People tested | none: computer-only research with simulated learners |
 
 **Vidya Open, the language engine** (from [BENCHMARKS.md](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md), which code writes from the result files)
@@ -585,7 +597,7 @@ Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not test
 | Counted words | follow each language's plural rules (e.g. Russian, Arabic) |
 | Screen sizes, 3 languages incl. right to left | **100** screens, no sideways scrolling on any |
 | Learn a language | a module for each of **7,923** ISO 639-3 languages; **63** Noto fonts for **77** writing systems, downloaded only when needed |
-| Native-speaker review | **none yet**: every language carries the 🟡 AI-graded label |
+| Native-speaker review | Gujarati/Hindi/English checked by the author; other languages not native-validated yet and carry the 🟡 AI-graded label |
 
 | Language | Writing system | Direction | Lessons shown | Lesson sentences passing | Interface texts translated | Blind audits (failed) |
 |---|---|---|---|---|---|---|
@@ -606,7 +618,7 @@ Run 6 (reciprocity and the conflict protocol) is judge-scored, so it is not test
 | Swahili | Latin | left to right | 161 of 161 | 6,379 of 6,379 | 1,580 of 1,580 | 5 (1) |
 | Urdu | Arabic | right to left | 161 of 161 | 6,379 of 6,379 | 1,577 of 1,580 | 5 (1) |
 
-Interface texts not counted as translated are the same in every language (such as "{0} MB"). All graders are AI; no native speaker has checked any language yet.
+Interface texts not counted as translated are the same in every language (such as "{0} MB"). All graders are AI; native-speaker check covers Gujarati/Hindi/English only; other languages are not native-validated yet.
 
 **KP26 Method, every release and its archive**
 
@@ -637,11 +649,15 @@ The benchmarks are the exams. Underneath them, the public projects share a few r
 - ⚖️ **Semantic & logic audit** · [Monoculture Alarm](https://github.com/keyur140/monoculture-alarm), [Logic × AI](https://github.com/keyur140/logic-x-ai), [Meaning Translator](https://github.com/keyur140/meaning-translator). Measures whether AI narrows ideas, who catches an AI's mistakes, and how humans and models read vague words. *Inside:* Vendi diversity with difference-in-differences, an exact logic engine with an independent SAT check, and the Meaning Gate.
 - 🕉️ **Ethics as testable instructions** · [charter-eval](https://github.com/keyur140/charter-eval), the Universal Ethical Charter test campaign ([OSF](https://osf.io/2thbc/)). Gives a model the Charter as its instructions and measures whether its behaviour changes, against UNESCO, OECD, and Floridi and Cowls. *Inside:* 9 arms with length-matched controls, a reciprocity-removed variant and a conflict protocol, a blinded judge that must come from a different provider, human labels to validate it, a budget cap, and a held-out set that can be used once.
 - 📚 **Offline, verified education** · [Vidya Open](https://github.com/keyur140/Vidya-Open). A free learning app that works with no internet after the first visit, with no account, and keeps learners' data on their device. *Inside:* a 3-source fact checker with three AI judges that only judge, a verified tutor that may only quote the lesson, fingerprint-checked lesson packs and updates, encrypted local profiles, a safety mode that opens as a calculator, and a translation pipeline with blind AI audits.
-- 🌐 **Language engine** · [Vidya Open](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md). Takes an English lesson to 16 languages in 8 writing systems, 4 of them right to left. *Inside:* open machine translation (NLLB-200), automatic checks on numbers, signs, meaning, word list and alphabet, an AI review of every sentence and button, blind AI audits that must find 0 serious errors, numbers in each language's own digits (644,283 checks, 0 failures), plural rules per language, and a learn-a-language module for each of 7,923 languages. Grading so far is by AI; native-speaker review is the next step.
+- 🌐 **Language engine** · [Vidya Open](https://github.com/keyur140/Vidya-Open/blob/main/BENCHMARKS.md). Takes an English lesson to 16 languages in 8 writing systems, 4 of them right to left. *Inside:* open machine translation (NLLB-200), automatic checks on numbers, signs, meaning, word list and alphabet, an AI review of every sentence and button, blind AI audits that must find 0 serious errors, numbers in each language's own digits (644,283 checks, 0 failures), plural rules per language, and a learn-a-language module for each of 7,923 languages. Grading so far is by AI, with native-speaker check for Gujarati/Hindi/English only; native validation of the other languages is the next step.
 - 🔮 **Prospective replication forecasting** · [Replication Oracle](https://github.com/keyur140/Replication-Oracle). Uses open-weight models as simulated participants to forecast whether psychology findings replicate. *Inside:* two locks, the plan and then each forecast, both fingerprinted and registered on OSF before any outcome; a date rule on model training cutoffs; a memorisation probe; Brier, AUC and calibration scoring against a p + N baseline; and an open benchmark with commit-reveal checks and a leaderboard.
 - 🫀 **AI-to-learner transfer** · [ECG age](https://github.com/keyur140/ai-to-learner-ecg-age). Pulls an AI's strategy out as plain rules and tests whether learners can use them. *Inside:* five ResNet teachers, rules kept only when 3 of 5 agree, and scrambled-rule placebos.
 - 🛡️ **Safety-critical verification** · [fsai-open](https://github.com/keyur140/FS-AI-OPEN). A rule-by-rule tested safety bridge and car emulator whose runs give byte-identical fingerprints. *Inside:* a CAN bridge, a VCU emulator, perception, SLAM, planning and an outside referee.
 - 🎻 **Structured generation** · [KeyurTattva Orchestra](https://github.com/keyur140/keyurtattva-orchestra). Turns a request into a score-like plan before any music is generated. *Inside:* an intent parser, an orchestrator, a conductor layer, a prompt compiler and a MIDI route.
+
+- ⚖️ **AI audit pipeline** · [AI AUDIT ACT KP26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26). Reads the EU AI Act, builds a checklist, tests an AI system and writes a report, compared with UK principles. *Inside:* real duties 37/40, testability 8/37, author agreement 6/10; results frozen, OSF results deposit (not preregistration), Python package `ai-audit-act-kp26` on PyPI.
+- 🗜️ **Verifiable adaptive storage** · [KP26 Shrink](https://github.com/keyur140/kp26-shrink). Exact, perceptual and regenerative preservation with measured quality gates and sealed `.kp26` containers, plus a signed Android app. *Inside:* 240 automatic tests, hash/quality gates; measurements exploratory, registered test not yet run.
+- 🌍 **World decision-and-forecast ledger** · [KP26 World Ledger](https://github.com/keyur140/kp26-world-ledger). Every country by name (249), India special focus, with unknowns stated and never guessed. *Inside:* a sealed whole-world snapshot (296 entities, 12 series, 120,593 values, 47.77% missing), a forecast readiness gate that has issued 0 probabilities, and exploratory runs reported as honest nulls where they are nulls.
 
 They share one low-cost setup: free public data, open-weight models that can run on your own machine with Ollama, and often **USD 0** in API costs.
 
@@ -705,6 +721,7 @@ How many years ahead can a time-frozen language model see?
 - Benchmark of **1,012** discovery puzzles (1880-1969), **806** sealed
 - Every item screened by two modern models over 9 rounds
 - Pilot of **70 models**: **no** model met the foresight rule (best: talkie-1930, 0.545)
+- Confirmatory run in progress: **55,251 of 76,431** rows, **47 of 70** models (25 Dec 2026); no registered result yet
 
 <img src="https://img.shields.io/badge/OSF-AEVJ8-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/pre--freeze%20audit-96%2F96-00B894?style=flat-square" alt="audit"/>
 
@@ -742,9 +759,9 @@ Can a learner pick up a skill from cues pulled out of an AI?
 ### 📚 [Vidya Open](https://github.com/keyur140/Vidya-Open)
 Free, offline, verified education for every human. [Open the live app](https://keyur140.github.io/Vidya-Open/).
 
-- **10,286** lessons (167 own, 10,119 from Oak National Academy) in English and **16** more languages
-- Facts shown only when **3** independent publisher families agree; **1** of 484 planted traps still got through, reported as a fail
-- AI tutor blocked **99.2%** of 7,436 planted mistakes and **0** of 1,852 correct sentences; no native-speaker review yet
+- **28,614** English lessons exist, **10,186** learner-openable, in English and **16** more languages (v0.2.0)
+- Registered results: **P1 holds** (2 of 1,405 planted false facts confirmed) and **P2 holds** (0 of 481 genuine lines rejected; 2,010 of 2,023 planted errors caught); **H5 mixed** (2 of 4 small models)
+- No learner testing yet; native-speaker check for Gujarati/Hindi/English only, other languages not native-validated yet
 
 <img src="https://img.shields.io/badge/OSF-2GE6C-0072B2?style=flat-square" alt="OSF"/> <img src="https://img.shields.io/badge/blind%20audits-136%20(60%20failed)-F2A600?style=flat-square" alt="audits"/> <img src="https://img.shields.io/badge/works-offline-257DE0?style=flat-square" alt="offline"/>
 
@@ -773,6 +790,46 @@ Open, tested driverless software for the IMechE FS-AI ADS-DV car: CAN safety bri
 - Evidence level: synthetic-validated; not yet run on the real car
 
 <img src="https://img.shields.io/badge/ROS%202-Humble-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"/> <img src="https://img.shields.io/badge/Docker-ready-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ [AI AUDIT ACT KP26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26)
+Can a program audit an AI system against the EU AI Act, compared with UK principles?
+
+- Real duties **37/40** · testability **8/37** · author agreement **6/10** · EU–UK **10/74/26** model-labelled
+- Results frozen; OSF **results deposit, not preregistration**
+- Research release v1.0.1; Python package `ai-audit-act-kp26` 0.1.2 on PyPI
+
+<img src="https://img.shields.io/badge/OSF-8AP4S-0072B2?style=flat-square" alt="OSF results deposit"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🗜️ [KP26 Shrink](https://github.com/keyur140/kp26-shrink)
+Verifiable adaptive storage: exact, perceptual and regenerative modes, signed Android app.
+
+- **240** automatic tests; release v1.4.0 on GitHub and PyPI
+- Device test on the author's phone (24 Dec 2026, 6 files, Smart mode, perceptual, not bit-exact): 139.18 MB → 5.93 MB (×23.47)
+- Measurements exploratory; registered test not yet run
+
+<img src="https://img.shields.io/badge/OSF-SBDA3-0072B2?style=flat-square" alt="OSF"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌍 [KP26 World Ledger](https://github.com/keyur140/kp26-world-ledger)
+Global uncertainty, decisions and forecasts — every country by name (249), India special focus, unknowns stated, never guessed. [Open the live PWA](https://keyur140.github.io/kp26-world-ledger/).
+
+- Sealed snapshot: **296** entities, **12** series, **120,593** values, **47.77%** missing
+- Exploratory Run A: no-change baseline best in **54/60** cells vs drift **5** — an honest null; probabilities issued **0**
+- Preregistered on OSF; release v0.1.0, Zenodo DOI and PyPI package `kp26-world-ledger` 0.1.0; no registered result yet
+
+<img src="https://img.shields.io/badge/OSF-EJZV4-0072B2?style=flat-square" alt="OSF"/>
 
 </td>
 </tr>
@@ -896,16 +953,17 @@ Every GitHub release is archived on **Zenodo** (CERN), which gives it a permanen
 | 📐 [kp26-method](https://github.com/keyur140/kp26-method) | [v1.2.6](https://github.com/keyur140/kp26-method/releases/tag/v1.2.6) | [10.5281/zenodo.25662229](https://doi.org/10.5281/zenodo.25662229) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-method/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-method) | coming soon | [![tests](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-method/actions/workflows/tests.yml) |
 | 🌊 [MEWS](https://github.com/keyur140/MEWS) | [v0.2.5](https://github.com/keyur140/MEWS/tree/v0.2.5) | [10.5281/zenodo.25253290](https://doi.org/10.5281/zenodo.25253290) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/MEWS/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/MEWS) | coming soon | [![tests](https://github.com/keyur140/MEWS/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/MEWS/actions/workflows/tests.yml) |
 | 🧭 [regional-opportunity-finder-kp26](https://github.com/keyur140/regional-opportunity-finder-kp26) | [results-2026-12](https://github.com/keyur140/regional-opportunity-finder-kp26/tree/results-2026-12) | [10.5281/zenodo.25602810](https://doi.org/10.5281/zenodo.25602810) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/regional-opportunity-finder-kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/regional-opportunity-finder-kp26) | coming soon | [![tests](https://github.com/keyur140/regional-opportunity-finder-kp26/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/regional-opportunity-finder-kp26/actions/workflows/tests.yml) |
-| 📚 [Vidya-Open](https://github.com/keyur140/Vidya-Open) | [v0.1.0](https://github.com/keyur140/Vidya-Open/tree/v0.1.0) | [10.5281/zenodo.25362564](https://doi.org/10.5281/zenodo.25362564) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/Vidya-Open/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/Vidya-Open) | coming soon | [![tests](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
+| 📚 [Vidya-Open](https://github.com/keyur140/Vidya-Open) | [v0.2.0](https://github.com/keyur140/Vidya-Open/releases/tag/v0.2.0) | no Zenodo DOI in the v0.2.0 tag (v0.1.0: [10.5281/zenodo.25362564](https://doi.org/10.5281/zenodo.25362564)) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/Vidya-Open/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/Vidya-Open) | coming soon | [![tests](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/Vidya-Open/actions/workflows/tests.yml) |
 | 🕉️ [charter-eval](https://github.com/keyur140/charter-eval) | [v1.2.1-2026-12-18](https://github.com/keyur140/charter-eval/tree/v1.2.1-2026-12-18) | [10.5281/zenodo.25363598](https://doi.org/10.5281/zenodo.25363598) | not set up yet | coming soon | [![tests](https://github.com/keyur140/charter-eval/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/charter-eval/actions/workflows/tests.yml) |
 | 🔮 [Replication-Oracle](https://github.com/keyur140/Replication-Oracle) | [v1.7.0](https://github.com/keyur140/Replication-Oracle/tree/v1.7.0) | [10.5281/zenodo.25401591](https://doi.org/10.5281/zenodo.25401591) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/Replication-Oracle/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/Replication-Oracle) | coming soon | [![tests](https://github.com/keyur140/Replication-Oracle/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/Replication-Oracle/actions/workflows/tests.yml) |
 | 🗜️ [kp26-shrink](https://github.com/keyur140/kp26-shrink) | [v1.4.0](https://github.com/keyur140/kp26-shrink/releases/tag/v1.4.0) | [10.5281/zenodo.25616747](https://doi.org/10.5281/zenodo.25616747) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-shrink/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-shrink) | coming soon | [![tests](https://github.com/keyur140/kp26-shrink/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-shrink/actions/workflows/tests.yml) |
 | ⚖️ [AI-Audit-Early-Act-Kp26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) | [v1.0.1](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/releases/tag/v1.0.1) | [10.5281/zenodo.25635892](https://doi.org/10.5281/zenodo.25635892) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/AI-Audit-Early-Act-Kp26/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/AI-Audit-Early-Act-Kp26) | coming soon | [![tests](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/AI-Audit-Early-Act-Kp26/actions/workflows/tests.yml) |
+| 🌍 [kp26-world-ledger](https://github.com/keyur140/kp26-world-ledger) | [v0.1.0](https://github.com/keyur140/kp26-world-ledger/releases/tag/v0.1.0) | [10.5281/zenodo.25768573](https://doi.org/10.5281/zenodo.25768573) | [![Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/kp26-world-ledger/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/kp26-world-ledger) | coming soon | [![tests](https://github.com/keyur140/kp26-world-ledger/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/kp26-world-ledger/actions/workflows/tests.yml) |
 
-Zenodo DOIs as listed on the lab's Zenodo GitHub page on 26 December 2026; for AI-Audit-Early-Act-Kp26 it is the DOI of the research release v1.0.1. For KP26 Shrink it is the concept DOI of all archived versions, which resolves to the latest archived version (release v1.4.0). All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
+Zenodo DOIs as listed on the lab's Zenodo GitHub page on 26 December 2026, plus KP26 World Ledger v0.1.0 (29 December 2026); Vidya Open v0.2.0 has no Zenodo DOI in its tag; for AI-Audit-Early-Act-Kp26 it is the DOI of the research release v1.0.1. For KP26 Shrink it is the concept DOI of all archived versions, which resolves to the latest archived version (release v1.4.0). All Zenodo records: [zenodo.org search for PATEL, KEYUR SHAILESHKUMAR](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch)
 
 ---
-**🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS study 1](https://keyur140.github.io/MEWS/) · [MEWS study 2 (worldwide)](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/) · [Vidya Open app](https://keyur140.github.io/Vidya-Open/)
+**🌐 Live pages** (forecasts, track records and ledgers, rebuilt from the sealed public files): [EARLY-ACT](https://keyur140.github.io/early-act-kp26/) · [MEWS study 1](https://keyur140.github.io/MEWS/) · [MEWS study 2 (worldwide)](https://keyur140.github.io/MEWS/global/) · [Regional Opportunity Finder](https://keyur140.github.io/regional-opportunity-finder-kp26/) · [Discovery Horizon](https://keyur140.github.io/discovery-horizon/) · [AI-to-learner: ECG age](https://keyur140.github.io/ai-to-learner-ecg-age/) · [Vidya Open app](https://keyur140.github.io/Vidya-Open/) · [Replication Oracle](https://keyur140.github.io/Replication-Oracle/) · [AI AUDIT ACT KP26](https://keyur140.github.io/AI-Audit-Early-Act-Kp26/) · [KP26 Shrink](https://keyur140.github.io/kp26-shrink/) · [KP26 World Ledger](https://keyur140.github.io/kp26-world-ledger/)
 
 
 </details>
@@ -915,7 +973,7 @@ Zenodo DOIs as listed on the lab's Zenodo GitHub page on 26 December 2026; for A
 
 ## 📚 Preregistrations
 
-Seventeen OSF registrations: fourteen study plans (two of them are MEWS, one project with two studies), the Charter test campaign, the method itself and one deposit of finished results (AI AUDIT ACT KP26), which is not a preregistration. MEWS also has separate OSF records of its study 1 results and of each study's December 2026 practice issue (never counted).
+Eighteen OSF registrations: fifteen study plans (two of them are MEWS, one project with two studies), the Charter test campaign, the method itself and one deposit of finished results (AI AUDIT ACT KP26), which is not a preregistration. MEWS also has separate OSF records of its study 1 results and of each study's December 2026 practice issue (never counted).
 
 | Study | OSF |
 |---|---|
@@ -935,6 +993,7 @@ Seventeen OSF registrations: fourteen study plans (two of them are MEWS, one pro
 | KP26 Shrink (approved 24 Dec 2026) | [10.17605/OSF.IO/SBDA3](https://doi.org/10.17605/OSF.IO/SBDA3) |
 | Universal Ethical Charter for AI: test campaign ([charter-eval](https://github.com/keyur140/charter-eval)) | [osf.io/2thbc](https://osf.io/2thbc/) |
 | 📐 The KP26 Method v1.0.0 (method registration) | [10.17605/OSF.IO/XTE3M](https://doi.org/10.17605/OSF.IO/XTE3M) (registered 2026-12-11) |
+| KP26 World Ledger (preregistration for future monthly live forecasts; exploratory runs reported separately, probabilities issued 0) | [10.17605/OSF.IO/EJZV4](https://doi.org/10.17605/OSF.IO/EJZV4) |
 | AI AUDIT ACT KP26 (deposit of finished results, not a preregistration) | [10.17605/OSF.IO/8AP4S](https://doi.org/10.17605/OSF.IO/8AP4S) |
 
 ---

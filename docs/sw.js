@@ -1,5 +1,5 @@
-/* KP26 Research Lab PWA v8 — offline shell, fresh pages/scripts/styles. */
-const CACHE='kp26-v8';
+/* KP26 Research Lab PWA v9 — offline shell, fresh pages/scripts/styles. */
+const CACHE='kp26-v9';
 const SHELL=['./','./index.html','./projects.html','./papers.html','./method.html','./about.html','./book.html','./kp26.css','./kp26.js','./manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>Promise.allSettled(SHELL.map(u=>c.add(new Request(u,{cache:'no-cache'}))))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
