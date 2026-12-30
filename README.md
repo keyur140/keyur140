@@ -51,7 +51,7 @@ Every project is built on one blueprint, **[the KP26 Method](https://github.com/
   <img src="https://img.shields.io/badge/OSF%20registrations-18-6C5CE7?style=for-the-badge&logo=osf&logoColor=white" alt="18 OSF registrations"/>
   <img src="https://img.shields.io/badge/registered%20results-5-00B894?style=for-the-badge" alt="5 registered results"/>
   <img src="https://img.shields.io/badge/papers%20under%20review-10-F47230?style=for-the-badge" alt="10 papers under review"/>
-  <img src="https://img.shields.io/badge/ORCID%20public%20works-43-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="43 ORCID public works"/>
+  <img src="https://img.shields.io/badge/ORCID%20public%20works-45-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="45 ORCID public works"/>
   <img src="https://img.shields.io/badge/integrity-SHA--256%20locked-111827?style=for-the-badge" alt="SHA-256 locked"/>
 </p>
 
@@ -211,7 +211,7 @@ Ten papers submitted in December 2026 and **under review — not accepted**. One
 
 | Record | Where |
 |---|---|
-| ORCID — 43 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
+| ORCID — 45 public works (OSF + Zenodo DOIs connected) | [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X) |
 | OSF — registrations, results and project records | [osf.io/user/e2k6f](https://osf.io/user/e2k6f) |
 | Zenodo — archived software releases with DOIs | [Creator search](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22PATEL%2C%20KEYUR%20SHAILESHKUMAR%22&l=list&p=1&s=10&sort=bestmatch) |
 | PyPI — Python packages (4) | [kp26kit](https://pypi.org/project/kp26kit/) · [ai-audit-act-kp26](https://pypi.org/project/ai-audit-act-kp26/) · [kp26-shrink](https://pypi.org/project/kp26-shrink/) · [kp26-world-ledger](https://pypi.org/project/kp26-world-ledger/) |
@@ -1016,17 +1016,18 @@ Eighteen OSF registrations: fifteen study plans (two of them are MEWS, one proje
 
 ## Auto-updated public projects
 
-_Auto-fetched 2026-12-29 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
+_Auto-fetched 2026-12-30 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
 
-**17 public projects** · **43 ORCID works**
+**18 public projects** · **45 ORCID works**
 
 - [wakeup-engine](https://github.com/keyur140/wakeup-engine) — Preregistered, $0, fully computational test of whether AI can find science's "sleeping beauties" before they wake up. OSF DOI 10.17605/OSF.IO/H948R
-- [kp26-shrink](https://github.com/keyur140/kp26-shrink) — KP26 Shrink — verifiable adaptive storage & reconstruction engine: exact, perceptual and regenerative preservation with measured quality gates and Merkle-sealed .kp26 containers. KP26 Research Lab.
-- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build 0.1.0 with every benchmark and audit result, failed ones included.
-- [meaning-translator](https://github.com/keyur140/meaning-translator) — Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study.
-- [discovery-horizon](https://github.com/keyur140/discovery-horizon) — How far ahead can a time-frozen language model see? Pre-registered computational study on the temporal horizon of LLMs.
+- [kp26-world-ledger](https://github.com/keyur140/kp26-world-ledger) — KP26 World Ledger — Global Uncertainty, Decisions and Forecasts. Checkable decision-and-forecast ledger, origins to the end. KP26 Research Lab.
 - [kp26-method](https://github.com/keyur140/kp26-method) — The KP26 Method: the shared blueprint of KP26 Research Lab — preregistered, frozen, seeded, SHA-256 fingerprinted research anyone can check, plus the kp26kit toolkit.
 - [AI-Audit-Early-Act-Kp26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) — AI AUDIT ACT KP26: an LLM pipeline that audits ML systems against the EU AI Act, compared with UK principles. Real duties 37/40, testability 8/37, author agreement 6/10. Results frozen, OSF results deposit. Not legal advice.
+- [kp26-shrink](https://github.com/keyur140/kp26-shrink) — KP26 Shrink — verifiable adaptive storage & reconstruction engine: exact, perceptual and regenerative preservation with measured quality gates and Merkle-sealed .kp26 containers. KP26 Research Lab.
+- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build v0.2.0 with every benchmark and audit result, failed ones included.
+- [meaning-translator](https://github.com/keyur140/meaning-translator) — Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study.
+- [discovery-horizon](https://github.com/keyur140/discovery-horizon) — How far ahead can a time-frozen language model see? Pre-registered computational study on the temporal horizon of LLMs.
 - [regional-opportunity-finder-kp26](https://github.com/keyur140/regional-opportunity-finder-kp26) — Checked-number AI that ranks the new export products and industries countries and Indian states can grow next. Preregistered history test (OSF, doi:10.17605/OSF.IO/CSDQ5) with published results, known-answer checks and SHA-256 on every file. A KP26 Research Lab project.
 - [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) — Open, tested driverless software for the IMechE FS-AI ADS-DV: CAN bridge, VCU emulator, full driving stack (perception, SLAM, planning, control) for every FS-AI 2026 event, simulator and fingerprinted results.
 - [ai-to-learner-ecg-age](https://github.com/keyur140/ai-to-learner-ecg-age) — Can a learner model acquire a perceptual skill it never had using only plain-language cues from an AI teacher? ECG age classification. Pre-registered. OSF DOI 10.17605/OSF.IO/S8RDX
