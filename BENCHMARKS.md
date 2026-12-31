@@ -27,8 +27,8 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 | Papers held (not submitted) | 1 | Profile |
 | KP26 Shrink release | v1.4.0 (Latest, with the signed Android app) | GitHub releases |
 | PyPI packages | 4 (kp26kit, kp26-shrink, ai-audit-act-kp26, kp26-world-ledger) | PyPI |
-| KP26 World Ledger release | v0.1.0 | GitHub releases |
-| KP26 World Ledger Zenodo DOI | v0.1.0: 10.5281/zenodo.25768573 | Zenodo record |
+| KP26 World Ledger release | v0.1.3 | GitHub releases |
+| KP26 World Ledger Zenodo DOI | all versions: 10.5281/zenodo.25768572 | Zenodo record |
 | KP26 Shrink Zenodo all-versions DOI | 10.5281/zenodo.25616747 | Zenodo record |
 
 ## All 18 projects
@@ -41,7 +41,7 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 | 4 | Regional Opportunity Finder | Registered | Run once (19 Dec 2026): 25 comparisons — 4 supported, 13 not supported, 6 uninformative, 2 not testable; ML beat classic formula for country exports (mean AUC 0.756 vs 0.691) and Indian talukas (0.683 vs 0.675); AI re-ranker did not beat ML in any judgeable group; known-answer checks 76 of 78 | OSF (see profile) |
 | 5 | Vidya Open | Registered + Exploratory audits | v0.2.0 registered results (27 Dec 2026): P1 holds — checker wrongly confirmed 2 of 1,405 planted false facts and 0 of 349 sealed false science answers (p = 0.030), 0 of 818 HaluEval and 0 of 242 PubHealth false claims, 36 of 378 true facts; P2 holds — 0 of 481 genuine lines rejected, 2,010 of 2,023 planted errors caught; H5 mixed — supported for 2 of 4 small models, not 2 of 4; FLORES-200 H5a supported 14 of 16 languages (p = 0.000076), H5b 0 of 13,603 accepted sentences lost a number or sign; lessons 28,614 exist, 10,186 learner-openable; no learner testing, native-speaker check Gujarati/Hindi/English only | OSF (see profile) |
 | 6 | KeyurTattva Orchestra | Registered | Full run, 1,152 pieces: MIDI route 3 of 4 hypotheses supported, dynamics accuracy +0.92, dynamic range +22.2 dB; prompt-only text-to-audio (MusicGen, Stable Audio) 0 of 4 | OSF (see profile) |
-| 7 | Discovery Horizon | Preregistered — confirmatory run in progress | 55,251 of 76,431 rows, 47 of 70 models (25 Dec 2026); no registered result yet | OSF (see profile) |
+| 7 | Discovery Horizon | Preregistered — confirmatory run in progress | 75,625 of 76,431 rows, 69 of 70 models (31 Dec 2026); no registered result yet | OSF (see profile) |
 | 8 | Logic × AI | Preregistered — confirmatory run started | No registered result yet | OSF (see profile) |
 | 9 | Meaning Translator | Preregistered — pending | No registered result yet | OSF (see profile) |
 | 10 | Monoculture Alarm | Preregistered + Exploratory pilot | Pilot null; no registered result yet | OSF (see profile) |
@@ -50,9 +50,9 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 | 13 | AI-to-learner ECG age | Preregistered — pending | No registered result yet | OSF (see profile) |
 | 14 | Charter-Eval | Preregistered + Exploratory development runs | Development runs reported; no registered result yet | OSF (see profile) |
 | 15 | FS-AI-OPEN | Exploratory (synthetic-validated) + Software checks | Synthetic-validated; 194 integrity checks per profile benchmark suite | Zenodo (see profile) |
-| 16 | AI AUDIT ACT KP26 | Exploratory / frozen public | Release v1.0.1, Python package 0.1.2; real duties 37/40, testability 8/37, author agreement 6/10, EU–UK 10/74/26 model-labelled; OSF results deposit, not preregistration; no registered result claimed | OSF + Zenodo (see profile) |
+| 16 | AI AUDIT ACT KP26 | Exploratory / frozen public | Release v1.0.1, Python package 0.1.3; real duties 37/40, testability 8/37, author agreement 6/10, EU–UK 10/74/26 model-labelled; OSF results deposit, not preregistration; no registered result claimed | OSF + Zenodo (see profile) |
 | 17 | KP26 Shrink | Exploratory + Device + Software checks | v1.4.0: 240 automatic tests; all measurements exploratory (few, generated test files); registered test OSF 10.17605/OSF.IO/SBDA3 not yet run; earlier app version device-tested by the author on a Galaxy S23 Ultra (24 December 2026, 6 files, Smart mode, perceptual, not bit-exact: 139.18 MB → 5.93 MB, ×23.47) — Device label, one device; real-phone testing of v1.4.0 not done | Zenodo all versions 10.5281/zenodo.25616747; PyPI kp26-shrink 1.4.0 |
-| 18 | KP26 World Ledger | Preregistered + Exploratory | v0.1.0 public; 249 country entries, snapshot 296 entities × 12 series, 120,593 values, 47.77% missing; exploratory Run A no-change baseline best 54/60 cells vs drift 5 (honest null), Run B till 2026 reported; probabilities issued 0; no registered result yet | OSF 10.17605/OSF.IO/EJZV4; Zenodo v0.1.0 10.5281/zenodo.25768573; PyPI kp26-world-ledger 0.1.0 |
+| 18 | KP26 World Ledger | Preregistered + Exploratory | v0.1.3 public; 249 country entries, sealed study snapshot 296 entities × 12 series, 120,593 values, 47.77% missing; exploratory Run A no-change baseline best 54/60 cells vs drift 5 (honest null), Run B till 2026 reported; probabilities issued 0; monthly data run from January 2027; no registered result yet | OSF 10.17605/OSF.IO/EJZV4; Zenodo all versions 10.5281/zenodo.25768572; PyPI kp26-world-ledger 0.1.3 |
 
 ## Registered results (the five)
 
