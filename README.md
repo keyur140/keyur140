@@ -1016,18 +1016,19 @@ Eighteen OSF registrations: fifteen study plans (two of them are MEWS, one proje
 
 ## Auto-updated public projects
 
-_Auto-fetched 2026-12-30 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
+_Auto-fetched 2026-12-31 from the public GitHub API (profile repo excluded). OSF registrations and papers in review are reconciled manually by KP26, not auto-fetched._
 
 **18 public projects** · **45 ORCID works**
 
-- [wakeup-engine](https://github.com/keyur140/wakeup-engine) — Preregistered, $0, fully computational test of whether AI can find science's "sleeping beauties" before they wake up. OSF DOI 10.17605/OSF.IO/H948R
-- [kp26-world-ledger](https://github.com/keyur140/kp26-world-ledger) — KP26 World Ledger — Global Uncertainty, Decisions and Forecasts. Checkable decision-and-forecast ledger, origins to the end. KP26 Research Lab.
-- [kp26-method](https://github.com/keyur140/kp26-method) — The KP26 Method: the shared blueprint of KP26 Research Lab — preregistered, frozen, seeded, SHA-256 fingerprinted research anyone can check, plus the kp26kit toolkit.
+- [logic-x-ai](https://github.com/keyur140/logic-x-ai) — Preregistered computational study: does logical reasoning amplify who gains from AI help? 28 open-weight LLMs as solvers, planted AI errors, SHA-256 frozen. OSF DOI 10.17605/OSF.IO/6H89J
 - [AI-Audit-Early-Act-Kp26](https://github.com/keyur140/AI-Audit-Early-Act-Kp26) — AI AUDIT ACT KP26: an LLM pipeline that audits ML systems against the EU AI Act, compared with UK principles. Real duties 37/40, testability 8/37, author agreement 6/10. Results frozen, OSF results deposit. Not legal advice.
-- [kp26-shrink](https://github.com/keyur140/kp26-shrink) — KP26 Shrink — verifiable adaptive storage & reconstruction engine: exact, perceptual and regenerative preservation with measured quality gates and Merkle-sealed .kp26 containers. KP26 Research Lab.
-- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build v0.2.0 with every benchmark and audit result, failed ones included.
-- [meaning-translator](https://github.com/keyur140/meaning-translator) — Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study.
+- [kp26-world-ledger](https://github.com/keyur140/kp26-world-ledger) — KP26 World Ledger — Global Uncertainty, Decisions and Forecasts. Checkable decision-and-forecast ledger, origins to the end. KP26 Research Lab.
 - [discovery-horizon](https://github.com/keyur140/discovery-horizon) — How far ahead can a time-frozen language model see? Pre-registered computational study on the temporal horizon of LLMs.
+- [meaning-translator](https://github.com/keyur140/meaning-translator) — Measuring, predicting and correcting private meanings of vague words. Pre-registered computational study.
+- [Vidya-Open](https://github.com/keyur140/Vidya-Open) — Offline-first learning app with lessons in English and 16 more languages. Works in a browser with no account and no internet after the first load. Research build v0.2.0 with every benchmark and audit result, failed ones included.
+- [wakeup-engine](https://github.com/keyur140/wakeup-engine) — Preregistered, $0, fully computational test of whether AI can find science's "sleeping beauties" before they wake up. OSF DOI 10.17605/OSF.IO/H948R
+- [kp26-method](https://github.com/keyur140/kp26-method) — The KP26 Method: the shared blueprint of KP26 Research Lab — preregistered, frozen, seeded, SHA-256 fingerprinted research anyone can check, plus the kp26kit toolkit.
+- [kp26-shrink](https://github.com/keyur140/kp26-shrink) — KP26 Shrink — verifiable adaptive storage & reconstruction engine: exact, perceptual and regenerative preservation with measured quality gates and Merkle-sealed .kp26 containers. KP26 Research Lab.
 - [regional-opportunity-finder-kp26](https://github.com/keyur140/regional-opportunity-finder-kp26) — Checked-number AI that ranks the new export products and industries countries and Indian states can grow next. Preregistered history test (OSF, doi:10.17605/OSF.IO/CSDQ5) with published results, known-answer checks and SHA-256 on every file. A KP26 Research Lab project.
 - [FS-AI-OPEN](https://github.com/keyur140/FS-AI-OPEN) — Open, tested driverless software for the IMechE FS-AI ADS-DV: CAN bridge, VCU emulator, full driving stack (perception, SLAM, planning, control) for every FS-AI 2026 event, simulator and fingerprinted results.
 - [ai-to-learner-ecg-age](https://github.com/keyur140/ai-to-learner-ecg-age) — Can a learner model acquire a perceptual skill it never had using only plain-language cues from an AI teacher? ECG age classification. Pre-registered. OSF DOI 10.17605/OSF.IO/S8RDX
@@ -1037,6 +1038,5 @@ _Auto-fetched 2026-12-30 from the public GitHub API (profile repo excluded). OSF
 - [keyurtattva-orchestra](https://github.com/keyur140/keyurtattva-orchestra) — KeyurTattva Orchestra: turns plain-language music requests into a score-like plan (form, sections, dynamics, instruments) for AI music generation. Code and results of a preregistered study (OSF DOI 10.17605/OSF.IO/AMBGF): 1,152 pieces, SHA-256 verified.
 - [Charter-Eval](https://github.com/keyur140/Charter-Eval) — Pre-registered test of whether giving AI models an ethical charter changes their behaviour: the Universal Ethical Charter for AI vs UNESCO, OECD, Floridi-Cowls and length-matched controls.
 - [MEWS](https://github.com/keyur140/MEWS) — MEWS — Open Migration Early-Warning and Scenario System: open, preregistered forecasts of irregular border crossings and migrant deaths, 1–24 months ahead, from free public data, SHA-256 fingerprinted and checked in public. A KP26 Research Lab project.
-- [logic-x-ai](https://github.com/keyur140/logic-x-ai) — Preregistered computational study: does logical reasoning amplify who gains from AI help? 28 open-weight LLMs as solvers, planted AI errors, SHA-256 frozen. OSF DOI 10.17605/OSF.IO/6H89J
 
 <!-- KP26-AUTO:END -->
