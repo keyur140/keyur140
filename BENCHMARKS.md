@@ -2,7 +2,7 @@
 
 Author: KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent) · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 
-Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 December 2026; counts, Vidya Open, Discovery Horizon, KP26 Shrink and KP26 World Ledger refreshed 29 December 2026. Facts only. Every number is labelled by how it was obtained; numbers from different labels are never added together as if they were the same kind of evidence.
+Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 December 2026; counts, Vidya Open, Discovery Horizon, KP26 Shrink and KP26 World Ledger refreshed 29 December 2026; every registered result and every running study compared with its repository again on 1 January 2027 (no new registered result; five stand). Facts only. Every number is labelled by how it was obtained; numbers from different labels are never added together as if they were the same kind of evidence.
 
 ## Labels
 
@@ -52,7 +52,7 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 | 15 | FS-AI-OPEN | Exploratory (synthetic-validated) + Software checks | Synthetic-validated; 194 integrity checks per profile benchmark suite | Zenodo (see profile) |
 | 16 | AI AUDIT ACT KP26 | Exploratory / frozen public | Release v1.0.1, Python package 0.1.3; real duties 37/40, testability 8/37, author agreement 6/10, EU–UK 10/74/26 model-labelled; OSF results deposit, not preregistration; no registered result claimed | OSF + Zenodo (see profile) |
 | 17 | KP26 Shrink | Exploratory + Device + Software checks | v1.4.0: 240 automatic tests; all measurements exploratory (few, generated test files); registered test OSF 10.17605/OSF.IO/SBDA3 not yet run; earlier app version device-tested by the author on a Galaxy S23 Ultra (24 December 2026, 6 files, Smart mode, perceptual, not bit-exact: 139.18 MB → 5.93 MB, ×23.47) — Device label, one device; real-phone testing of v1.4.0 not done | Zenodo all versions 10.5281/zenodo.25616747; PyPI kp26-shrink 1.4.0 |
-| 18 | KP26 World Ledger | Preregistered + Exploratory | v0.1.3 public; 249 country entries, sealed study snapshot 296 entities × 12 series, 120,593 values, 47.77% missing; exploratory Run A no-change baseline best 54/60 cells vs drift 5 (honest null), Run B till 2026 reported; probabilities issued 0; monthly data run from January 2027; no registered result yet | OSF 10.17605/OSF.IO/EJZV4; Zenodo all versions 10.5281/zenodo.25768572; PyPI kp26-world-ledger 0.1.3 |
+| 18 | KP26 World Ledger | Preregistered + Exploratory | v0.1.3 public; 249 country entries, sealed study snapshot 296 entities × 12 series, 120,593 values, 47.77% missing; exploratory Run A no-change baseline best 54/60 cells vs drift 5 (honest null), Run B till 2026 reported; probabilities issued 0; first monthly data read on 1 January 2027 (478,771 World Bank values, 1,178 projects; nothing changed against December); no registered result yet | OSF 10.17605/OSF.IO/EJZV4; Zenodo all versions 10.5281/zenodo.25768572; PyPI kp26-world-ledger 0.1.3 |
 
 ## Registered results (the five)
 
@@ -67,7 +67,7 @@ Checked 25 December 2026; the rows of KP26 Method and KP26 Shrink again on 26 De
 ## Corrections on record
 
 - KP26 Shrink: the v1.1.0 report claim “adaptive wins 3/3” did not hold and is corrected in the [Shrink wiki benchmarks page](https://github.com/keyur140/kp26-shrink/wiki/Benchmarks-and-Evidence).
-- Source for every row above: the profile README registered-results and project-atlas tables, cross-checked 25 December 2026 and refreshed 29 December 2026 for counts, Vidya Open, Discovery Horizon, KP26 Shrink and KP26 World Ledger; each project's own repository is linked from the profile atlas.
+- Source for every row above: the profile README registered-results and project-atlas tables, cross-checked 25 December 2026 and refreshed 29 December 2026 for counts, Vidya Open, Discovery Horizon, KP26 Shrink and KP26 World Ledger, and compared with every repository again on 1 January 2027; each project's own repository is linked from the profile atlas.
 
 ## Links
 
